@@ -2744,11 +2744,6 @@ html:not(.dark-mode) .wowhead-tooltip-link.q0 {
    Atmósfera WoW Classic Remastered • Kalimdor Teal & Gold
    ======================================================== */
 
-/* Ocultar el banner de cuenta regresiva cuando estamos dentro de Forever */
-html[data-version="forever"] .wow-forever-banner {
-  display: none !important;
-}
-
 /* Herramienta flotante Nexo Craft en Forever */
 html[data-version="forever"] .nexo-tool-banner {
   background: linear-gradient(135deg, #10627e, #b2935d) !important;

@@ -54,7 +54,7 @@ const isLabPage = pathname.includes('/simulador') || pathname.includes('/laborat
                     </svg>
                   </a>
                 </li>
-                <li class="version-switch-container locked" id="versionSwitchContainer">
+                <li class="version-switch-container" id="versionSwitchContainer">
                   <div class="version-switch" id="versionSwitch" data-active="retail">
                     <button class="v-btn active" data-v="retail">Retail</button>
                     <button class="v-btn" data-v="forever">Forever</button>
@@ -196,25 +196,6 @@ const isLabPage = pathname.includes('/simulador') || pathname.includes('/laborat
         display: flex;
         align-items: center;
         margin-right: 0.5rem;
-    }
-
-    .version-switch-container.locked {
-        display: none !important;
-    }
-
-    .version-switch-container.revealed {
-        animation: switchReveal 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes switchReveal {
-        from {
-            opacity: 0;
-            transform: scale(0.85);
-        }
-        to {
-            opacity: 1;
-            transform: scale(1);
-        }
     }
 
     .version-switch {
@@ -462,54 +443,8 @@ const isLabPage = pathname.includes('/simulador') || pathname.includes('/laborat
     }
 
     // --- Lógica del Switch de Versiones (Retail vs Forever) y Desbloqueo Automático ---
-    const switchContainer = document.getElementById('versionSwitchContainer');
     const vSwitch = document.getElementById('versionSwitch');
-
-    // Fecha objetivo exacta para el lanzamiento de WoW Forever (sincronizada con el banner)
-    const TARGET_LAUNCH_DATE = new Date('2026-11-04T23:00:00Z').getTime();
-
-    // Soporte para pruebas previas al lanzamiento:
-    // Permite al administrador previsualizar usando ?preview=forever o navegando a rutas /forever/
-    const urlParams = new URLSearchParams(window.location.search);
-    if (urlParams.get('preview') === 'forever') {
-      try { localStorage.setItem('preview-forever', 'true'); } catch (e) {}
-    } else if (urlParams.get('preview') === 'retail') {
-      try { localStorage.removeItem('preview-forever'); } catch (e) {}
-    }
-
     const currentPath = window.location.pathname;
-    let isPreview = false;
-    try {
-      isPreview = currentPath.includes('/forever') || 
-                  urlParams.get('preview') === 'forever' || 
-                  localStorage.getItem('preview-forever') === 'true';
-    } catch (e) {}
-
-    function unlockVersionSwitch(withAnimation = false) {
-      if (!switchContainer) return;
-      switchContainer.classList.remove('locked');
-      if (withAnimation) {
-        switchContainer.classList.add('revealed');
-      }
-    }
-
-    const isLaunched = Date.now() >= TARGET_LAUNCH_DATE;
-
-    if (isLaunched || isPreview) {
-      unlockVersionSwitch(false);
-    } else {
-      const remainingTime = TARGET_LAUNCH_DATE - Date.now();
-      if (remainingTime > 0 && remainingTime < 2147483647) {
-        setTimeout(() => {
-          unlockVersionSwitch(true);
-        }, remainingTime);
-      }
-    }
-
-    // Escuchar el evento emitido por el banner cuando el contador llegue a cero en tiempo real
-    window.addEventListener('wow-forever-launch', () => {
-      unlockVersionSwitch(true);
-    });
 
     if (vSwitch) {
       const vBtns = vSwitch.querySelectorAll('.v-btn');
@@ -520,20 +455,12 @@ const isLabPage = pathname.includes('/simulador') || pathname.includes('/laborat
         initialVersion = 'forever';
       } else if (currentPath.match(/\/guias\/[^\/]+\/[^\/]+/)) {
         initialVersion = 'retail';
-      } else if (isLaunched || isPreview) {
-        initialVersion = localStorage.getItem('wow-preferred-version') || 'retail';
       } else {
-        // Antes del lanzamiento, mantener siempre Retail para los visitantes
-        initialVersion = 'retail';
+        initialVersion = localStorage.getItem('wow-preferred-version') || 'retail';
       }
       
       function applyVersionState(version: string) {
         document.documentElement.setAttribute('data-version', version);
-        if (version === 'forever') {
-          document.documentElement.classList.remove('has-wow-banner');
-        } else if (document.getElementById('wow-forever-banner')) {
-          document.documentElement.classList.add('has-wow-banner');
-        }
         vSwitch!.setAttribute('data-active', version);
         vBtns.forEach(btn => {
           if (btn.getAttribute('data-v') === version) {

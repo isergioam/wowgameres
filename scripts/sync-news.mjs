@@ -108,28 +108,44 @@ function normalizeCategory(rawCategory, title = '', description = '') {
   return 'Retail';
 }
 
-let workingModel = null;
+const GEMINI_MODELS = [...new Set([
+  process.env.GEMINI_MODEL || "gemini-3.8-flash",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite"
+])];
 
-async function getWorkingModel() {
-  if (workingModel) return workingModel;
+async function generateWithFallback(prompt) {
   if (!genAI) return null;
+  let lastError = null;
+  let allRateLimited = true;
 
-  try {
-    // Usamos directamente el modelo que confirmó funcionamiento
-    workingModel = genAI.getGenerativeModel({ model: "gemini-3.5-flash" });
-    return workingModel;
-  } catch (err) {
-    console.error("❌ Error inicializando el modelo Gemini:", err.message);
-    return null;
+  for (const modelName of GEMINI_MODELS) {
+    try {
+      const model = genAI.getGenerativeModel({ model: modelName });
+      const result = await model.generateContent(prompt, { timeout: 25000 });
+      const response = await result.response;
+      return response.text();
+    } catch (err) {
+      lastError = err;
+      const msg = err.message || '';
+      const isQuota = msg.includes('429') || msg.includes('RESOURCE_EXHAUSTED') || msg.includes('Quota exceeded');
+      if (!isQuota) allRateLimited = false;
+      console.warn(`  ⚠️ Fallo con ${modelName}: ${msg.slice(0, 140)}`);
+    }
   }
+
+  if (allRateLimited && lastError) {
+    const quotaErr = new Error(`429: Todos los modelos alcanzaron límite de cuota (${lastError.message})`);
+    throw quotaErr;
+  }
+  throw lastError || new Error("No se pudo generar contenido con ningún modelo Gemini.");
 }
 
 async function generateSummaryTitle(title, description) {
   let retries = 3;
   while (retries > 0) {
     try {
-      const model = await getWorkingModel();
-      if (!model) return null;
+      if (!genAI) return null;
 
       const prompt = `Eres un editor creativo de un portal de World of Warcraft.
       
@@ -139,10 +155,9 @@ Debe ser dramático, épico o intrigante. No uses comillas. No uses dos puntos. 
 TÍTULO ORIGINAL: ${title}
 DESCRIPCIÓN: ${description.substring(0, 200)}`;
 
-      const result = await model.generateContent(prompt);
-      const response = await result.response;
-      const text = response.text().trim().replace(/^["']|["']$/g, '');
-      return text;
+      const rawText = await generateWithFallback(prompt);
+      if (!rawText) return null;
+      return rawText.trim().replace(/^["']|["']$/g, '');
     } catch (err) {
       if (err.message.includes('429') && retries > 1) {
         console.log(`  ⏳ Límite alcanzado en título, esperando 30s antes de reintentar... (Quedan ${retries - 1} intentos)`);
@@ -161,8 +176,7 @@ async function generateSummary(title, content) {
   let retries = 3;
   while (retries > 0) {
     try {
-      const model = await getWorkingModel();
-      if (!model) return null;
+      if (!genAI) return null;
 
       console.log(`  🤖 Generando resumen IA para: "${title}"...`);
       const cleanContent = content.replace(/<[^>]*>?/gm, '').substring(0, 5000);
@@ -179,9 +193,8 @@ async function generateSummary(title, content) {
       3. Ve directo al grano.
       4. Escribe en Español de España.`;
 
-      const result = await model.generateContent(prompt);
-      const response = await result.response;
-      const summary = response.text();
+      const summary = await generateWithFallback(prompt);
+      if (!summary) return null;
       console.log(`  ✅ Resumen generado con éxito (${summary.length} caracteres).`);
       return summary;
     } catch (err) {

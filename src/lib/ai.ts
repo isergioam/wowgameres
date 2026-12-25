@@ -22,11 +22,14 @@ export async function askNexoAI(context: AiPromptContext): Promise<string> {
 		return getFallbackResponse(context);
 	}
 
-	try {
-		const genAI = new GoogleGenerativeAI(apiKey);
-		const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+	const models = [...new Set([
+		process.env.GEMINI_MODEL || 'gemini-3.8-flash',
+		'gemini-3.6-flash',
+		'gemini-3.5-flash-lite'
+	])];
 
-		const systemPrompt = `Eres Nexo IA, el consultor experto de WOWGamerES en World of Warcraft.
+	const genAI = new GoogleGenerativeAI(apiKey);
+	const systemPrompt = `Eres Nexo IA, el consultor experto de WOWGamerES en World of Warcraft.
 El usuario está usando el simulador Nexo Craft con los siguientes datos:
 - Profesión: ${context.profession}
 - Receta: ${context.recipe}
@@ -38,13 +41,18 @@ El usuario está usando el simulador Nexo Craft con los siguientes datos:
 Responde a su pregunta de forma profesional, clara, directa y con consejos prácticos para maximizar su oro.
 Consulta del usuario: "${context.query}"`;
 
-		const result = await model.generateContent(systemPrompt);
-		const response = await result.response;
-		return response.text();
-	} catch (error) {
-		console.warn('[Gemini AI Warning] Usando respuesta de respaldo:', error);
-		return getFallbackResponse(context);
+	for (const modelName of models) {
+		try {
+			const model = genAI.getGenerativeModel({ model: modelName });
+			const result = await model.generateContent(systemPrompt, { timeout: 20000 });
+			const response = await result.response;
+			return response.text();
+		} catch (error) {
+			console.warn(`[Gemini AI Warning] Fallo con ${modelName}, intentando siguiente modelo:`, error);
+		}
 	}
+
+	return getFallbackResponse(context);
 }
 
 function getFallbackResponse(context: AiPromptContext): string {

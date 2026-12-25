@@ -37,10 +37,14 @@ async function fetchGuideHTML(url) {
   return await response.text();
 }
 
+const GEMINI_MODELS = [...new Set([
+  process.env.GEMINI_MODEL || "gemini-3.8-flash",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite"
+])];
+
 async function extractGuideData(html, professionId, expansionId) {
   if (!genAI) throw new Error("GEMINI_API_KEY not found.");
-
-  const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
   
   // Limpiamos un poco el HTML para no exceder tokens innecesariamente
   const cleanHtml = html.replace(/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/gi, '')
@@ -78,14 +82,24 @@ async function extractGuideData(html, professionId, expansionId) {
   HTML A ANALIZAR:
   ${cleanHtml}`;
 
-  const result = await model.generateContent(prompt);
-  const response = await result.response;
-  let text = response.text().trim();
-  
-  // Limpiar posibles bloques de código markdown
-  text = text.replace(/^```json/, '').replace(/```$/, '').trim();
-  
-  return JSON.parse(text);
+  let lastError = null;
+  for (const modelName of GEMINI_MODELS) {
+    try {
+      const model = genAI.getGenerativeModel({ model: modelName });
+      const result = await model.generateContent(prompt, { timeout: 25000 });
+      const response = await result.response;
+      let text = response.text().trim();
+      
+      // Limpiar posibles bloques de código markdown
+      text = text.replace(/^```json/, '').replace(/```$/, '').trim();
+      
+      return JSON.parse(text);
+    } catch (err) {
+      lastError = err;
+      console.warn(`⚠️ Fallo con ${modelName} al extraer guía de ${professionId}: ${err.message}`);
+    }
+  }
+  throw lastError || new Error("No se pudo extraer la guía con ningún modelo Gemini.");
 }
 
 async function main() {
