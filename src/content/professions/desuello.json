@@ -438,14 +438,63 @@
     "expansionName": "Legión",
     "professionName": "Desuello",
     "maxLevel": 100,
-    "description": "Desuello en las Islas Quebradas.",
+    "description": "Rutas completas de Desuello en Legión (1–100) por las Islas Abruptas y Argus. Desbloquea los Rangos 2 y 3 de Cuero de Petrapiel, Escama tormentosa y Pellejo de demonio para multiplicar cada desollado y conseguir Sangre de Sargeras extra.",
+    "seoTitle": "Guía Desuello Legión (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Legión (1-100): Cuero de Petrapiel y Escama tormentosa en Azsuna, Val'sharah, Monte Alto, Tormenheim y misiones de rango.",
+    "trainer": {
+      "name": "Instructora de Desuello de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Peletería)",
+      "notes": "Desollar bestias en las Islas Abruptas te otorgará objetos de misión que desbloquean Rango 2 y Rango 3 para obtener mucho más cuero y escamas por cadáver."
+    },
+    "tips": [
+      "Prioriza completar las misiones de Rango 2 y Rango 3 que caen al desollar: multiplican el Cuero de Petrapiel y la Escama tormentosa obtenidos por cadáver.",
+      "Aplica el encantamiento de guantes Desuello de Legión para acelerar enormemente la canalización cuando farmees grandes grupos.",
+      "El Pellejo de demonio se consigue principalmente en misiones de mundo de Desuello y en bestias de Argus.",
+      "Guarda el Cuero de Petrapiel si piensas subir Peletería de Legión (necesitarás más de 1.100 unidades)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se consigue Cuero de Petrapiel más rápido?",
+        "answer": "En Azsuna, Val’sharah y Monte Alto hay numerosos grupos de ciervos, osos, lobos e hipogrifos con reaparición constante."
+      },
+      {
+        "question": "¿Dónde se farmea Escama tormentosa?",
+        "answer": "En Tormenheim (dracos de tormenta, cangrejos y reptiles costeros) y algunas bestias escamosas de Suramar y Azsuna."
+      },
+      {
+        "question": "¿Cómo se obtiene Pellejo de demonio?",
+        "answer": "Mediante las misiones de mundo específicas de Desuello en las Islas Abruptas y desollando bestias raras o en Argus."
+      },
+      {
+        "question": "¿Cae Sangre de Sargeras al desollar en Legión?",
+        "answer": "Sí, una vez desbloqueas Rango 2 en Carnicería de Legión (o con las técnicas de rango correspondientes) tienes probabilidad extra de obtener Sangre de Sargeras."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Azsuna</div>Desuella hipogrifos y bestias locales en <b>Azsuna</b> para reunir tus primeros <b>Cueros de Petrapiel</b> e iniciar las misiones de rango."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 50: Val'sharah y Monte Alto</div>Caza ciervos, osos y lobos en zonas de rápida reaparición para acumular <b>Cuero de Petrapiel</b> y desbloquear Rangos 2 y 3."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 50 – 75: Tormenheim</div>Desuella dracos de tormenta, cangrejos y reptiles en <b>Tormenheim</b> para conseguir <b>Escama tormentosa</b> en abundancia."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 100: Islas Quebradas</div>Desuella en Azsuna y Monte Alto.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 75 – 100: Suramar y Argus</div>Cierra hasta el nivel 100 con bestias de nivel alto obteniendo <b>Sangre de Sargeras</b> extra y <b>Pellejo de demonio</b> (en misiones de mundo y Argus)."
       }
     ]
   },

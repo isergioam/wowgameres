@@ -848,7 +848,38 @@
     "expansionName": "Legión",
     "professionName": "Encantamiento",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Encantamiento (1-100) en Legión de World of Warcraft.",
+    "description": "Guía completa para subir Encantamiento de Legión del 1 al 100. Empieza con las misiones iniciales de Dalaran (Islas Abruptas), aprovecha el desencantamiento de botín y Despedazamiento del caos, y remata hasta 100 con encantamientos de anillo de Rango 3.",
+    "seoTitle": "Guía Encantamiento Legión (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento Legión (1-100): Arkhana, Fragmento de luz Ley, Cristal del caos, Despedazamiento del caos, encantamientos de hombros y Dalaran.",
+    "trainer": {
+      "name": "Instructora de Encantamiento de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Encantamiento)",
+      "notes": "Completa la breve cadena de misiones iniciales en Dalaran y Azsuna para desbloquear Despedazamiento del caos y las fórmulas de Rango 2 y 3."
+    },
+    "tips": [
+      "«Despedazamiento del caos» (25–70) convierte cada Cristal del caos en 2 Fragmentos de luz Ley mientras subes puntos de forma muy rentable.",
+      "Limpiar bandas antiguas de Legión te proporciona decenas de piezas épicas que puedes desencantar para obtener Cristales del caos gratis.",
+      "Asegúrate de tener Rango 3 en el encantamiento de anillo del tramo 70–100: reduce notablemente los materiales necesarios.",
+      "Desbloquea también la Bendición del cazador de sangre (encantamiento de hombros de Los Celadores) si quieres farmear más Sangre de Sargeras."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea Despedazamiento del caos?",
+        "answer": "Completando las misiones iniciales de Encantamiento en Dalaran (Islas Abruptas) y Azsuna."
+      },
+      {
+        "question": "¿Dónde conseguir Arkhana y Cristales del caos baratos?",
+        "answer": "Desencantando botín verde (Arkhana), azul (Fragmento de luz Ley) y épico (Cristal del caos) de mazmorras y bandas antiguas de Legión, o usando el mercader de Sangre de Sargeras."
+      },
+      {
+        "question": "¿Qué encantamiento de hombros de Legión merece la pena?",
+        "answer": "La Bendición del cazador de sangre (Los Celadores) es la más útil porque hace que los enemigos suelten sacos con Sangre de Sargeras."
+      },
+      {
+        "question": "¿Siguen vendiéndose los encantamientos de guantes de Legión?",
+        "answer": "Sí, especialmente los de Herboristería, Minería y Desuello de Legión para jugadores que farmean materiales en las Islas Abruptas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

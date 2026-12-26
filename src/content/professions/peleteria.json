@@ -994,7 +994,38 @@
     "expansionName": "Legión",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Peletería (1-100) en Legión de World of Warcraft.",
+    "description": "Guía de nivelación de Peletería de Legión (1–100) con Cuero de Petrapiel y Sangre de Sargeras. Consigue las recetas de Rango 3 para ahorrar cientos de pieles y completa la cadena de misiones de las Islas Abruptas para obtener la montura Riendas de anciano de Monte Alto.",
+    "seoTitle": "Guía Peletería Legión (1-100): Petrapiel | WOWGamerES",
+    "seoDescription": "Sube Peletería de Legión del 1 al 100: Cuero de Petrapiel, Ataduras de pellejo de guerra, Cinturón de terrocuero y montura Anciano de Monte Alto.",
+    "trainer": {
+      "name": "Instructores de Peletería de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Peletería)",
+      "notes": "La cadena de misiones de Peletería en las Islas Abruptas te permite aprender recetas de Cuero de Petrapiel, Escama tormentosa y la montura Anciano de Monte Alto."
+    },
+    "tips": [
+      "Asegúrate de tener Rango 3 en Ataduras de pellejo de guerra (1–75) y Cinturón de terrocuero (75–100) antes de fabricar en masa.",
+      "Completa toda la cadena de misiones de Peletería en Dalaran y Monte Alto para desbloquear la montura exclusiva Riendas de anciano de Monte Alto.",
+      "Puedes emparejar con Desuello o cambiar Sangre de Sargeras en el mercader de Dalaran por lotes de Cuero de Petrapiel.",
+      "Desencanta los objetos verdes y azules creados si tienes Encantamiento para recuperar Arkhana y Fragmentos de luz Ley."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue la montura Anciano de Monte Alto?",
+        "answer": "Al completar la cadena de misiones de Peletería de Legión en Dalaran y Monte Alto obtendrás el patrón/recompensa de las Riendas de anciano de Monte Alto."
+      },
+      {
+        "question": "¿Dónde compro el Rango 3 de Ataduras de pellejo de guerra?",
+        "answer": "Los Rangos 2 y 3 se desbloquean mediante vendedores de reputación de las Islas Abruptas, misiones de mundo de Peletería o la propia tienda de Dalaran."
+      },
+      {
+        "question": "¿Puedo usar Escama tormentosa en lugar de Cuero de Petrapiel?",
+        "answer": "Sí, las recetas equivalentes de malla con Escama tormentosa suben los mismos rangos y pueden salir más baratas según el precio de tu reino."
+      },
+      {
+        "question": "¿Dónde consigo las 50 Sangres de Sargeras del tramo 75–100?",
+        "answer": "En misiones de mundo de las Islas Abruptas, mazmorras/bandas de Legión y el encantamiento de hombros Bendición del cazador de sangre."
+      }
+    ],
     "steps": [
       {
         "min": 1,

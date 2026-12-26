@@ -780,7 +780,38 @@
     "expansionName": "Legión",
     "professionName": "Alquimia",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Alquimia (1-100) en Legión de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de Legión del 1 al 100 siguiendo las cadenas de misiones de Dalaran (Islas Abruptas) y aprovechando el sistema de Rangos de 1 a 3 estrellas. Reutiliza tus primeras pociones de sanación y maná para gastar muchas menos hierbas.",
+    "seoTitle": "Guía Alquimia Legión (1-100): Materiales | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Legión del 1 al 100: Semilla de yseralina, Rosa luz estelar, Frondasueño, misiones de Dalaran y sistema de Rangos 1 a 3.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Alquimia)",
+      "notes": "Recuerda visitar Dalaran de las Islas Abruptas (no Rasganorte). Completa las misiones iniciales como «Mezcla que te mezcla» para desbloquear las recetas de Rango 2 y los frascos."
+    },
+    "tips": [
+      "No vendas ni consumas las pociones de sanación y maná antiguas del principio: se reutilizan directamente en el tramo 15–20 (Poción de rejuvenecimiento antigua).",
+      "Desbloquear Rango 2 y Rango 3 en frascos y pociones te ahorra decenas de Rosa luz estelar y puede generar creaciones extra.",
+      "El Mercader de Sangre de Sargeras en Dalaran permite canjear cada Sangre por lotes de Rosa luz estelar, Aethril y Frondasueño.",
+      "Las misiones de Alquimia de Legión también desbloquean transmutaciones curiosas, como Transmutación: carne en mascota."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde están los instructores de Alquimia de Legión?",
+        "answer": "En la tienda de Alquimia de Dalaran de las Islas Abruptas (ten cuidado de no ir por error a la versión de Dalaran en Rasganorte)."
+      },
+      {
+        "question": "¿Cómo se desbloquea el Rango 2 de las recetas de Legión?",
+        "answer": "Completando la cadena de misiones de Alquimia que te asignan en Dalaran y en las distintas zonas de las Islas Abruptas."
+      },
+      {
+        "question": "¿Dónde consigo Semillas de yseralina rápido?",
+        "answer": "Todas las hierbas de las Islas Abruptas sueltan Semillas de yseralina extra al recolectarlas; también se pueden comprar baratas en subasta."
+      },
+      {
+        "question": "¿Cómo puedo ahorrar Rosa luz estelar en el tramo 70–100?",
+        "answer": "Consigue primero Rango 2 o 3 en tu frasco o utiliza la Sangre de Sargeras sobrante en el mercader de Dalaran para conseguir las hierbas sin pagar sobreprecio."
+      }
+    ],
     "steps": [
       {
         "min": 1,

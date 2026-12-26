@@ -947,7 +947,38 @@
     "expansionName": "Legión",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Herrería (1-100) en Legión de World of Warcraft.",
+    "description": "Guía de nivelación de Herrería de Legión (1–100) siguiendo las misiones de Dalaran y Monte Alto para forjar Barra de acero demoníaco y Guardarrenes de acero demoníaco (Rango 3). Además, explica cómo conseguir la montura exclusiva Arnés de núcleo de acero.",
+    "seoTitle": "Guía Herrería Legión (1-100): Acero | WOWGamerES",
+    "seoDescription": "Sube Herrería de Legión del 1 al 100: Mena de piedra Ley, Pizarra vil, Barra de acero demoníaco, Sangre de Sargeras y montura Arnés de núcleo.",
+    "trainer": {
+      "name": "Instructores de Herrería de Legión",
+      "location": "Dalaran (Islas Abruptas — La Forja) · Monte Alto (Forja de Sangre Tótems)",
+      "notes": "Las misiones de Herrería de Legión te llevarán a Monte Alto para aprender a trabajar la Pizarra vil y forjar Acero demoníaco."
+    },
+    "tips": [
+      "Completa las misiones de Herrería en Dalaran y Monte Alto para desbloquear la Barra de acero demoníaco y reducir el coste con recetas de Rango 3.",
+      "Si tienes Sangre de Sargeras sobrante, puedes cambiarla en el mercader de Dalaran por Mena de piedra Ley o Pizarra vil.",
+      "Una vez subas Herrería, puedes intentar conseguir la receta de la montura Arnés de núcleo de acero (Tichondrius, Bastión Nocturno).",
+      "Desencanta las piezas creadas en el tramo final si tienes un alter encantador para recuperar Arkhana y Cristales del caos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue la montura Arnés de núcleo de acero?",
+        "answer": "El diseño cae de Tichondrius en la banda El Bastión Nocturno (Suramar). Se fabrica con Barra de acero demoníaco, Sangre de Sargeras y piedra infernal."
+      },
+      {
+        "question": "¿Dónde se desbloquea Barra de acero demoníaco?",
+        "answer": "Completando la cadena de misiones de Herrería de Legión que comienza en Dalaran (Islas Abruptas) y continúa en Monte Alto."
+      },
+      {
+        "question": "¿Cómo farmear Sangre de Sargeras para el paso 60–100?",
+        "answer": "Mediante misiones de mundo de las Islas Abruptas, mazmorras/bandas de Legión y el encantamiento de hombros Bendición del cazador de sangre."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Herrería en Legión?",
+        "answer": "Minería, ya que te permite recolectar directamente la Mena de piedra Ley y la Pizarra vil en las Islas Abruptas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -666,7 +666,38 @@
     "expansionName": "Legión",
     "professionName": "Sastrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Sastrería (1-100) en Legión de World of Warcraft.",
+    "description": "Guía completa para subir Sastrería de Legión del 1 al 100. Aprovecha la Venda de filoseda y la Tablilla de filoseda (antiguas recetas de Primeros Auxilios) junto a las misiones de Dalaran y Suramar para desbloquear Filoseda imbuida y Cincho de filoseda imbuida (Rango 3).",
+    "seoTitle": "Guía Sastrería Legión (1-100): Filoseda | WOWGamerES",
+    "seoDescription": "Guía de Sastrería Legión (1-100): Seda shal'dorei, Venda de filoseda, Filoseda imbuida, Tablilla de filoseda, Sangre de Sargeras e instructores.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Sastrería)",
+      "notes": "Completa la cadena de misiones de Sastrería de Legión (Dalaran y Suramar) para aprender a tejer Filoseda imbuida y desbloquear recetas de Rango 2 y 3."
+    },
+    "tips": [
+      "Las recetas Venda de filoseda (1–30) y Tablilla de filoseda (60–90) son las antiguas recetas de Primeros Auxilios integradas en Sastrería y ofrecen puntos muy baratos.",
+      "Desbloquea Rango 3 en Cincho de filoseda y Cincho de filoseda imbuida antes de fabricar en masa para ahorrar Seda shal’dorei y Sangre de Sargeras.",
+      "Farmea Seda shal’dorei rápido en Suramar, bandas antiguas de Legión o cambiándola por Sangre de Sargeras en el mercader de Dalaran.",
+      "Desencanta los cinchos verdes/azules fabricados si tienes Encantamiento para recuperar Arkhana y Fragmentos de luz Ley."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende a fabricar Filoseda imbuida?",
+        "answer": "Completando la cadena de misiones de Sastrería de Legión que comienza en Dalaran y continúa por Suramar."
+      },
+      {
+        "question": "¿Dónde farmear Seda shal’dorei en grandes cantidades?",
+        "answer": "En los distritos de Suramar, las mazmorras y bandas antiguas de Legión, o usando Sangre de Sargeras en el mercader de Dalaran."
+      },
+      {
+        "question": "¿Por qué aparecen Venda de filoseda y Tablilla de filoseda en Sastrería?",
+        "answer": "Porque al eliminar Primeros Auxilios como profesión independiente, Blizzard trasladó sus recetas de vendas y tablillas directamente a Sastrería."
+      },
+      {
+        "question": "¿Cómo ahorrar Sangre de Sargeras en el tramo 90–100?",
+        "answer": "Consiguiendo Rango 3 en el Cincho de filoseda imbuida (o cualquier pieza de Filoseda imbuida en naranja) antes de fabricar las últimas unidades."
+      }
+    ],
     "steps": [
       {
         "min": 1,

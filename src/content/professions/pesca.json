@@ -392,19 +392,62 @@
     "expansionName": "Legión",
     "professionName": "Pesca",
     "maxLevel": 100,
-    "description": "La expansión definitiva para los pescadores gracias al artefacto Sotoviento.",
+    "description": "Guía completa para subir Pesca de Legión del 1 al 100 en las Islas Abruptas. Descubre las mejores zonas para cada pez, cómo usar cebos raros para completar el logro Pescador de las Islas Abruptas y cómo desbloquear la legendaria caña artefacto Pescador de luz interior.",
+    "seoTitle": "Guía Pesca Legión (1-100): Caña Artefacto | WOWGamerES",
+    "seoDescription": "Sube Pesca de Legión del 1 al 100: zonas de Islas Abruptas, peces raros con cebos, amigos pescadores y cómo conseguir el Pescador de luz interior.",
+    "trainer": {
+      "name": "Instructora de Pesca de Legión y Conjurer Margoss",
+      "location": "Dalaran (Islas Abruptas — Fuente y muelle flotante de Margoss)",
+      "notes": "Pesca en las Islas Abruptas para obtener cebos de peces raros; una vez completes el logro «Pescador de las Islas Abruptas» y tengas Pesca al máximo, desbloquearás la cadena de la caña artefacto Pescador de luz interior."
+    },
+    "tips": [
+      "Cada vez que pescas un pez raro en las Islas Abruptas y lo devuelves al agua, recibes +5 puntos instantáneos de Pesca de Legión: es la forma más rápida de llegar a 100.",
+      "Reúne los cebos raros de cada zona (Azsuna, Val’sharah, Tormenheim, Monte Alto, Suramar y mar abierto) para completar antes el logro «Pescador de las Islas Abruptas».",
+      "Visita el islote flotante de Margoss (norte de Dalaran) para conseguir cebos raros y la montura acuática Raya de agua salobre.",
+      "La caña artefacto Pescador de luz interior conserva sus utilidades: caminar sobre el agua, respiración acuática, aumento de velocidad de nado y teletransporte a bancos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue la caña artefacto Pescador de luz interior?",
+        "answer": "Debes alcanzar Pesca de Legión al máximo (100), completar el logro «Pescador de las Islas Abruptas» (todos los peces raros), pescar la Perla luminosa y completar su gesta en Dalaran."
+      },
+      {
+        "question": "¿Cómo subo de 1 a 100 en Pesca de Legión lo más rápido posible?",
+        "answer": "Compra o consigue cebos de peces raros de las Islas Abruptas y devuelve los peces raros al agua: cada uno te otorga +5 puntos de habilidad."
+      },
+      {
+        "question": "¿Dónde se consigue la montura Raya de agua salobre?",
+        "answer": "En el muelle flotante de Conjurer Margoss (junto a Dalaran de las Islas Abruptas), pescando Maná ahogado para subir su reputación a Mejor amigo."
+      },
+      {
+        "question": "¿Siguen funcionando las ventajas del Pescador de luz interior?",
+        "answer": "Sí, al equiparla mantiene sus pasivas de respiración y velocidad bajo el agua, además de su capacidad para caminar sobre el agua."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 40,
+        "max": 30,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 40: Azsuna y Val'sharah</div>Pesca <b>Koi escama de reina</b>."
+        "description": "<div class=\"step-title\">Pesca 1 – 30: Azsuna y Val'sharah</div>Pesca en bancos de <b>Koi escama de reina</b> (Azsuna) y <b>Perquita branquiamusgo</b> (Val'sharah) para iniciar tu colección de peces y cebos raros."
       },
       {
-        "min": 40,
+        "min": 30,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 30 – 60: Tormenheim y Monte Alto</div>Busca bancos de <b>Raya tormentosa</b> en las costas de <b>Tormenheim</b> y <b>Salmón de Monte Alto</b> en los ríos de montaña."
+      },
+      {
+        "min": 60,
+        "max": 85,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 60 – 85: Suramar y mar abierto</div>Pesca <b>Barracuda negra</b> y <b>Pez rúnico</b> mientras completas los peces raros del logro <b>Pescador de las Islas Abruptas</b> (devolver cada pez raro al agua da +5 puntos)."
+      },
+      {
+        "min": 85,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 40 – 100: Artifact Hunt</div>Céntrate en el <b>Salmón del Monte Alto</b> para la Caña Sotoviento."
+        "description": "<div class=\"step-title\">Pesca 85 – 100: Caña artefacto Pescador de luz interior</div>Completa el logro, pesca la <b>Perla luminosa</b> y realiza la gesta de Dalaran para conseguir la caña artefacto <b>Pescador de luz interior</b> (y visita a Margoss para la montura <b>Raya de agua salobre</b>)."
       }
     ]
   },

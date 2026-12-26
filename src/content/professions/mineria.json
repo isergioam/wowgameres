@@ -443,14 +443,63 @@
     "expansionName": "Legión",
     "professionName": "Minería",
     "maxLevel": 100,
-    "description": "Rangos de minería en las Islas Quebradas.",
+    "description": "Rutas completas de Minería en Legión (1–100) con mapa para las Islas Abruptas y Argus. Farmearás Mena de piedra Ley, Pizarra vil y Empyrium mientras completas las misiones de Rango 2 y 3 en Dalaran para obtener más mineral y Sangre de Sargeras por nodo.",
+    "seoTitle": "Guía Minería Legión (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Legión (1-100) con mapa: Mena de piedra Ley, Pizarra vil y Empyrium en Azsuna, Monte Alto, Tormenheim, Suramar y Argus.",
+    "trainer": {
+      "name": "Instructores de Minería de Legión",
+      "location": "Dalaran (Islas Abruptas — La Forja)",
+      "notes": "Al picar Piedra Ley y Pizarra vil en las Islas Abruptas conseguirás objetos de misión para desbloquear Rangos 2 y 3 y aumentar las menas y Sangre de Sargeras por nodo."
+    },
+    "tips": [
+      "Aplica el encantamiento de guantes Minería de Legión para picar filones casi al instante y mejorar tu producción por hora.",
+      "Completa siempre las misiones de Rango 2 y Rango 3 que te caen de los nodos: te permiten obtener más menas y Sangre de Sargeras adicional.",
+      "Las vetas de Pizarra vil abundan especialmente en las zonas corruptas de Suramar, cuevas de Monte Alto y la Costa Abrupta.",
+      "Empareja Minería con Herrería, Ingeniería o Joyería (prospectando menas en bruto) para ahorrar oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se farmea Pizarra vil más rápido?",
+        "answer": "En el sector oeste/vil de Suramar, cuevas de Monte Alto y Costa Abrupta, buscando los filones verdes oscuros."
+      },
+      {
+        "question": "¿Para qué sirve el Empyrium de Argus?",
+        "answer": "Es el mineral exclusivo de Argus (parche 7.3) utilizado en recetas de nivel alto de Herrería y en Prospección de gemas raras de Argus."
+      },
+      {
+        "question": "¿En Legión hace falta fundir las menas?",
+        "answer": "No. Todas las profesiones de Legión consumen directamente Mena de piedra Ley, Pizarra vil y Empyrium en bruto."
+      },
+      {
+        "question": "¿Cómo consigo Sangre de Sargeras picando menas?",
+        "answer": "Desbloqueando el Rango 2 de Minería en las distintas vetas de las Islas Abruptas mediante las misiones que sueltan los propios nodos."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/legion_mining.png",
+        "description": "<div class=\"step-title\">Minería 1 – 25: Azsuna y Val'sharah</div>Mina <strong>Mena de piedra Ley</strong> en las laderas, costas y caminos de estas zonas iniciales para activar tus misiones de rango."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 25 – 50: Monte Alto</div>Recorre las rutas circulares de montaña para recolectar <strong>Piedra Ley</strong> y las primeras vetas de <strong>Pizarra vil</strong> en las cuevas."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 75: Tormenheim y Suramar</div>Busca <strong>Pizarra vil</strong> en las zonas corruptas de <b>Suramar</b> y las laderas de <b>Tormenheim</b> mientras subes tus técnicas a Rango 2 y 3."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 100: Islas Quebradas</div>Céntrate en Piedra ley y Pizarra vil.",
-        "routeImage": "/images/routes/legion_mining.png"
+        "description": "<div class=\"step-title\">Minería 75 – 100: Costa Abrupta y Argus</div>Completa hasta 100 picando filones ricos (con caída extra de <b>Sangre de Sargeras</b>) y <strong>Empyrium</strong> en <b>Argus</b>."
       }
     ]
   },

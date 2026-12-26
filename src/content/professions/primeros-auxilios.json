@@ -462,15 +462,54 @@
     "expansionName": "Legión",
     "professionName": "Primeros Auxilios",
     "maxLevel": 100,
-    "description": "La última era de los Primeros Auxilios independientes.",
+    "description": "Legión fue la última expansión en incluir Primeros Auxilios como profesión secundaria independiente (1–100), usando Seda shal’dorei para fabricar Vendas de filoseda y Tablilla de filoseda. En World of Warcraft Retail actual todas estas recetas se integraron dentro de Sastrería de Legión.",
+    "seoTitle": "Guía Primeros Auxilios Legión (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios en Legión (1-100): Seda shal'dorei, Vendas de filoseda, misiones históricas de rescate y su integración en Sastrería.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios (Legión) / Sastrería en Retail",
+      "location": "Dalaran (Islas Abruptas)",
+      "notes": "En World of Warcraft Retail actual, Primeros Auxilios fue eliminado como profesión independiente; las recetas de Venda de filoseda y Tablilla de filoseda pasaron a Sastrería de Legión."
+    },
+    "tips": [
+      "En Retail actual encontrarás la Venda de filoseda y la Tablilla de filoseda directamente dentro de la profesión Sastrería de Legión.",
+      "La Seda shal’dorei se farmea muy rápido en las calles de Suramar, en Azsuna y limpiando bandas antiguas de Legión.",
+      "Las antiguas misiones de campo de rescate de heridos de Legión pasaron a ser Proezas de fuerza tras la desaparición de la profesión.",
+      "Si quieres completar los rangos de Legión en Retail, revisa nuestra guía de Sastrería Legión (1–100)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué pasó con Primeros Auxilios después de Legión?",
+        "answer": "Al lanzarse Battle for Azeroth Blizzard eliminó Primeros Auxilios como profesión secundaria y trasladó la fabricación de vendas y tablillas a Sastrería."
+      },
+      {
+        "question": "¿Qué material usaban realmente las vendas de Legión?",
+        "answer": "Seda shal’dorei, obtenida de humanoides en todas las Islas Abruptas (sobre todo Suramar)."
+      },
+      {
+        "question": "¿Se pueden seguir completando las misiones antiguas de rescate?",
+        "answer": "No; las misiones y logros de campo exclusivos de Primeros Auxilios de Legión se convirtieron en Proezas de fuerza legadas."
+      },
+      {
+        "question": "¿Dónde encontrar la receta de Venda de filoseda hoy en día?",
+        "answer": "Directamente en el instructor de Sastrería de Legión en Dalaran (Islas Abruptas)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {
+          "Seda shal'dorei": 75
+        },
+        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 50: Primeras Vendas de filoseda</div>Utiliza <b>Seda shal'dorei</b> de las Islas Abruptas para fabricar <span class=\"recipe-name\">Vendas de filoseda</span>."
+      },
+      {
+        "min": 50,
         "max": 100,
         "mats": {
-          "Seda vil": 150
+          "Seda shal'dorei": 75
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 100</div><br>Fabrica <span class=\"recipe-name\">Vendas de seda vil</span>. Es el último rango de esta histórica profesión secundaria."
+        "description": "<div class=\"step-title\">Primeros Auxilios 50 – 100: Integración en Sastrería</div>Remata hasta 100 con <span class=\"recipe-name\">Vendas de filoseda</span> y tablillas (en Retail actual estas recetas se encuentran dentro de Sastrería de Legión)."
       }
     ]
   },

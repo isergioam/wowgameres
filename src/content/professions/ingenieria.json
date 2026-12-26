@@ -856,7 +856,38 @@
     "expansionName": "Legión",
     "professionName": "Ingeniería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Ingeniería (1-100) en Legión de World of Warcraft.",
+    "description": "Guía para subir Ingeniería de Legión del 1 al 100 con Carga de pólvora (Rango 3). Además de ser rápida, la cadena de misiones de Dalaran desbloquea herramientas únicas como el robot modular Atracador (Reaves), el Pilón de errores y el Generador de agujeros de gusano: Argus.",
+    "seoTitle": "Guía Ingeniería Legión (1-100): Atracador | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Legión (1-100): Carga de pólvora, Mena de piedra Ley, módulo Atracador (Reaves), Pilón de errores y teletransporte a Argus.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Ingeniería)",
+      "notes": "Completa las misiones de Ingeniería en Dalaran y Azsuna para desbloquear los módulos del robot Atracador (Reaves) y las recetas de Rango 2 y 3."
+    },
+    "tips": [
+      "Compra los 2.800 Cartuchos explosivos descomunales al vendedor de suministros junto al instructor: nunca los compres inflados en la casa de subastas.",
+      "Asegúrate de desbloquear Carga de pólvora (Rango 3) antes de fabricar en masa para gastar mucha menos Mena de piedra Ley.",
+      "Completa la cadena de misiones de Atracador (Reaves) para tener reparación, banco/correo portátil, modo combate y teletransporte a las Islas Abruptas.",
+      "En Argus puedes aprender el Generador de agujeros de gusano: Argus, ideal para desplazarte rápido al farmear monturas y bandas antiguas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué hace el robot modular Atracador (Reaves)?",
+        "answer": "Es una herramienta de Ingeniería de Legión que admite módulos intercambiables: reparación, modo comida, agujero de gusano, modo fiesta y combate."
+      },
+      {
+        "question": "¿Dónde compro los Cartuchos explosivos descomunales?",
+        "answer": "Directamente en el vendedor de suministros de Ingeniería junto al instructor en Dalaran (Islas Abruptas)."
+      },
+      {
+        "question": "¿Cómo se consigue el Generador de agujeros de gusano: Argus?",
+        "answer": "Mediante los instructores y misiones de Ingeniería de Argus (esquema obtenido de enemigos/vendedores de Argus)."
+      },
+      {
+        "question": "¿Para qué sirve el Pilón de errores de Ingeniería de Legión?",
+        "answer": "Permite resucitar a los compañeros caídos fuera de combate en mazmorras o bandas, siendo una gran utilidad incluso en expansiones posteriores."
+      }
+    ],
     "steps": [
       {
         "min": 1,

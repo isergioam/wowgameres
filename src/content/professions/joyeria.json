@@ -576,7 +576,38 @@
     "expansionName": "Legión",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Joyería (1-100) en Legión de World of Warcraft.",
+    "description": "Guía de nivelación de Joyería de Legión (1–100) desde las misiones iniciales de Dalaran (Islas Abruptas) hasta las gargantillas de clase de Rango 3. Aprende a prospectar Mena de piedra Ley y Pizarra vil para conseguir gemas comunes y raras (Espinela caótica, Sangrarita y Pandemonita).",
+    "seoTitle": "Guía Joyería Legión (1-100): Gemas | WOWGamerES",
+    "seoDescription": "Guía de Joyería Legión (1-100): Prospección de Piedra Ley y Pizarra vil, Espinela caótica, Sangrarita, Pandemonita, Sangre de Sargeras y Dalaran.",
+    "trainer": {
+      "name": "Instructores de Joyería de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Joyería)",
+      "notes": "La cadena de misiones de Joyería en Dalaran desbloquea los anillos, colgantes y el juguete Joya artesanal, además de técnicas de Rango 2 y 3."
+    },
+    "tips": [
+      "Al prospectar, Mena de piedra Ley produce sobre todo gemas comunes mientras que Pizarra vil ofrece una probabilidad mucho mayor de gemas raras (Espinela caótica, Sangrarita y Pandemonita).",
+      "Desbloquea Rango 2 y 3 en tus anillos y colgantes antes de fabricar en masa: reduce drásticamente el gasto de gemas y Sangre de Sargeras.",
+      "La cadena de misiones de Joyería en Dalaran te recompensa con el juguete «Joya artesanal», uno de los coleccionables más curiosos de la expansión.",
+      "Desencanta los anillos y colgantes verdes/azules que fabriques si tienes Encantamiento para recuperar Arkhana y Fragmentos de luz Ley."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué es mejor prospectar: Piedra Ley o Pizarra vil?",
+        "answer": "Piedra Ley es más barata y ideal para gemas comunes (tramo 1–35); Pizarra vil es clave si buscas gemas raras como Espinela caótica, Sangrarita y Pandemonita."
+      },
+      {
+        "question": "¿Cómo se consiguen las recetas de Rango 2 y 3 de Joyería?",
+        "answer": "Mediante los vendedores de reputación de las Islas Abruptas, misiones de mundo de Joyería y la cadena de misiones en Dalaran."
+      },
+      {
+        "question": "¿Dónde farmear Sangre de Sargeras para el tramo 95–100?",
+        "answer": "Misiones de mundo, mazmorras/bandas de Legión y el encantamiento de hombros Bendición del cazador de sangre."
+      },
+      {
+        "question": "¿Qué es el juguete Joya artesanal?",
+        "answer": "Un minijuego (similar a Bejeweled) que se desbloquea completando las misiones de Joyería de Dalaran en Legión."
+      }
+    ],
     "steps": [
       {
         "min": 1,

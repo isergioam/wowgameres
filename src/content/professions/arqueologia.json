@@ -192,19 +192,62 @@
     "expansionName": "Legión",
     "professionName": "Arqueología",
     "maxLevel": 100,
-    "description": "La era dorada de la arqueología con misiones de historia únicas y monturas espectaculares.",
+    "description": "Guía completa de Arqueología en Legión (1–100). A diferencia de otras expansiones, Legión ofrece misiones quincenales con recompensa asegurada en Dalaran de las Islas Abruptas y tres razas principales (Altonato, Tauren de Monte Alto y Demonios), incluyendo la montura Espíritu de Eche’ro.",
+    "seoTitle": "Guía Arqueología Legión (1-100): Eche'ro | WOWGamerES",
+    "seoDescription": "Guía de Arqueología en Legión (1-100): misiones quincenales de Dalaran, montura Espíritu de Eche'ro, razas Altonato, Monte Alto y Demonios.",
+    "trainer": {
+      "name": "Instructora de Arqueología de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Arqueología)",
+      "notes": "Cada dos semanas ofrece una misión de Arqueología de Legión en una zona concreta de las Islas Abruptas con recompensas exclusivas (monturas, juguetes, mascotas o poder)."
+    },
+    "tips": [
+      "Revisa cada dos semanas a la instructora de Arqueología en Dalaran (Islas Abruptas) para ver qué misión quincenal está activa y su recompensa.",
+      "Para conseguir la montura voladora Espíritu de Eche’ro solo necesitas aceptar su misión en Monte Alto cuando entre en rotación: no requiere nivel alto de Arqueología.",
+      "Completar 8 misiones quincenales distintas otorga el logro «Esta parte hacia arriba», necesario para una apariencia de arma artefacto de Legión.",
+      "Desbloquear el vuelo en las Islas Abruptas acelera enormemente tanto las excavaciones como la rotación de fragmentos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue la montura Espíritu de Eche’ro?",
+        "answer": "Cuando está activa su misión quincenal en Dalaran (Islas Abruptas), viaja a Monte Alto y reúne los 600 fragmentos de hueso de Eche’ro excavando en los yacimientos de la zona."
+      },
+      {
+        "question": "¿Qué razas arqueológicas existen en Legión?",
+        "answer": "Tres: Altonato (Azsuna, Val’sharah y Suramar), Tauren de Monte Alto (Monte Alto) y Demonios (Tormenheim y zonas viles)."
+      },
+      {
+        "question": "¿Para qué sirve el logro «Esta parte hacia arriba»?",
+        "answer": "Al completar 8 misiones quincenales diferentes de Arqueología en Legión desbloqueas un color exclusivo de apariencia para tus armas artefacto."
+      },
+      {
+        "question": "¿Cada cuánto cambia la misión de Arqueología de Dalaran?",
+        "answer": "La rotación cambia cada dos semanas en el reinicio semanal de tu región, en un ciclo fijo de misiones."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 50,
+        "max": 35,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 1 – 50: Azsuna y Val'sharah</div>Investiga a los <b>Altonato</b>."
+        "description": "<div class=\"step-title\">Arqueología 1 – 35: Azsuna y Val'sharah</div>Investiga excavaciones de los <b>Altonato</b> en las ruinas élficas y bosques de estas dos zonas iniciales."
       },
       {
-        "min": 50,
+        "min": 35,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Arqueología 35 – 65: Monte Alto</div>Excava fragmentos de los <b>Tauren de Monte Alto</b>, clave para completar la misión quincenal del <b>Espíritu de Eche'ro</b> cuando entra en rotación."
+      },
+      {
+        "min": 65,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 50 – 100: Monte Alto y Tormenheim</div>Busca artefactos de los <b>Tauren de Monte Alto</b> y de los <b>Vrykul</b>."
+        "description": "<div class=\"step-title\">Arqueología 65 – 100: Tormenheim y Suramar</div>Completa excavaciones de <b>Demonios</b> y <b>Altonato</b> para llegar a 100 y avanzar en las misiones quincenales."
+      },
+      {
+        "min": 100,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Recompensas quincenales destacadas:</div><ul><li><b>Espíritu de Eche'ro:</b> Montura espectral voladora en Monte Alto.</li><li><b>Esta parte hacia arriba:</b> 8 misiones quincenales para una apariencia de artefacto.</li><li><b>Coleccionables:</b> Mascota <b>Vermis de maná</b>, juguetes y reliquias exclusivas.</li></ul>"
       }
     ]
   },

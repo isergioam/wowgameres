@@ -536,7 +536,38 @@
     "expansionName": "Legión",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Inscripción (1-100) en Legión de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción de Legión (1–100) usando molido masivo de hierbas de las Islas Abruptas para obtener Pigmento rosado y Pigmento cetrino. Sube con Escrito de la mente tranquila y Runas Vantus (Rango 3) mientras desbloqueas glifos cosméticos muy demandados.",
+    "seoTitle": "Guía Inscripción Legión (1-100): Glifos | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Legión del 1 al 100: molido masivo de hierbas, Pigmento rosado y cetrino, Escrito de la mente tranquila y Runas Vantus.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Inscripción)",
+      "notes": "Completa las misiones de Inscripción en Dalaran para desbloquear técnicas de molido masivo, glifos de clase y recetas de Runas Vantus."
+    },
+    "tips": [
+      "Para obtener Pigmento rosado al mejor precio, compra la hierba más barata de Legión (habitualmente Aethril o Frondasueño) y usa el molido masivo.",
+      "Si buscas Pigmento cetrino (el más escaso), Fjarnskaggl y Flor de raposa suelen ofrecer mejor rendimiento al moler.",
+      "Las recetas de Runas Vantus de Rango 3 caen de jefes de banda de Legión o misiones de mundo y reducen mucho los materiales del tramo 40–100.",
+      "Aprovecha las técnicas de glifos cosméticos de Legión (como marcas de druida y chamán) que se venden bien en subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué hierbas dan más Pigmento cetrino en Legión?",
+        "answer": "Fjarnskaggl, Flor de raposa y Rosa luz estelar suelen tener mejor tasa de Pigmento cetrino que Aethril o Frondasueño."
+      },
+      {
+        "question": "¿Cómo se desbloquea el molido masivo de hierbas de Legión?",
+        "answer": "Completando las misiones iniciales de Inscripción en Dalaran (Islas Abruptas) o comprando la técnica al instructor."
+      },
+      {
+        "question": "¿Dónde caen los Rangos 2 y 3 de las Runas Vantus?",
+        "answer": "Principalmente en misiones de mundo de Inscripción y jefes de banda de las Islas Abruptas."
+      },
+      {
+        "question": "¿Qué objetos cosméticos destacados tiene Inscripción de Legión?",
+        "answer": "Múltiples glifos de clase muy populares (efectos de hechizo y formas de druida/mascota) que mantienen salida constante en subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,

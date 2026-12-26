@@ -496,15 +496,67 @@
     "expansionName": "Legión",
     "professionName": "Cocina",
     "maxLevel": 100,
-    "description": "Gastronomía mística con la ayuda de Nomi en Dalaran.",
+    "description": "Guía completa para subir Cocina de Legión del 1 al 100 en las Islas Abruptas. Desbloquea recetas mediante misiones de zona, entrega ingredientes a Nomi en la cocina de Dalaran para descubrir Rangos 2 y 3 y prepara platos clave como Tártar de oso y Banquete abundante de Suramar.",
+    "seoTitle": "Guía Cocina Legión (1-100): Nomi y Rangos | WOWGamerES",
+    "seoDescription": "Sube Cocina de Legión del 1 al 100: investigaciones con Nomi en Dalaran, carne y pescado de Islas Abruptas, Rangos 1 a 3 y Banquete de Suramar.",
+    "trainer": {
+      "name": "Nomi e Instructores de Cocina de Legión",
+      "location": "Dalaran (Islas Abruptas — Cocina de la posada)",
+      "notes": "Completa la misión introductoria de Nomi en Dalaran tras aprender tus primeras recetas en las Islas Abruptas para desbloquear su cocina de investigación."
+    },
+    "tips": [
+      "Aprende primero todas las recetas base en misiones de Azsuna, Val’sharah, Monte Alto, Tormenheim y Suramar para que Nomi pueda investigar sus Rangos 2 y 3.",
+      "Dale a Nomi únicamente el ingrediente asociado a la receta que quieres descubrir (así aumentas tus probabilidades entre tanta comida quemada).",
+      "La receta de Tártar de oso (obtenida en Tormenheim) sigue siendo muy querida para correr mazmorras antiguas por su bonus de velocidad al matar enemigos.",
+      "Puedes comprar carne y pescado de Legión directamente con Sangre de Sargeras al mercader de Dalaran."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea la mesa de investigación de Nomi?",
+        "answer": "Necesitas aprender al menos 6 recetas de Cocina de las Islas Abruptas (mediante misiones de zona o botín) y completar la misión de introducción de Nomi en Dalaran."
+      },
+      {
+        "question": "¿Por qué Nomi me devuelve comida quemada casi siempre?",
+        "answer": "Es el comportamiento normal de su investigación en Legión: cada pedido tiene una probabilidad baja de descubrir receta nueva o Rango 2/3, pero sigue dando platos que te permiten avanzar."
+      },
+      {
+        "question": "¿Dónde se consigue la receta de Tártar de oso?",
+        "answer": "Cae en un enemigo raro de Tormenheim llamado el Rey oso o como parte de su cadena de Cocina en las Islas Abruptas."
+      },
+      {
+        "question": "¿Qué es el Banquete abundante de Suramar?",
+        "answer": "Es el gran banquete de banda de Legión, muy útil para cerrar los últimos puntos hasta 100 junto a los platos avanzados de Rango 2 y 3."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 25,
         "mats": {
-          "Seda vil": 100
+          "Solomillo de bestia magro": 40
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 100: Islas Quebradas</div>Investiga con Nomi en Dalaran. Prepárate para quemar comida hasta descubrir los Rango 3."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Recetas iniciales de las Islas Abruptas</div>Consigue tus primeras recetas en misiones de Azsuna, Val'sharah o Monte Alto y empieza cocinando carne de bestia (<span class=\"recipe-name\">Solomillo de bestia magro</span>) y suministros de vendedor."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Solomillo de bestia magro": 20,
+          "Salmón de Monte Alto": 40
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Pescado e investigación con Nomi</div>Combina carne con pescado de Legión (<span class=\"recipe-name\">Salmón de Monte Alto</span>, Koi escama de reina o Raya tormentosa) mientras entregas ingredientes a <b>Nomi</b> en Dalaran para desbloquear Rangos 2."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Recetas de estadísticas de Rango 2</div>Prepara comidas descubiertas con Nomi o en cadenas de Tormenheim y Suramar (como <b>Tártar de oso</b>, ideal para ganar velocidad al limpiar contenido antiguo)."
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 75 – 100: Rango 3 y Banquete de Suramar</div>Alcanza el nivel 100 cocinando platos avanzados y el <b>Banquete abundante de Suramar</b>, apoyándote en el mercader de <b>Sangre de Sargeras</b> de Dalaran si te faltan ingredientes."
       }
     ]
   },

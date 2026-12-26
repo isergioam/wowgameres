@@ -463,14 +463,63 @@
     "expansionName": "Legión",
     "professionName": "Herboristería",
     "maxLevel": 100,
-    "description": "Busca plantas místicas en las Islas Quebradas.",
+    "description": "Rutas completas de Herboristería en Legión (1–100) por las Islas Abruptas y Argus. Descubre dónde crece cada hierba (Aethril, Frondasueño, Flor de raposa, Fjarnskaggl, Rosa luz estelar y Gloria astral) y por qué es vital subir la Rosa luz estelar a Rango 3.",
+    "seoTitle": "Guía Herboristería Legión (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Legión (1-100): Aethril, Frondasueño, Flor de raposa, Fjarnskaggl, Rosa luz estelar en Suramar y misiones de Rango 3.",
+    "trainer": {
+      "name": "Instructora de Herboristería de Legión",
+      "location": "Dalaran (Islas Abruptas — Tienda de Herboristería)",
+      "notes": "Al recoger cada tipo de hierba en las Islas Abruptas irás obteniendo objetos de misión para desbloquear sus Rangos 2 y 3, además de Semillas de yseralina y Sangre de Sargeras."
+    },
+    "tips": [
+      "Subir Rosa luz estelar a Rango 3 es prioritario en Legión: en Rango 1 y 2 muchos nodos fallan y solo te entregan Polvo de luz estelar.",
+      "Encanta tus guantes con Herboristería de Legión para recolectar cada planta en una fracción de segundo.",
+      "Guarda todas las Semillas de yseralina que suelten los nodos: te sirven para subir Alquimia de Legión del 1 al 50.",
+      "Con Rango 2 o 3 en las hierbas de las Islas Abruptas empezarás a recibir Sangre de Sargeras adicional al recoger."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué mi Rosa luz estelar se rompe en Polvo de luz estelar?",
+        "answer": "Porque todavía tienes la técnica en Rango 1 o Rango 2. Al completar su misión de Rango 3 (obtenida recogiendo en Suramar) siempre obtendrás hierbas completas."
+      },
+      {
+        "question": "¿Dónde se farmea Fjarnskaggl?",
+        "answer": "Exclusivamente en Tormenheim, especialmente en las laderas rocosas del norte y alrededor de Valdisdall."
+      },
+      {
+        "question": "¿Para qué sirve la Gloria astral de Argus?",
+        "answer": "Es la hierba de nivel final de Legión en Argus, muy útil para el tramo 75–100, pociones avanzadas y molido de Inscripción."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Herboristería de Legión?",
+        "answer": "Alquimia (aprovecha directamente Semillas de yseralina, Aethril, Frondasueño y Rosa luz estelar) o Inscripción (molido masivo)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Azsuna</div>Recolecta <strong>Aethril</strong> en campo abierto por todo <b>Azsuna</b>; recuerda que cualquier nodo de Legión también suelta <b>Semillas de yseralina</b>."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 25 – 50: Val'sharah y Monte Alto</div>Recoge <strong>Frondasueño</strong> en los bosques de <b>Val'sharah</b> y <strong>Flor de raposa</strong> en las laderas de <b>Monte Alto</b>."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 50 – 75: Tormenheim</div>Farmea <strong>Fjarnskaggl</strong> en las zonas rocosas y laderas del norte y centro de <b>Tormenheim</b>."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 100: Islas Quebradas</div>Busca <strong>Fjarnskaggl y Rosa luz estelar</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 75 – 100: Suramar y Argus</div>Recolecta <strong>Rosa luz estelar</strong> en <b>Suramar</b> (subirla a Rango 3 evita que se convierta en polvo) y <strong>Gloria astral</strong> en <b>Argus</b> para cerrar hasta 100."
       }
     ]
   },
