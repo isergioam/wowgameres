@@ -315,14 +315,63 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Minería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Minería en Pandaria.",
+    "description": "Rutas completas de Minería en Mists of Pandaria (1–75 en Retail / 525–600 en MoP Classic) con mapa de recolección. Aprende dónde farmear Hierro fantasma, Kyparita y Trillium blanco y negro, y cómo aprovechar la fundición en forja para ganar puntos rápidos.",
+    "seoTitle": "Guía Minería Pandaria MoP (1-75): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Pandaria (MoP) 1-75 / 525-600 con mapa: Hierro fantasma en Bosque de Jade y Cuatro Vientos, Kyparita y Trillium en Kun-Lai y el Valle.",
+    "trainer": {
+      "name": "Instructores de Minería de Pandaria",
+      "location": "El Bosque de Jade · Valle de los Cuatro Vientos · Santuarios",
+      "notes": "Aprende Minería de Pandaria (Maestro Zen, 525–600 en Classic). También puedes fundir Barras de hierro fantasma y Barras de trillium en la forja para ganar puntos extra."
+    },
+    "tips": [
+      "Fundir Mena de hierro fantasma y Mena de trillium (blanco + negro) en la forja te regala puntos rápidos de habilidad sin necesidad de dar tantas vueltas.",
+      "El Bosque de Jade y el Valle de los Cuatro Vientos tienen rutas muy densas de Hierro fantasma; si buscas Kyparita, céntrate en Estepas de Tong Long y Desierto del Pavor.",
+      "En tu granja de Los Labradores (El Alcor) puedes plantar Semillas de escama de serpiente para cosechar menas de Hierro fantasma y Trillium todos los días.",
+      "Empareja Minería con Herrería, Ingeniería o Joyería (prospectando Hierro fantasma en bruto sin fundir) para sacar el máximo partido a cada nodo."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se encuentran los filones de Trillium blanco y negro?",
+        "answer": "Aparecen principalmente en las cordilleras y zonas elevadas de Cumbres de Kun-Lai, Valle de la Flor Eterna y Estepas de Tong Long."
+      },
+      {
+        "question": "¿A qué nivel equivale Minería 1–75 en MoP Classic?",
+        "answer": "Equivale a los niveles 525–600 (Maestro Zen) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿Para qué sirve la Kyparita?",
+        "answer": "Se utiliza en recetas específicas de Ingeniería, Joyería y Herrería, y suele encontrarse alrededor de las raíces de los grandes árboles kyparita del Desierto del Pavor."
+      },
+      {
+        "question": "¿Conviene fundir el Hierro fantasma antes de venderlo?",
+        "answer": "No siempre: los joyeros necesitan la mena en bruto para prospectar, así que compara siempre en subasta el precio de la mena frente al de la barra."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/mop_ghost_iron.webp",
+        "description": "<div class=\"step-title\">Minería 1 – 25: El Bosque de Jade</div>Busca filones de <strong>Hierro fantasma</strong> por las laderas, acantilados y costas del norte y centro del mapa."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 25 – 50: Valle de los Cuatro Vientos y Kun-Lai</div>Recorre los bordes montañosos para picar <strong>Hierro fantasma rico</strong> y aprovecha la forja para fundir barras y ganar puntos extra."
+      },
+      {
+        "min": 50,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 65: Estepas de Tong Long y Desierto del Pavor</div>Mina <strong>Kyparita</strong> alrededor de las raíces de los grandes árboles kyparita junto con filones abundantes de Hierro fantasma."
+      },
+      {
+        "min": 65,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 75: Hierro Fantasma</div>Busca <strong>Hierro Fantasma</strong> en el Bosque de Jade.",
-        "routeImage": "/images/routes/mop_ghost_iron.webp"
+        "description": "<div class=\"step-title\">Minería 65 – 75: Valle de la Flor Eterna y Cumbres de Kun-Lai</div>Busca nodos de <strong>Trillium blanco y negro</strong> en las cordilleras y funde <strong>Barras de trillium</strong> para completar hasta 75 (600 en Classic)."
       }
     ]
   },

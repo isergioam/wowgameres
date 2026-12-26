@@ -335,14 +335,63 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Herboristería",
     "maxLevel": 75,
-    "description": "Busca las hierbas exóticas de Pandaria.",
+    "description": "Guía de rutas de Herboristería en Mists of Pandaria (1–75 en Retail / 525–600 en MoP Classic). Aprende en qué zona crece cada planta (Hoja de té verde, Amapola de lluvia, Hierbaseda, Lirio de las nieves y Seta del inocente) y dónde encontrar el valioso Loto dorado.",
+    "seoTitle": "Guía Herboristería Pandaria MoP (1-75) | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Pandaria (MoP) 1-75 / 525-600: Hoja de té verde, Hierbaseda, Lirio de las nieves, Seta del inocente y Loto dorado.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Pandaria",
+      "location": "El Bosque de Jade · Valle de los Cuatro Vientos · Santuarios",
+      "notes": "Aprende Herboristería de Pandaria (Maestro Zen, 525–600 en Classic). En Pandaria también puedes plantar semillas de hierbas en tu granja de El Alcor."
+    },
+    "tips": [
+      "Todas las hierbas de Pandaria tienen probabilidad de otorgar un Loto dorado extra al recogerlas; además, en tu granja de El Alcor puedes plantar Semillas de enigma para conseguir Lotos diarios.",
+      "Recuerda activar «Buscar hierbas» en el minimapa y usar la Pala de herborista o encantamiento de guantes en MoP Classic para reducir el tiempo de recolección.",
+      "La Seta del inocente crece pegada a las bases de árboles y raíces en Desierto del Pavor y el Bosque de Jade, mientras que Amapola de lluvia prefiere ríos y estanques.",
+      "Empareja Herboristería con Alquimia o Inscripción para transformar todas tus plantas en frascos, Acero vivo o Tinta onírica."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se consigue Loto dorado en Pandaria?",
+        "answer": "Puede caer al azar al recolectar cualquier hierba de Pandaria (con mayor frecuencia en zonas de nivel alto como Valle de la Flor Eterna y Desierto del Pavor), plantando Semillas de enigma en El Alcor o canjeando Espíritus de armonía."
+      },
+      {
+        "question": "¿A qué nivel equivale Herboristería 1–75 en MoP Classic?",
+        "answer": "Equivale a los niveles 525–600 (Maestro Zen) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿Qué planta se usa más para moler tinta en Inscripción?",
+        "answer": "Hoja de té verde y Hierbaseda suelen ser las más abundantes y económicas para moler Pigmento umbrío y crear Tinta onírica."
+      },
+      {
+        "question": "¿Sirve la granja de El Alcor para subir Herboristería?",
+        "answer": "No otorga puntos de habilidad al cosechar, pero te regala lotes diarios de hierbas de Pandaria (incluyendo Loto dorado) gratis para Alquimia o Inscripción."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 20,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 20: El Bosque de Jade</div>Recolecta <strong>Hoja de té verde</strong> a lo largo de los caminos y <strong>Amapola de lluvia</strong> junto a ríos, cascadas y estanques."
+      },
+      {
+        "min": 20,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 20 – 45: Valle de los Cuatro Vientos y Espesura Krasarang</div>Recorre los campos abiertos y orillas de estos dos mapas para recoger <strong>Hierbaseda</strong> en gran cantidad."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 45 – 60: Cumbres de Kun-Lai</div>Busca <strong>Lirio de las nieves</strong> en las laderas, pasos de montaña nevados y mesetas elevadas de Kun-Lai."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 75: Bosque de Jade</div>Recolecta <strong>Hoja de té verde</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 60 – 75: Desierto del Pavor y Valle de la Flor Eterna</div>Farmea <strong>Seta del inocente</strong> junto a árboles y raíces, aprovechando la probabilidad extra de obtener <strong>Loto dorado</strong>."
       }
     ]
   },

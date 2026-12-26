@@ -310,14 +310,63 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Desuello",
     "maxLevel": 75,
-    "description": "Desuello en Pandaria.",
+    "description": "Rutas de Desuello en Mists of Pandaria (1–75 en Retail / 525–600 en MoP Classic). Descubre los mejores spots de tortugas, cabras, yaks y mushan en El Bosque de Jade, Valle de los Cuatro Vientos, Cumbres de Kun-Lai y Desierto del Pavor para recolectar Cuero exótico, Escama prismática y Pellejo magnífico.",
+    "seoTitle": "Guía Desuello Pandaria MoP (1-75): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Pandaria (MoP) 1-75 / 525-600: Cuero exótico y Escama prismática en Bosque de Jade, Cuatro Vientos, Kun-Lai y Desierto del Pavor.",
+    "trainer": {
+      "name": "Instructores de Desuello de Pandaria",
+      "location": "Valle de los Cuatro Vientos (El Alcor) · Bosque de Jade · Santuarios",
+      "notes": "Aprende Desuello de Pandaria (Maestro Zen en MoP Classic, 525–600) nada más llegar a Pandaria para aprovechar todas las bestias del leveo."
+    },
+    "tips": [
+      "Las tortugas de las riberas del Valle de los Cuatro Vientos y las cabras cercanas a El Alcor ofrecen uno de los mejores ritmos de Cuero exótico por hora.",
+      "Recuerda llevar un Cuchillo de desollar en la bolsa y saquear por completo cada bestia antes de intentar desollarla.",
+      "Guarda las Escamas prismáticas y el Pellejo magnífico que caigan como extra: tienen muy buena salida en subasta para recetas épicas de Peletería.",
+      "Si juegas en MoP Classic, encantar guantes con +Desuello acelera el tiempo de canalización y mejora la eficiencia de las rutas circulares."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se farmea Cuero exótico más rápido en Pandaria?",
+        "answer": "En el Valle de los Cuatro Vientos (tortugas junto a los ríos y cabras en las colinas cercanas a El Alcor), gracias a la enorme densidad y rápida reaparición."
+      },
+      {
+        "question": "¿Cómo se consigue Pellejo magnífico?",
+        "answer": "Tiene una probabilidad baja de obtenerse al desollar bestias de nivel alto de Pandaria, y también puede fabricarse diariamente con Peletería o comprarse con Espíritu de armonía."
+      },
+      {
+        "question": "¿A qué nivel equivale Desuello 1–75 en MoP Classic?",
+        "answer": "Equivale exactamente al rango Maestro Zen (525–600) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿Dónde consigo Escama prismática?",
+        "answer": "Desollando tortugas, reptiles y dragones/crocoliscos en el Valle de los Cuatro Vientos, Espesura Krasarang, Kun-Lai y Estepas de Tong Long."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 20,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 20: El Bosque de Jade</div>Desuella tigres y bestias iniciales en los alrededores de las zonas de misión para reunir tus primeros <b>Cueros exóticos</b>."
+      },
+      {
+        "min": 20,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 20 – 45: Valle de los Cuatro Vientos</div>Caza tortugas en las riberas de los ríos y bestias/mushan cerca de <b>El Alcor</b>; es una de las zonas con mayor densidad de todo Pandaria."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 45 – 60: Cumbres de Kun-Lai</div>Desuella yaks, cabras y yetis en los valles centrales para acumular <b>Cuero exótico</b> y <b>Escama prismática</b>."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 75: Pandaria</div>Desuella Tortugas y Bestias en el Valle de los Cuatro Vientos.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 60 – 75: Estepas de Tong Long y Desierto del Pavor</div>Termina hasta el nivel 75 (600 en MoP Classic) con escorpiones, mushan y bestias de nivel alto para obtener también <b>Pellejo magnífico</b>."
       }
     ]
   },

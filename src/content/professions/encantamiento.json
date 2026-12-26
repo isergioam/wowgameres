@@ -737,7 +737,38 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Encantamiento",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Encantamiento (1-75) en Mists of Pandaria (MoP) de World of Warcraft.",
+    "description": "Guía económica para subir Encantamiento de Pandaria (MoP) del 1 al 75 en World of Warcraft Retail (525–600 en MoP Classic). Utiliza exclusivamente Polvo de espíritu y Esencia misteriosa para completar todos los puntos sin gastar costosos Cristales sha.",
+    "seoTitle": "Guía Encantamiento Pandaria MoP (1-75) | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento Pandaria (MoP) 1-75 / 525-600: Polvo de espíritu, Esencia misteriosa, Cristal sha, recetas exactas e instructores.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Pandaria",
+      "location": "El Bosque de Jade (Templo del Dragón de Jade / Flor del Alba) · Santuarios",
+      "notes": "En Retail cubre 1–75; en MoP Classic corresponde al rango Maestro Zen (525–600). Las fórmulas de banda se desbloquean con reputaciones de Pandaria como el Shadopan y Los Augustos Celestiales."
+    },
+    "tips": [
+      "Aplica todos los encantamientos sobre Pergamino de encantamiento (comprado al vendedor) para poder revenderlos en subasta o usarlos en tus alters.",
+      "Revisa la equivalencia entre Polvo de espíritu y Esencia misteriosa antes de comprar: puedes convertir uno en otro desde tu ventana de profesión según salga más barato.",
+      "Empareja Encantamiento con Sastrería (o desencanta el equipo verde Contendiente de Herrería y Peletería) para abaratar el Polvo de espíritu.",
+      "En MoP Classic puedes fabricar un Cristal sha diario con Fragmentos etéreos (receta de vendedor) una vez alcanzas el rango máximo."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel equivale Encantamiento 1–75 en MoP Classic?",
+        "answer": "Corresponde al rango Maestro Zen (525–600) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿Cómo conseguir Fragmento etéreo y Cristal sha?",
+        "answer": "Los Fragmentos etéreos salen al desencantar equipo azul de nivel 90 (mazmorras heroicas); los Cristales sha se obtienen de equipo épico de banda o mediante la conversión diaria con 5 Fragmentos etéreos."
+      },
+      {
+        "question": "¿Necesito Cristales sha para subir hasta 75 (600)?",
+        "answer": "No. Esta guía alcanza el máximo usando únicamente Polvo de espíritu y Esencia misteriosa."
+      },
+      {
+        "question": "¿Qué reputaciones de Pandaria dan fórmulas de banda?",
+        "answer": "Principalmente el Shadopan (encantamientos de arma) y Los Augustos Celestiales (brazales y estadísticas avanzadas)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

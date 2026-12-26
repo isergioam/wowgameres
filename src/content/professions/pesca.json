@@ -278,7 +278,38 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Pesca",
     "maxLevel": 75,
-    "description": "Pandaria introdujo la facción de Los Celadores del Agua y un sistema de amistad con Nat Pagle.",
+    "description": "Guía completa de Pesca en Mists of Pandaria (1–75 en Retail / 525–600 en MoP Classic). Recorre los mejores bancos del Bosque de Jade, Espesura Krasarang y Cumbres de Kun-Lai, haz las diarias de Los Celadores del Agua y sube amistad con Nat Pagle para conseguir la montura Zancudo de agua azur.",
+    "seoTitle": "Guía Pesca Pandaria MoP (1-75 / 525-600) | WOWGamerES",
+    "seoDescription": "Sube Pesca de Pandaria (MoP) del 1 al 75 (525-600): Los Celadores del Agua en Krasarang, amistad con Nat Pagle, Zancudo de agua y rutas de pesca.",
+    "trainer": {
+      "name": "Instructores de Pesca y Los Celadores del Agua",
+      "location": "Muelle de los Pescadores (Espesura Krasarang) · El Bosque de Jade · El Alcor",
+      "notes": "Visita el Muelle de los Pescadores en Espesura Krasarang para hacer las diarias de Los Celadores del Agua y subir reputación y amistad con Nat Pagle."
+    },
+    "tips": [
+      "Haz todos los días las 3 misiones diarias de Los Celadores del Agua en Espesura Krasarang: en Exaltado podrás comprar la montura Zancudo de agua azur y la Balsa de pescador.",
+      "Mientras pescas en Pandaria puedes obtener tres peces raros diarios (Pez espátula volador, Pulpo mimético y Gurami espina alfa) para entregarlos a Nat Pagle y subir tu amistad.",
+      "Guarda el Pez pulmón de jade, el Salmón de montaña y los demás peces de banco para subir Cocina Pandaren sin gastar oro.",
+      "Aprovecha los bancos especiales del día en cada mapa de Pandaria para capturar mucho pescado en pocos minutos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue la montura Zancudo de agua azur?",
+        "answer": "Alcanzando reputación Exaltado con Los Celadores del Agua en el Muelle de los Pescadores (Espesura Krasarang) mediante sus misiones diarias."
+      },
+      {
+        "question": "¿Qué peces pide Nat Pagle cada día en Pandaria?",
+        "answer": "Un Pez espátula volador (ríos del Valle de los Cuatro Vientos), un Pulpo mimético (costas de Espesura Krasarang) y un Gurami espina alfa (ríos de Kun-Lai)."
+      },
+      {
+        "question": "¿A qué nivel equivale Pesca 1–75 en MoP Classic?",
+        "answer": "Equivale a los niveles 525–600 (Maestro Zen) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿Merece la pena la Balsa de pescador de Los Celadores del Agua?",
+        "answer": "Sí, es un juguete muy cómodo que te permite pescar sobre cualquier superficie de agua mientras te desplazas rápidamente."
+      }
+    ],
     "steps": [
       {
         "min": 1,

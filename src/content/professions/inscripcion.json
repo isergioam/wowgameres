@@ -402,7 +402,38 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Inscripción",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Inscripción (1-75) en Mists of Pandaria (MoP) de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción de Pandaria (1–75 en Retail / 525–600 en MoP Classic). Aprende a moler hierbas de Pandaria para producir Tinta onírica y Tinta de luz estelar, descubrir glifos con las investigaciones y aprovechar las inscripciones de hombros y el Pergamino de sabiduría.",
+    "seoTitle": "Guía Inscripción Pandaria MoP (1-75 / 525-600) | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Pandaria (MoP) del 1 al 75 (525-600): Tinta onírica, Tinta de luz estelar, Pergaminos de sabiduría, investigaciones e instructores.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Pandaria",
+      "location": "El Bosque de Jade (Arboretum) · Santuarios del Valle de la Flor Eterna",
+      "notes": "Aprende Inscripción de Pandaria (Maestro Zen, 525–600 en Classic). El Pergamino de sabiduría diario es clave en MoP Classic para fabricar cartas de la Luna Negra y bastones."
+    },
+    "tips": [
+      "Sale mucho más barato comprar lotes de hierbas económicas de Pandaria (Hoja de té verde, Hierbaseda o Lirio de las nieves) y molerlas tú mismo que comprar tintas sueltas.",
+      "Aprovecha la Tinta de luz estelar (obtenida del Pigmento brumoso poco común) para las inscripciones de hombros superiores y el Pergamino de sabiduría diario.",
+      "En MoP Classic las inscripciones de hombros tienen demanda constante durante toda la expansión porque casi todos los jugadores las necesitan para su equipo.",
+      "Empareja Inscripción con Herboristería o usa la granja de El Alcor para reducir casi a cero el gasto en plantas."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel equivale Inscripción 1–75 en MoP Classic?",
+        "answer": "Corresponde al rango Maestro Zen (525–600) en Mists of Pandaria Classic."
+      },
+      {
+        "question": "¿De dónde salen la Tinta onírica y la Tinta de luz estelar?",
+        "answer": "Al moler hierbas de Pandaria obtienes Pigmento umbrío (común, para Tinta onírica) y Pigmento brumoso (poco común, para Tinta de luz estelar)."
+      },
+      {
+        "question": "¿Para qué sirve el Pergamino de sabiduría?",
+        "answer": "Es un material diario imprescindible en MoP Classic para fabricar naipes de la Feria de la Luna Negra (abalorios muy fuertes en el primer tier) y bastones épicos."
+      },
+      {
+        "question": "¿Cómo funciona «Investigación: Tinta onírica»?",
+        "answer": "Te otorga puntos de habilidad mientras descubre glifos de clase de Pandaria que luego puedes vender en la casa de subastas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

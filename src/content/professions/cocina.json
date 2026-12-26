@@ -362,15 +362,66 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Cocina",
     "maxLevel": 75,
-    "description": "Conviértete en un maestro de las Seis Vías de la Cocina Pandaren.",
+    "description": "Guía completa para subir Cocina de Pandaria del 1 al 75 en World of Warcraft Retail (525–600 en MoP Classic). Todo el sistema se centraliza en El Mercado del Alcor (Valle de los Cuatro Vientos), donde subirás rápido con ingredientes de vendedor y podrás especializarte en las Seis Vías de la Cocina Pandaren.",
+    "seoTitle": "Guía Cocina Pandaria MoP (1-75 / 525-600) | WOWGamerES",
+    "seoDescription": "Sube Cocina de Pandaria (MoP) del 1 al 75 (525-600): Mercado del Alcor, las Seis Vías de la Cocina Pandaren, granja de Los Labradores y banquetes.",
+    "trainer": {
+      "name": "Instructores de las Seis Vías de Cocina",
+      "location": "El Mercado del Alcor (Valle de los Cuatro Vientos)",
+      "notes": "Todos los instructores de Cocina Pandaren y los vendedores de suministros (melocotones, tallarines, harinas y especias) están reunidos en el Mercado del Alcor."
+    },
+    "tips": [
+      "Cada una de las Seis Vías se especializa en una estadística: Parrilla (Fuerza), Wok (Agilidad), Olla (Intelecto), Vapor (Espíritu), Horno (Aguante) y Brebaje (bebidas).",
+      "Desbloquea tu granja personal con Los Labradores en El Alcor: plantar verduras (zanahorias, puerros, calabazas, nabos) te abastece gratis cada día.",
+      "Cambia tus Fichas de Zarpa Férrea en el Mercado del Alcor por sacos de ingredientes o el gorro y campana de chef.",
+      "Si solo quieres subir Cocina rápido para una sola estadística, elige la Vía de tu clase principal; si buscas el título y logros, tendrás que subir las Seis Vías al máximo."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué estadística otorga cada una de las Seis Vías Pandaren?",
+        "answer": "Parrilla mejora Fuerza, Wok mejora Agilidad, Olla mejora Intelecto, Vapor mejora Espíritu, Horno mejora Aguante y Brebaje fabrica bebidas de maná y salud."
+      },
+      {
+        "question": "¿Cómo se consiguen Fichas de Zarpa Férrea?",
+        "answer": "Completando misiones de los instructores en El Mercado del Alcor y entregando cestas de ingredientes locales o pescado de Pandaria."
+      },
+      {
+        "question": "¿Necesito subir las Seis Vías para llegar a 75 (600)?",
+        "answer": "No. Basta con elegir y subir una sola Vía para alcanzar el nivel máximo de Cocina de Pandaria, aunque dominar las seis desbloquea logros y el título de Maestro de las Vías."
+      },
+      {
+        "question": "¿A qué nivel equivale Cocina 1–75 en MoP Classic?",
+        "answer": "Corresponde a los niveles 525–600 (Maestro Zen) de Cocina en Mists of Pandaria Classic."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 75,
+        "max": 15,
         "mats": {
-          "Tallarines instantáneos": 75
+          "Tallarines instantáneos": 25
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 75: El Mercado del Alcor</div>Sube los primeros niveles con <b>Melocotones</b> y luego elige tu especialidad o 'Vía'."
+        "description": "<div class=\"step-title\">Cocina 1 – 15: Preparación en El Mercado del Alcor</div>Empieza hablando con los instructores de <b>El Alcor</b> y sube los primeros niveles con recetas básicas de vendedor como melocotones y <span class=\"recipe-name\">Tallarines instantáneos</span>."
+      },
+      {
+        "min": 15,
+        "max": 35,
+        "mats": {
+          "Tallarines instantáneos": 50
+        },
+        "description": "<div class=\"step-title\">Cocina 15 – 35: Elección de tu Vía Pandaren</div>Completa la misión introductoria en <b>El Mercado del Alcor</b> y elige tu primera especialidad entre las <b>Seis Vías</b> (Parrilla, Wok, Olla, Vapor, Horno o Brebaje) según tu estadística principal."
+      },
+      {
+        "min": 35,
+        "max": 55,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 35 – 55: Cocina avanzada de tu Vía</div>Prepara platos de +250 y +275 estadísticas combinando carnes, pescado de Pandaria y verduras cosechadas en tu granja de <b>Los Labradores</b>."
+      },
+      {
+        "min": 55,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 55 – 75: Maestría de Vías y Banquetes</div>Alcanza el nivel 75 (600 en MoP Classic) elaborando platos de +300 estadísticas y <b>Banquetes Pandaren</b>, acumulando <b>Fichas de Zarpa Férrea</b> para comprar ingredientes raros."
       }
     ]
   },

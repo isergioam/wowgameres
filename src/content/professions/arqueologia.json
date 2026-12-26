@@ -66,19 +66,62 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Arqueología",
     "maxLevel": 75,
-    "description": "Descubre la historia de los Pandaren, los Mogu y los invasores Mántides.",
+    "description": "Guía de Arqueología en Mists of Pandaria (1–75 en Retail / 525–600 en MoP Classic). Descubre las tres razas arqueológicas de Pandaria (Pandaren, Mogu y Mántides) y aprende a convertir tus hallazgos en Cajones de artefactos restaurados en el Trono del Saber para acelerar otras razas clásicas como Tol’vir.",
+    "seoTitle": "Guía Arqueología Pandaria MoP (1-75) | WOWGamerES",
+    "seoDescription": "Guía de Arqueología en Pandaria (MoP): excavaciones Pandaren, Mogu y Mántides, Eremita Cho, Cajones de artefactos restaurados y recompensas.",
+    "trainer": {
+      "name": "Eremita Cho y los Eremitas",
+      "location": "Trono del Saber (Palacio Mogu'shan, Valle de la Flor Eterna)",
+      "notes": "En el Trono del Saber puedes entregar los artefactos restaurados para conseguir Cajones de artefactos y comprar el Localizador sónico mántide."
+    },
+    "tips": [
+      "Convierte tus artefactos completados en Cajones de artefactos restaurados y cámbialos con el Eremita Cho en el Trono del Saber por cajas de fragmentos de razas difíciles como Tol’vir.",
+      "Compra el Localizador sónico mántide a los Eremitas (con 2 Cajones de artefactos) para que casi todas tus excavaciones se concentren en el Desierto del Pavor y Estepas de Tong Long.",
+      "Utiliza las Estatuillas mogu y los Fragmentos de té pandaren (piedras angulares) para completar más rápido los artefactos comunes y rotar hacia reliquias raras.",
+      "Si subes reputación con los Eremitas al mismo tiempo, desbloquearás la montura Disco de la nube roja voladora en Exaltado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo funciona el truco de los Cajones de artefactos restaurados?",
+        "answer": "Al resolver artefactos en Pandaria obtienes artefactos empaquetados que se entregan en el Trono del Saber a cambio de cajas de fragmentos de cualquier raza clásica (Enanos, Trols, Tol’vir, etc.), ideal para buscar el Vial de las Arenas."
+      },
+      {
+        "question": "¿Para qué sirve el Localizador sónico mántide?",
+        "answer": "Durante 24 horas hace que todas tus excavaciones de Pandaria aparezcan como yacimientos Mántides, mucho más pequeños y agrupados, multiplicando los artefactos por hora."
+      },
+      {
+        "question": "¿Qué recompensas raras tiene Arqueología en Pandaria?",
+        "answer": "Destacan la Lanza de Xuen (arma de asta ligada a la cuenta), el Paraguas de Chi-Ji, el Huevo de dinosaurio y múltiples juguetes y logros de los Eremitas."
+      },
+      {
+        "question": "¿A qué nivel equivale el tramo 1–75 en MoP Classic?",
+        "answer": "Corresponde al rango Maestro Zen (525–600) de Arqueología en Mists of Pandaria Classic."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 35,
+        "max": 25,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 1 – 35: El Bosque de Jade</div>Céntrate en los fragmentos <b>Pandaren</b>."
+        "description": "<div class=\"step-title\">Arqueología 1 – 25: El Bosque de Jade y Valle de los Cuatro Vientos</div>Excava tus primeros fragmentos <b>Pandaren</b> en las zonas iniciales de Pandaria y empaca cada artefacto resuelto para canjearlo después en el Trono del Saber."
       },
       {
-        "min": 35,
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Arqueología 25 – 50: Cumbres de Kun-Lai y Valle de la Flor Eterna</div>Céntrate en las excavaciones de los <b>Mogu</b> para reunir artefactos imperiales, piedras angulares y reliquias para el logro de los Eremitas."
+      },
+      {
+        "min": 50,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 35 – 75: Kun-Lai y Desierto de Tong Long</div>Busca fragmentos de los <b>Mogu</b>."
+        "description": "<div class=\"step-title\">Arqueología 50 – 75: Estepas de Tong Long y Desierto del Pavor</div>Completa excavaciones <b>Mántides</b>; son mucho más rápidas y compactas si compras el <b>Localizador sónico mántide</b> en el Trono del Saber."
+      },
+      {
+        "min": 75,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Recompensas y Cajones de artefactos restaurados:</div><ul><li><b>Canje de fragmentos clásicos:</b> Entrega Cajones al Eremita Cho para obtener fragmentos de <b>Tol'vir</b> (Vial de las Arenas), Enanos o Trols.</li><li><b>Lanza de Xuen:</b> Arma de asta épica ligada a la cuenta.</li><li><b>Juguetes y reliquias Pandaren/Mogu:</b> Ideales para coleccionismo y reputación con los Eremitas.</li></ul>"
       }
     ]
   },

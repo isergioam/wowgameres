@@ -352,7 +352,38 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 75,
-    "description": "Técnicas de curación de Pandaria con lanaviento.",
+    "description": "Guía rápida de Primeros Auxilios de Pandaria (525–600 en MoP Classic) usando únicamente 120 unidades de Paño de lanaviento en dos pasos sencillos. Nota: en World of Warcraft Retail esta profesión se integró dentro de Sastrería.",
+    "seoTitle": "Guía Primeros Auxilios Pandaria MoP (1-75) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios Pandaria (MoP Classic 525-600): Paño de lanaviento necesario, vendas pesadas, instructores del Alcor y zonas de farmeo.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios (MoP Classic)",
+      "location": "El Alcor (Valle de los Cuatro Vientos) · Bosque de Jade · Santuarios",
+      "notes": "En MoP Classic (525–600, Maestro Zen) aprendes Vendas de lanaviento directamente en Pandaria. En Retail las vendas forman parte de Sastrería."
+    },
+    "tips": [
+      "Con aproximadamente 120 unidades de Paño de lanaviento podrás subir Primeros Auxilios de 525 a 600 en pocos minutos.",
+      "Los mejores sitios para farmear Paño de lanaviento son los campamentos de mogu/humanoides en Valle de la Flor Eterna, Isla del Trueno y las mazmorras de Pandaria.",
+      "En MoP Classic, toma una Poción de suerte antes de farmear humanoides para obtener cofres extra con tela y oro.",
+      "Si juegas en World of Warcraft Retail, utiliza nuestra guía de Sastrería Pandaria: las vendas de lanaviento ahora están dentro de esa profesión."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está Primeros Auxilios en Retail?",
+        "answer": "Blizzard eliminó Primeros Auxilios como profesión independiente en Retail e integró todas las vendas en Sastrería. Esta guía es específica para MoP Classic (525–600)."
+      },
+      {
+        "question": "¿Cuánto Paño de lanaviento necesito para subir 525–600?",
+        "answer": "Alrededor de 120 Paños de lanaviento fabricando primero Vendas de lanaviento y luego Vendas de lanaviento pesadas."
+      },
+      {
+        "question": "¿Dónde se compra la receta de Vendas de lanaviento pesadas?",
+        "answer": "Directamente de los instructores de Primeros Auxilios en El Alcor (Valle de los Cuatro Vientos) o en los santuarios de tu facción."
+      },
+      {
+        "question": "¿Qué zona es mejor para farmear Paño de lanaviento?",
+        "answer": "Los grupos de enemigos del Valle de la Flor Eterna, Isla del Trueno y las mazmorras de Pandaria, especialmente si combinas Poción de suerte y un personaje con Sastrería."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -531,7 +531,38 @@
     "expansionName": "Mists of Pandaria (MoP)",
     "professionName": "Sastrería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Sastrería (1-75) en Mists of Pandaria (MoP) de World of Warcraft.",
+    "description": "Guía de nivelación de Sastrería de Pandaria (1–75 en Retail / 525–600 en MoP Classic). Aprovecha las vendas de lanaviento en los tramos 10–60 si juegas en Retail; si juegas en MoP Classic, las vendas siguen en Primeros Auxilios y subirás transformando Madejas de paño de lanaviento en piezas de satén y Contendiente.",
+    "seoTitle": "Guía Sastrería Pandaria MoP (1-75 / 525-600) | WOWGamerES",
+    "seoDescription": "Guía de Sastrería Pandaria (MoP) 1-75 / 525-600: Paño de lanaviento, atajo con vendas en Retail, Madejas y Puños de contendiente en MoP Classic.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Pandaria",
+      "location": "Valle de los Cuatro Vientos (Hacienda Sedaluna) · Santuarios del Valle de la Flor Eterna",
+      "notes": "En Retail puedes usar vendas de lanaviento para ahorrar tela del 10 al 60. La receta de Puños de satén de contendiente (60–75) se compra por 1 Espíritu de armonía en tu santuario."
+    },
+    "tips": [
+      "En Retail, aprovecha las vendas de lanaviento entre 10 y 60 para llegar a 75 gastando bastante menos paño que con equipo de armadura.",
+      "En MoP Classic (525–600), utiliza las Madejas de paño de lanaviento en piezas verdes de satén y compra la receta de Puños de satén de contendiente por 1 Espíritu de armonía en tu santuario.",
+      "Empareja Sastrería con Encantamiento para desencantar todo el equipo verde fabricado y recuperar Polvo de espíritu.",
+      "Usa una Poción de suerte al farmear humanoides en Valle de la Flor Eterna o Isla del Trueno para multiplicar tu botín de Paño de lanaviento."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué esta guía usa vendas de lanaviento entre 10 y 60?",
+        "answer": "En Retail las vendas se movieron de Primeros Auxilios a Sastrería y ofrecen la ruta oficial más económica para subir Sastrería de Pandaria."
+      },
+      {
+        "question": "¿Cómo subo Sastrería en MoP Classic si no tengo vendas?",
+        "answer": "Convierte todo tu Paño de lanaviento en Madejas y fabrica prendas de satén / equipo de Contendiente (comprado en el santuario por 1 Espíritu de armonía), además de tu Seda imperial diaria para bolsas."
+      },
+      {
+        "question": "¿Para qué sirve la Seda imperial?",
+        "answer": "Es el paño diario de Sastrería de Pandaria en MoP Classic necesario para fabricar las bolsas de 28 casillas (Cartera real) y equipo épico de nivel 90."
+      },
+      {
+        "question": "¿A qué nivel equivale Sastrería 1–75 en MoP Classic?",
+        "answer": "Equivale exactamente al rango Maestro Zen (525–600) en Mists of Pandaria Classic."
+      }
+    ],
     "steps": [
       {
         "min": 1,
