@@ -738,7 +738,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Peletería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Peletería (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía de nivelación de Peletería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Optimiza el uso de Cuero salvaje y Cuero salvaje pesado desde los primeros refuerzos hasta el equipo Sañoso final gastando el mínimo oro posible.",
+    "seoTitle": "Guía Peletería Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Peletería de Cataclismo del 1 al 75 (450-525 en Classic): Cuero salvaje, Cuero salvaje pesado, Fuego volátil, instructores y consejos de ahorro.",
+    "trainer": {
+      "name": "Instructores de Peletería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Peletería de Cataclismo (1–75 en Retail / 450–525 en Classic) en tu capital. En Cataclysm Classic puedes comprar patrones adicionales de 500–525 pagando con Cuero salvaje pesado al vendedor junto al instructor."
+    },
+    "tips": [
+      "No vendas el Cuero salvaje pesado que fabriques en el tramo 35–40: es la materia prima directa de los pasos 45–57 y 60–75.",
+      "Como la ruta consume mucho Cuero salvaje, emparejar Peletería con Desuello en Uldum y Tierras Altas Crepusculares te ahorrará cientos de monedas de oro.",
+      "Desencanta las piezas verdes Marca Oscura y Sañoso con un alter encantador para recuperar Polvo hipnótico y amortizar la subida.",
+      "En Cataclysm Classic puedes comprar patrones de 500–525 pagando con Cuero salvaje pesado en tu capital si buscas alternativas con menor gasto de Fuego volátil."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué se pide tanto Cuero salvaje en el paso 35–40?",
+        "answer": "Porque transformar Cuero salvaje en Cuero salvaje pesado consume lotes grandes de pieles, pero ese mismo cuero pesado se reutiliza hasta el nivel 75 (525 en Classic)."
+      },
+      {
+        "question": "¿A qué nivel equivale Peletería 1–75 en Cataclysm Classic?",
+        "answer": "Corresponde al rango Ilustre Gran Maestro (450–525) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Dónde comprar patrones adicionales de 500–525?",
+        "answer": "Al vendedor de Peletería junto al instructor en Ventormenta u Orgrimmar, a cambio de Cuero salvaje pesado."
+      },
+      {
+        "question": "¿Dónde se consigue el Pellejo prístino del paso 57–60?",
+        "answer": "Tiene probabilidad baja de caer al desollar bestias de nivel alto de Cataclismo, o se compra con Cuero salvaje pesado / en la casa de subastas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

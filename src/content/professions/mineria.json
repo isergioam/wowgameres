@@ -255,13 +255,44 @@
     "expansionName": "Cataclismo",
     "professionName": "Minería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Minería en Cataclismo.",
+    "description": "Guía de rutas de Minería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic) con mapas para Obsidium en Monte Hyjal, Elementium en Infralar y Tierras Altas Crepusculares, y Pirita en Uldum. Incluye consejos de fundición para acelerar la subida.",
+    "seoTitle": "Guía Minería Cataclismo (1-75): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Cataclismo (1-75 / 450-525) con mapas: Obsidium en Monte Hyjal, Elementium en Infralar y Tierras Crepusculares, y Pirita en Uldum.",
+    "trainer": {
+      "name": "Instructores de Minería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Minería de Cataclismo (Ilustre Gran Maestro en Classic, 450–525) antes de salir por los portales; además de menas obtendrás Tierra volátil y Fuego volátil de los filones."
+    },
+    "tips": [
+      "Fundir Mena de obsidium y Mena de elementium en la forja te regala puntos rápidos de habilidad sin necesidad de picar tantos nodos.",
+      "Guarda toda la Pirita que encuentres en Uldum y Tierras Altas Crepusculares: tiene gran valor para Barras de pirium, Herrería y Joyería.",
+      "Los filones de Cataclismo sueltan habitualmente Tierra volátil y Fuego volátil extra, lo que aumenta el beneficio por hora en subasta.",
+      "Usa los portales de Ventormenta u Orgrimmar para cambiar de zona en cuanto alcances 25 y 50."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel equivale Minería 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para encontrar Pirita?",
+        "answer": "Uldum (siguiendo el curso del río Vir’naal y los bordes montañosos) y las Tierras Altas Crepusculares son las zonas con mayor presencia de filones de Pirita."
+      },
+      {
+        "question": "¿Qué volátiles caen al picar menas en Cataclismo?",
+        "answer": "Principalmente Tierra volátil y Fuego volátil (en especial en nodos de Elementium y Pirita), muy útiles para Herrería e Ingeniería."
+      },
+      {
+        "question": "¿Conviene fundir las menas o venderlas en bruto?",
+        "answer": "Si tienes Joyería, vende o prospecta la mena en bruto (no fundida). Si quieres subir Herrería o Ingeniería, comprueba primero si las barras salen más baratas que la mena en tu reino."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 25,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 25: Obsidiana</div>Mina <strong>Obsidiana</strong> en el Monte Hyjal. Es la zona más eficiente para empezar.",
+        "description": "<div class=\"step-title\">Minería 1 – 25: Obsidium</div>Mina <strong>Obsidium</strong> en el Monte Hyjal. Es la zona más eficiente para empezar.",
         "routeImage": "/images/routes/cata_obsidian.webp"
       },
       {

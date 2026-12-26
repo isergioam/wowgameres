@@ -221,19 +221,56 @@
     "expansionName": "Cataclismo",
     "professionName": "Pesca",
     "maxLevel": 75,
-    "description": "La pesca se traslada a las nuevas zonas del Cataclismo y los diarios de capitales.",
+    "description": "Guía completa para subir Pesca de Cataclismo del 1 al 75 en World of Warcraft Retail (450–525 en Cataclysm Classic). Aprovecha las misiones diarias de Ventormenta y Orgrimmar, los bancos de peces de cada zona y las capturas extra de Agua volátil y Fuego volátil.",
+    "seoTitle": "Guía Pesca Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Pesca de Cataclismo del 1 al 75 (450-525 en Classic): rutas en Monte Hyjal, Uldum y Tierras Crepusculares, diarias de capitales y Agua volátil.",
+    "trainer": {
+      "name": "Instructores de Pesca de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Además de entrenar Pesca de Cataclismo (1–75 / 450–525), haz cada día la misión diaria de pesca en Ventormenta u Orgrimmar para conseguir puntos gratis y recompensas."
+    },
+    "tips": [
+      "Haz todos los días la misión diaria de Pesca en Ventormenta u Orgrimmar: te da puntos de habilidad asegurados y una bolsa de recompensa con objetos útiles.",
+      "Pesca en los bancos de restos de la costa de Tierras Altas Crepusculares (o zonas de Cataclismo) para conseguir Agua volátil y cajas, y en pozas de lava de Monte Hyjal para Fuego volátil.",
+      "Guarda el Gobio estriado y el Pez salvia de la superficie para subir Cocina de Cataclismo prácticamente gratis.",
+      "En Cataclysm Classic, usa cebos si todavía fallas lances en zonas de nivel 85 como Tierras Altas Crepusculares o Uldum."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel equivale Pesca 1–75 en Cataclysm Classic?",
+        "answer": "Equivale al rango Ilustre Gran Maestro (450–525) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Dónde se puede pescar Fuego volátil y Agua volátil?",
+        "answer": "El Fuego volátil puede pescarse en las pozas de lava de Monte Hyjal y zonas volcánicas; el Agua volátil aparece con frecuencia en bancos de naufragios y pesca en Tierras Altas Crepusculares o Uldum."
+      },
+      {
+        "question": "¿Dan puntos de habilidad las diarias de Pesca de capitales?",
+        "answer": "Sí, en Cataclysm Classic las misiones diarias de Ventormenta y Orgrimmar son una forma rápida de ganar puntos adicionales mientras subes hacia 525."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Pesca en Cataclismo?",
+        "answer": "Cocina es la compañera ideal porque muchos peces de Hyjal, Uldum y Tierras Altas Crepusculares alimentan recetas de estadísticas y el Festín de marisco magnífico."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 1 – 25: Monte Hyjal</div>Pesca en los lagos de <b>Monte Hyjal</b> para conseguir <b>Gobio estriado</b>. Como extra, en las pozas de lava de la zona puedes pescar <b>Fuego volátil</b>."
+      },
+      {
+        "min": 25,
         "max": 50,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 50: Monte Hyjal</div>Pesca en los lagos de Hyjal para conseguir <b>Gobio estriado</b>."
+        "description": "<div class=\"step-title\">Pesca 25 – 50: Infralar y Uldum</div>Recorre los bancos del <b>río Vir'naal</b> en <b>Uldum</b> y las aguas de <b>Infralar</b> para avanzar con rapidez y acumular pescado útil para Cocina."
       },
       {
         "min": 50,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 50 – 75: Tierras Altas Crepusculares</div>Busca los bancos de <b>Pez salvia de la superficie</b> en la costa este."
+        "description": "<div class=\"step-title\">Pesca 50 – 75: Tierras Altas Crepusculares</div>Busca bancos de <b>Pez salvia de la superficie</b> en la costa este y bancos de restos/naufragios para conseguir <b>Agua volátil</b> y cerrar el tramo hasta 75 (525 en Classic)."
       }
     ]
   },

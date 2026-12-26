@@ -640,7 +640,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Ingeniería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Ingeniería (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía de nivelación de Ingeniería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Reutiliza cada Puñado de tornillos de obsidium y Éter electrificado que fabricas para subir hasta el máximo con un gasto controlado en barras de elementium.",
+    "seoTitle": "Guía Ingeniería Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Cataclismo (1-75 / 450-525): Puñados de tornillos de obsidium, Éter electrificado, barras de elementium y consejos de ahorro.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Ingeniería de Cataclismo (1–75 en Retail / 450–525 en Classic) en tu capital. Los juguetes, miras y mejoras de cinturón y guantes hacen de esta profesión una de las más útiles en Cataclysm Classic."
+    },
+    "tips": [
+      "No vendas los Puñados de tornillos de obsidium ni el Éter electrificado de los primeros pasos: ambos se consumen por completo en los siguientes tramos.",
+      "Revisa en tu reino el precio de las Barras de elementium frente a la mena; con Minería puedes fundirlas y ahorrar mucho oro en el tramo 45–60.",
+      "Las Cajas de aparejos Maestro del Cebo pueden venderse en la casa de subastas a pescadores que busquen bolsas grandes de pesca.",
+      "En Cataclysm Classic, Ingeniería destaca en PvE y PvP gracias a los Muelles de sinapsis (guantes) y las Propulsiones de nitro (cinturón)."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué rango equivale Ingeniería 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Dónde consigo Aire volátil y Fuego volátil para Ingeniería?",
+        "answer": "Salen de elementales en Uldum/Tierras Altas Crepusculares, mediante transmutación de Alquimia («Transmutar: elementos vivos»), de filones mineros (Fuego) o directamente en subasta."
+      },
+      {
+        "question": "¿Qué hago con las Cajas de aparejos Maestro del Cebo del paso 45–60?",
+        "answer": "Puedes venderlas poco a poco en subasta a otros jugadores, regalarlas a tus personajes con Pesca o desencantar/vender el exceso al vendedor."
+      },
+      {
+        "question": "¿Merece la pena Ingeniería en Cataclysm Classic?",
+        "answer": "Sí. Es una de las profesiones favoritas para bandas por el encantamiento de guantes (Muelles de sinapsis), las mejoras de cinturón y las gafas épicas iniciales."
+      }
+    ],
     "steps": [
       {
         "min": 1,

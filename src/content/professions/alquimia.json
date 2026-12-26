@@ -507,7 +507,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Alquimia",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Alquimia (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de Cataclismo del 1 al 75 en World of Warcraft Retail (450–525, Ilustre Gran Maestro, en Cataclysm Classic). Detalla el uso exacto de Flor de ceniza, Velo de Azshara, Flor de corazón, Colátigo, Jazmín Crepuscular y Vida volátil hasta llegar a los frascos y transmutaciones finales.",
+    "seoTitle": "Guía Alquimia Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Cataclismo del 1 al 75 (450-525 en Classic): hierbas, Vida volátil, frascos, transmutaciones y trucos del Vial de las Arenas.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En Retail aprendes Alquimia de Cataclismo (1–75) directamente en tu capital. En Cataclysm Classic corresponde al rango Ilustre Gran Maestro (450–525)."
+    },
+    "tips": [
+      "Combina Alquimia con Herboristería: además de las hierbas de cada zona, cada nodo de Cataclismo tiene probabilidad de otorgar Vida volátil.",
+      "Aprovecha «Transmutar: elementos vivos» una vez al día para convertir Vida volátil en Aire, Fuego, Tierra o Agua volátil según el valor de subasta.",
+      "Si tu objetivo es fabricar el Vial de las Arenas (montura Draco arenisca), necesitarás Arqueología Tol’vir en Uldum para obtener la receta en los vasos canopos.",
+      "En Cataclysm Classic, elige especialización (Maestro de pociones, elixires o transmutaciones) para generar creaciones extra en cada receta clave."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel de Cataclysm Classic equivale el tramo 1–75 de Retail?",
+        "answer": "El rango 1–75 de Alquimia de Cataclismo en Retail equivale exactamente a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Cómo se consigue la receta del Vial de las Arenas?",
+        "answer": "La fórmula se obtiene al azar al abrir Vasos canopos resueltos mediante Arqueología Tol’vir en Uldum. Es un objeto raro que requiere paciencia, aunque puedes aprender la profesión mientras tanto."
+      },
+      {
+        "question": "¿Cuál es la mejor forma de conseguir Vida volátil barata?",
+        "answer": "Recoger Colátigo en las riberas del río Vir’naal en Uldum o Flor de ceniza en Monte Hyjal genera mucha Vida volátil extra sin depender de la casa de subastas."
+      },
+      {
+        "question": "¿Qué especialización de Alquimia merece más la pena en Classic?",
+        "answer": "Maestro de transmutaciones destaca por los procs de gemas y barras de pirium, mientras que Maestro de pociones o elixires brilla si abasteces a tu hermandad con consumibles de banda."
+      }
+    ],
     "steps": [
       {
         "min": 1,

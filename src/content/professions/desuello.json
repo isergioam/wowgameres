@@ -246,14 +246,63 @@
     "expansionName": "Cataclismo",
     "professionName": "Desuello",
     "maxLevel": 75,
-    "description": "Desuello en las zonas de Cataclismo.",
+    "description": "Rutas completas de Desuello en Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Recorre Monte Hyjal, Infralar, Uldum y Tierras Altas Crepusculares para recolectar Cuero salvaje, Escama de dragón ennegrecida y Pellejo prístino de forma rápida y eficiente.",
+    "seoTitle": "Guía Desuello Cataclismo (1-75): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Cataclismo (1-75 / 450-525): mejores zonas para Cuero salvaje y Escama de dragón en Monte Hyjal, Infralar, Uldum y Crepusculares.",
+    "trainer": {
+      "name": "Instructores de Desuello de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Desuello de Cataclismo (Ilustre Gran Maestro en Classic) antes de cruzar los portales de Monte Hyjal o Tierras Altas Crepusculares."
+    },
+    "tips": [
+      "Utiliza el círculo de portales de Ventormenta u Orgrimmar para saltar al instante entre Monte Hyjal, Infralar, Uldum y Tierras Altas Crepusculares.",
+      "Guarda todo el Cuero salvaje que consigas si piensas subir Peletería de Cataclismo: solo el tramo 35–40 exige una gran cantidad de cuero.",
+      "En Tierras Altas Crepusculares céntrate en crías de dragón y dragonantes si buscas Escama de dragón ennegrecida además de Cuero salvaje.",
+      "Recuerda saquear por completo cada cadáver antes de intentar desollar y llevar siempre un Cuchillo de desollar en la bolsa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es la mejor zona para farmear Cuero salvaje rápido?",
+        "answer": "Las orillas del río Vir’naal en Uldum (crocoliscos y bestias) y el noreste de Tierras Altas Crepusculares ofrecen una excelente densidad y reaparición."
+      },
+      {
+        "question": "¿Dónde se consigue Escama de dragón ennegrecida?",
+        "answer": "Se obtiene al desollar dragonantes y crías de dragón en zonas de Cataclismo, especialmente en Tierras Altas Crepusculares."
+      },
+      {
+        "question": "¿A qué nivel equivale Desuello 1–75 en Cataclysm Classic?",
+        "answer": "Equivale al rango 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Qué profesión conviene emparejar con Desuello?",
+        "answer": "Peletería es la pareja natural porque consume directamente el Cuero salvaje, la Escama de dragón ennegrecida y el Pellejo prístino que obtienes al desollar."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Monte Hyjal</div>Recorre los alrededores de <b>Nordrassil</b> y el <b>Santuario de Aviana</b> para desollar bestias de nivel inicial de Cataclismo y reunir tus primeros <b>Cueros salvajes</b>."
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 45: Infralar</div>Caza murciélagos de piedra y gusanos en las zonas abiertas alrededor del <b>Templo de la Tierra</b>. Es una ruta cómoda con poca competencia y buena densidad."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 45 – 60: Uldum</div>Desolla crocoliscos y bestias junto al <b>río Vir'naal</b>; la rápida reaparición convierte esta zona en una de las mejores para acumular <b>Cuero salvaje</b>."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 75: Cataclismo</div>Desuella en Monte Hyjal y las Tierras Altas Crepusculares.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 60 – 75: Tierras Altas Crepusculares</div>Completa el tramo final entre bestias y dragonantes (como crías de dragón) para obtener tanto <b>Cuero salvaje</b> como <b>Escama de dragón ennegrecida</b> y <b>Pellejo prístino</b>."
       }
     ]
   },

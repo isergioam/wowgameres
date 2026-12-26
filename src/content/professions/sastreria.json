@@ -476,7 +476,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Sastrería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Sastrería (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía de nivelación de Sastrería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). La ruta mostrada con vendas de seda de ascuas (185 paños en total) es el atajo más barato y rápido en Retail; en Cataclysm Classic las vendas siguen en Primeros Auxilios y subirás transformando madejas en piezas de tela y bolsas.",
+    "seoTitle": "Guía Sastrería Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Guía de Sastrería Cataclismo (1-75 / 450-525): atajo con vendas de seda de ascuas en Retail, alternativa con madejas en Classic, instructores y farmeo.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En Retail, las vendas integradas permiten subir del 1 al 75 con menos de 200 Paños de seda de ascuas. En Cataclysm Classic (450–525) las vendas pertenecen a Primeros Auxilios y subirás fabricando madejas, prendas y bolsas."
+    },
+    "tips": [
+      "En Retail, utiliza las vendas de seda de ascuas de esta tabla para alcanzar el nivel 75 sin gastar hilos ni telas mágicas caras.",
+      "En Cataclysm Classic (450–525), convierte tus paños en Madeja de paño de seda de ascuas y fabrica prendas verdes y Bolsas de seda de ascuas hasta 525.",
+      "Desbloquea la pasiva de Sastrería que incrementa la obtención de tela al matar humanoides y farmea en la Península de Tol Barad o Infralar.",
+      "Empareja Sastrería con Encantamiento si fabricas piezas de armadura en Classic para desencantarlas al momento y recuperar Polvo hipnótico."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué esta tabla de Sastrería usa vendas de seda de ascuas?",
+        "answer": "Porque en Retail las vendas pasaron de Primeros Auxilios a Sastrería, convirtiéndose en el método oficial más económico y rápido (menos de 200 paños en total)."
+      },
+      {
+        "question": "¿Cómo subo Sastrería en Cataclysm Classic sin las vendas?",
+        "answer": "En Cataclysm Classic (450–525) fabrica Madejas de paño de seda de ascuas y utilízalas en equipo de tela de Brasa ígnea / Telabrava y Bolsas de seda de ascuas."
+      },
+      {
+        "question": "¿Dónde farmear Paño de seda de ascuas rápido?",
+        "answer": "En los campamentos de humanoides de la Península de Tol Barad, Infralar y mazmorras de Cataclismo; si usas una Poción de búsqueda de tesoros en Classic multiplicarás el botín."
+      },
+      {
+        "question": "¿A qué nivel equivale Sastrería 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      }
+    ],
     "steps": [
       {
         "min": 1,

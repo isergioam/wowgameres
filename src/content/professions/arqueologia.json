@@ -3,7 +3,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Arqueología",
     "maxLevel": 75,
-    "description": "El origen de la Arqueología. Desentierra los cimientos de Azeroth y consigue armas épicas y monturas prehistóricas.",
+    "description": "Cataclismo introdujo Arqueología como profesión secundaria para descubrir reliquias por todo Azeroth. Aprende a usar el catalejo de prospección, optimizar tus excavaciones en Reinos del Este, Kalimdor y Uldum (Tol’vir), y perseguir recompensas míticas como el Raptor fosilizado, el Tanque de batalla Qiraji azul, Zin’rokh y la receta del Vial de las Arenas.",
+    "seoTitle": "Guía Arqueología Cataclismo (1-75 / 1-525) | WOWGamerES",
+    "seoDescription": "Guía de Arqueología en Cataclismo: excavaciones en Reinos del Este, Kalimdor y Uldum (Tol'vir), monturas épicas, Zin'rokh y Vial de las Arenas.",
+    "trainer": {
+      "name": "Instructores de Arqueología",
+      "location": "Castillo de Ventormenta (Alianza) · Valle de la Sabiduría, Orgrimmar (Horda)",
+      "notes": "Disponible como profesión secundaria desde Cataclismo. No ocupa hueco de profesión principal y permite explorar excavaciones por todo Azeroth."
+    },
+    "tips": [
+      "Observa siempre tanto el color como la dirección del catalejo: rojo indica mucha distancia, amarillo distancia media y verde que el fragmento está muy cerca.",
+      "Guarda las piedras angulares (como el Jeroglífico tol’vir) para resolver proyectos raros o acelerar el farmeo de los artefactos de Uldum.",
+      "Usa una clase con alta movilidad o montura voladora rápida (especialmente un druida o mago con portales) para reducir los tiempos de vuelo entre excavaciones.",
+      "En Cataclysm Classic, si buscas objetos específicos como Zin’rokh o la receta del Vial de las Arenas, prioriza las razas de Reinos del Este (Trols) o Kalimdor (Tol’vir en Uldum)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquean las excavaciones de Tol’vir en Uldum?",
+        "answer": "Necesitas alcanzar al menos 450 de Arqueología (nivel 60 en la escala 1–75) y poder volar en Uldum. Cada vez que limpies una excavación en Kalimdor puede aparecer una nueva zona en Uldum."
+      },
+      {
+        "question": "¿Dónde cae la receta del Vial de las Arenas?",
+        "answer": "Puede salir dentro de los Vasos canopos que se completan como artefacto común de la raza Tol’vir. La probabilidad es baja, pero es la única forma de aprenderla."
+      },
+      {
+        "question": "¿Merece la pena usar las piedras angulares en artefactos comunes?",
+        "answer": "En razas difíciles como Tol’vir sí puede compensar usarlas para rotar más rápido hacia Vasos canopos y artefactos raros; en otras razas abundantes puedes venderlas en subasta."
+      },
+      {
+        "question": "¿Sirve Arqueología en Cataclismo para conseguir monturas?",
+        "answer": "Sí. Entre las recompensas más buscadas destacan el Raptor fosilizado (Fósiles) y el Tanque de batalla Qiraji azul (Tol’vir), además de mascotas y juguetes clásicos."
+      }
+    ],
     "steps": [
       {
         "min": 1,

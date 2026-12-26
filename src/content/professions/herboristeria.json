@@ -271,14 +271,63 @@
     "expansionName": "Cataclismo",
     "professionName": "Herboristería",
     "maxLevel": 75,
-    "description": "Herboristería en las zonas devastadas por el Cataclismo.",
+    "description": "Rutas eficientes de Herboristería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Descubre las mejores zonas para recolectar Flor de ceniza, Velo de Azshara, Flor de corazón, Colátigo y Jazmín Crepuscular junto a abundante Vida volátil.",
+    "seoTitle": "Guía Herboristería Cataclismo (1-75): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Cataclismo (1-75 / 450-525): Flor de ceniza en Hyjal, Flor de corazón en Infralar, Colátigo en Uldum y Jazmín Crepuscular.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Herboristería de Cataclismo antes de entrar en Monte Hyjal o Vashj'ir; además de hierbas, cada nodo puede otorgar Vida volátil."
+    },
+    "tips": [
+      "La ribera del río Vir’naal en Uldum es una de las rutas de farmeo más rápidas de todo Cataclismo: gran densidad de Colátigo y constante caída de Vida volátil.",
+      "Aunque Velo de Azshara aparece en Vashj’ir, suele resultar mucho más rápido empezar en Monte Hyjal con montura voladora recogiendo Flor de ceniza.",
+      "Recuerda activar los portales de tu capital (Ventormenta u Orgrimmar) para cambiar al instante de zona al llegar a los tramos 25, 45 y 60.",
+      "Empareja Herboristería con Alquimia o Inscripción para transformar tus plantas en frascos, pociones o Tinta Fangonegro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde conviene empezar: Monte Hyjal o Vashj’ir?",
+        "answer": "Monte Hyjal suele ser más cómodo y rápido porque puedes usar montura voladora normal; Vashj’ir merece la pena si necesitas específicamente Velo de Azshara."
+      },
+      {
+        "question": "¿De dónde sale la Vida volátil al recolectar hierbas?",
+        "answer": "Cualquier nodo de hierba de Cataclismo (Flor de ceniza, Velo de Azshara, Flor de corazón, Colátigo o Jazmín Crepuscular) tiene probabilidad de soltar Vida volátil extra."
+      },
+      {
+        "question": "¿A qué rango equivale Herboristería 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Qué hierba de Cataclismo suele tener mayor demanda en subasta?",
+        "answer": "Colátigo, Jazmín Crepuscular y Flor de corazón suelen mantener buena demanda porque se utilizan para frascos, pociones de banda y molido de Tinta Fangonegro."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Monte Hyjal y Vashj'ir</div>Recolecta <strong>Flor de ceniza</strong> en <b>Monte Hyjal</b> (la opción más cómoda con montura voladora) o <strong>Velo de Azshara</strong> en <b>Vashj'ir</b> si necesitas esa planta para Alquimia."
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 25 – 45: Infralar</div>Busca <strong>Flor de corazón</strong> alrededor del anillo central y las zonas rocosas de <b>Infralar</b>. Es una ruta circular sencilla y muy constante."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 45 – 60: Uldum</div>Recorre las orillas del <b>río Vir'naal</b> y los oasis de <b>Uldum</b> para recoger <strong>Colátigo</strong> a gran velocidad junto con abundante <b>Vida volátil</b>."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 75: Monte Hyjal</div>Recolecta <strong>Velo de Azshara o Flor de ceniza</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 60 – 75: Tierras Altas Crepusculares</div>Farmea <strong>Jazmín Crepuscular</strong> en las colinas y riberas de las <b>Tierras Altas Crepusculares</b> hasta alcanzar el nivel 75 (525 en Cataclysm Classic)."
       }
     ]
   },

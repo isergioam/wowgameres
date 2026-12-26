@@ -594,7 +594,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Encantamiento",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Encantamiento (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía optimizada para subir Encantamiento de Cataclismo del 1 al 75 en World of Warcraft Retail (450–525 en Cataclysm Classic). Utiliza únicamente Polvo hipnótico y Esencias celestiales para evitar el sobrecoste de los Cristales de vorágine y poder recuperar oro vendiendo tus pergaminos.",
+    "seoTitle": "Guía Encantamiento Cataclismo (1-75) | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento Cataclismo (1-75 / 450-525): Polvo hipnótico, Esencias celestiales, recetas exactas, instructores y consejos para ahorrar oro.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En Retail se aprende en cualquier capital (1–75). En Cataclysm Classic (450–525) recuerda que algunas fórmulas avanzadas se compran al vendedor de encantamiento con Polvo hipnótico o Fragmentos celestiales."
+    },
+    "tips": [
+      "Aplica cada encantamiento sobre Pergamino de encantamiento (comprado al vendedor de suministros) para ponerlos en la casa de subastas o guardarlos para tus alters.",
+      "Revisa siempre el precio de Esencia celestial inferior frente a superior en subasta: puedes convertir 3 inferiores en 1 superior o dividir 1 superior en 3 inferiores al instante.",
+      "Desencanta el equipo verde fabricado con Sastrería, Herrería, Peletería o Joyería (el clásico shuffle de Cataclismo) para conseguir Polvo hipnótico más barato.",
+      "Las recetas del instructor de 65–75 en Tierras Altas Crepusculares/capital te permiten llegar al máximo sin gastar ni un solo Cristal de vorágine."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué nivel equivale Encantamiento 1–75 en Cataclysm Classic?",
+        "answer": "Corresponde al rango Ilustre Gran Maestro (450–525) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Cómo conseguir Polvo hipnótico barato?",
+        "answer": "Desencantando equipo verde de misiones y mazmorras de Cataclismo, o fabricando piezas económicas con Joyería (anillos de jaspe y gargantillas de piedra nocturna) y Sastrería."
+      },
+      {
+        "question": "¿Puedo dividir una Esencia celestial superior en inferiores?",
+        "answer": "Sí. Desde tu propia ventana de encantamiento puedes convertir libremente 1 Esencia celestial superior en 3 inferiores y viceversa para aprovechar la opción más barata en subasta."
+      },
+      {
+        "question": "¿Necesito Cristales de vorágine para subir hasta 75 (525)?",
+        "answer": "No. Esta ruta llega hasta 75 (525) usando únicamente Polvo hipnótico y Esencia celestial inferior/superior."
+      }
+    ],
     "steps": [
       {
         "min": 1,

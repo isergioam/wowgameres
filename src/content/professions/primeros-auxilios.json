@@ -297,7 +297,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Primeros Auxilios",
     "maxLevel": 75,
-    "description": "Primeros Auxilios en las zonas devastadas con seda de ascuas.",
+    "description": "Guía rápida de Primeros Auxilios de Cataclismo (450–525 en Cataclysm Classic) con Paño de seda de ascuas en dos tramos sencillos. Nota: en World of Warcraft Retail esta profesión fue integrada dentro de Sastrería.",
+    "seoTitle": "Guía Primeros Auxilios Cataclismo (1-75) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios Cataclismo (1-75 / 450-525 en Classic): Paño de seda de ascuas necesario, vendas gruesas y mejores zonas de farmeo.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios (Cataclysm Classic)",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En Cataclysm Classic (450–525, Ilustre Gran Maestro) se entrena directamente en las capitales. En World of Warcraft Retail esta profesión se integró en Sastrería."
+    },
+    "tips": [
+      "Con apenas 120 unidades de Paño de seda de ascuas puedes completar todo el tramo de Cataclysm Classic del 450 al 525.",
+      "Las mejores zonas para farmear Paño de seda de ascuas son la Península de Tol Barad (humanoides de reaparición rápida), Infralar y las mazmorras de Cataclismo.",
+      "Si juegas en Cataclysm Classic, utiliza una Poción de búsqueda de tesoros antes de farmear humanoides para obtener cofres con tela extra.",
+      "Si juegas en Retail, consulta nuestra guía de Sastrería Cataclismo: las vendas de seda de ascuas ahora pertenecen a esa profesión."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué ha pasado con Primeros Auxilios en Retail?",
+        "answer": "Blizzard eliminó Primeros Auxilios como profesión independiente en Retail y trasladó todas las vendas a Sastrería. Esta guía aplica íntegramente a Cataclysm Classic (450–525)."
+      },
+      {
+        "question": "¿Cuánto Paño de seda de ascuas necesito en total?",
+        "answer": "Aproximadamente 120 Paños de seda de ascuas para pasar de 450 a 525 fabricando vendas normales y pesadas."
+      },
+      {
+        "question": "¿Dónde se farmea mejor el Paño de seda de ascuas?",
+        "answer": "En los campamentos de humanoides de la Península de Tol Barad, las zonas con culto crepuscular en Infralar y mazmorras como El Núcleo Pétreo o Bastión de Baradin."
+      },
+      {
+        "question": "¿Hay que hacer alguna misión para subir de 450 a 525?",
+        "answer": "No. Basta con visitar al instructor de Primeros Auxilios en Ventormenta u Orgrimmar y aprender las recetas de Venda de seda de ascuas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

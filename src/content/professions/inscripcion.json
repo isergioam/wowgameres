@@ -339,7 +339,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Inscripción",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Inscripción (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía ultrabarata de Inscripción de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Aprovecha el atajo de Alfazaque de origami del 1 al 60 (solo requiere Papiro ligero de vendedor) y remata del 60 al 75 con Tinta Fangonegro.",
+    "seoTitle": "Guía Inscripción Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Cataclismo del 1 al 75 (450-525 en Classic): atajo ultrabarato con Alfazaque de origami, Tinta Fangonegro, hierbas e instructores.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En Retail puedes subir del 1 al 60 gastando solo plata con Alfazaque de origami; en Cataclysm Classic (450–525) también puedes apoyarte en Investigación: Tinta Fangonegro y naipes de la Feria de la Luna Negra."
+    },
+    "tips": [
+      "Compra los 300 Papiros ligeros directamente al vendedor de suministros de inscripción junto al instructor: nunca los compres inflados en la casa de subastas.",
+      "Sale mucho más barato moler hierbas de Cataclismo (Flor de ceniza, Colátigo o Jazmín Crepuscular) que comprar Tinta Fangonegro directamente.",
+      "Aprovecha «Investigación: Tinta Fangonegro» en el tramo final para desbloquear glifos vendibles que te ayuden a recuperar la inversión.",
+      "En Cataclysm Classic puedes fabricar inscripciones de hombros y naipes de la Feria de la Luna Negra, muy rentables en los primeros tiers de banda."
+    ],
+    "faqs": [
+      {
+        "question": "¿Es realmente tan barato subir Inscripción 1–60 con Alfazaque de origami?",
+        "answer": "Sí. Solo consume Papiro ligero comprado al vendedor, por lo que puedes completar los primeros 60 puntos gastando apenas unas monedas."
+      },
+      {
+        "question": "¿De dónde saco la Tinta Fangonegro?",
+        "answer": "Moliendo hierbas de Cataclismo (Flor de ceniza, Velo de Azshara, Flor de corazón, Colátigo o Jazmín Crepuscular) para obtener Pigmento cinéreo y convertirlo en Tinta Fangonegro."
+      },
+      {
+        "question": "¿A qué nivel equivale Inscripción 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Qué diferencia hay entre Inscripción de Cataclismo en Retail y Classic?",
+        "answer": "En Cataclysm Classic los glifos y las cartas de la Luna Negra tienen un uso directo en combate y progresión de bandas; en Retail el interés principal son glifos cosméticos y colección."
+      }
+    ],
     "steps": [
       {
         "min": 1,

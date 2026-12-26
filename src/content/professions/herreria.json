@@ -680,7 +680,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Herrería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Herrería (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía paso a paso de Herrería de Cataclismo (1–75 en Retail / 450–525 en Cataclysm Classic). Aprende a fabricar todo tu Obsidium doblado al inicio y combinarlo con Barras de elementium y Fuego volátil para alcanzar el nivel máximo gastando menos oro.",
+    "seoTitle": "Guía Herrería Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Herrería de Cataclismo del 1 al 75 (450-525 en Classic): barras de obsidium y elementium, Obsidium doblado, Fuego volátil e instructores.",
+    "trainer": {
+      "name": "Instructores de Herrería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Aprende Herrería de Cataclismo en el Barrio de los Enanos (Ventormenta) o el Valle del Honor (Orgrimmar). En Cataclysm Classic corresponde a 450–525 (Ilustre Gran Maestro)."
+    },
+    "tips": [
+      "Guarda todo el Obsidium doblado que fabriques en el tramo 1–5: se reutiliza directamente hasta nivel 60 en las piezas de acero rojo, llaves y coraza endurecida.",
+      "Si tienes Minería, funde tú mismo las menas de obsidium y elementium; en la mayoría de reinos las menas salen bastante más baratas que las barras.",
+      "Desencanta las piezas verdes de acero rojo y pirium sañoso (o envíaselas a un alter encantador) para recuperar Polvo hipnótico y amortizar el coste.",
+      "Para conseguir Fuego volátil barato, prueba a pescar en pozas de lava de Monte Hyjal, transmutarlo con Alquimia o comparar precios entre semana."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué rango equivale Herrería 1–75 en Cataclysm Classic?",
+        "answer": "Corresponde al nivel 450–525 (Ilustre Gran Maestro) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Debo vender el Obsidium doblado del paso 1–5?",
+        "answer": "No. Necesitarás cerca de 200 unidades de Obsidium doblado para completar todos los pasos intermedios hasta el nivel 60."
+      },
+      {
+        "question": "¿Cómo conseguir Fuego volátil para el tramo 60–75?",
+        "answer": "Además de la casa de subastas, puedes pescarlo en pozas de lava en Monte Hyjal, obtenerlo al picar filones ricos o transmutar Vida volátil con un alquimista."
+      },
+      {
+        "question": "¿Es rentable vender las piezas de pirium sañoso?",
+        "answer": "Sí, especialmente en Cataclysm Classic para jugadores recién subidos a nivel 85, o para desencantarlas y obtener materiales de Encantamiento."
+      }
+    ],
     "steps": [
       {
         "min": 1,

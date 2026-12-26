@@ -376,7 +376,38 @@
     "expansionName": "Cataclismo",
     "professionName": "Joyería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Joyería (1-75) en Cataclismo de World of Warcraft.",
+    "description": "Guía completa para subir Joyería de Cataclismo del 1 al 75 en World of Warcraft Retail (450–525 en Cataclysm Classic). Optimiza el coste prospectando menas de obsidium y elementium, aprovecha el shuffle con Encantamiento y desbloquea bocetos con las diarias de tu capital.",
+    "seoTitle": "Guía Joyería Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Guía de Joyería Cataclismo (1-75 / 450-525): gemas, Anillo de jaspe, Diamante de espíritu de las Sombras, diarias de capitales y Prospección.",
+    "trainer": {
+      "name": "Instructores de Joyería de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "Junto al instructor de tu capital encontrarás las misiones diarias de Joyería de Cataclismo para obtener Muestras de joyero ilustre y comprar bocetos de metas y gemas raras."
+    },
+    "tips": [
+      "Antes de comprar Jaspe, Grosularia y Piedra nocturna por separado, calcula el precio de prospectar Mena de obsidium y Mena de elementium: suele salir mucho más rentable.",
+      "Envía los Anillos de jaspe, Sortijas de grosularia y Gargantillas de piedra nocturna verdes a un encantador para recuperar Polvo hipnótico y Esencias celestiales.",
+      "Haz la misión diaria de Joyería en Ventormenta u Orgrimmar para acumular Muestras de joyero ilustre y comprar recetas de Diamante de espíritu de las Sombras.",
+      "En Cataclysm Classic los joyeros disfrutan de las tres gemas exclusivas Ojo de quimera, muy potentes para bandas."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué rango equivale Joyería 1–75 en Cataclysm Classic?",
+        "answer": "Corresponde al rango Ilustre Gran Maestro (450–525) en Cataclysm Classic."
+      },
+      {
+        "question": "¿Qué es el «shuffle» de Joyería y Encantamiento en Cataclismo?",
+        "answer": "Consiste en prospectar mena de obsidium/elementium, fabricar anillos y collares verdes con las gemas comunes y desencantarlos para obtener Polvo hipnótico y Esencias celestiales."
+      },
+      {
+        "question": "¿Dónde se consiguen las recetas de meta-gemas y gemas raras?",
+        "answer": "En el vendedor de Joyería de Ventormenta u Orgrimmar a cambio de Muestras de joyero ilustre, obtenidas completando la misión diaria."
+      },
+      {
+        "question": "¿Conviene prospectar Obsidium o Elementium?",
+        "answer": "Obsidium resulta ideal para las gemas poco comunes del principio (Jaspe, Grosularia, Piedra nocturna), mientras que Elementium tiene mejor probabilidad de gemas raras y Pirita para finales de nivel."
+      }
+    ],
     "steps": [
       {
         "min": 1,

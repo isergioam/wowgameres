@@ -295,15 +295,66 @@
     "expansionName": "Cataclismo",
     "professionName": "Cocina",
     "maxLevel": 75,
-    "description": "Cocina en las zonas devastadas por Alamuerte utilizando los Premios de Chef.",
+    "description": "Guía completa para subir Cocina de Cataclismo del 1 al 75 en World of Warcraft Retail (450–525 en Cataclysm Classic). Aprovecha las misiones diarias de Ventormenta y Orgrimmar para conseguir Premios de Chef y desbloquear recetas avanzadas de estadísticas y festines de banda.",
+    "seoTitle": "Guía Cocina Cataclismo (1-75 / 450-525) | WOWGamerES",
+    "seoDescription": "Sube Cocina de Cataclismo del 1 al 75 (450-525 en Classic): recetas en capitales, Premios de Chef diarios, ingredientes de Hyjal y festines.",
+    "trainer": {
+      "name": "Instructores de Cocina de Cataclismo",
+      "location": "Ventormenta (Alianza) · Orgrimmar (Horda)",
+      "notes": "En el mismo puesto del instructor tienes la misión diaria de Cocina (que otorga Premios de Chef) y el vendedor de recetas avanzadas de Cataclismo."
+    },
+    "tips": [
+      "Haz la misión diaria de Cocina en Ventormenta u Orgrimmar todos los días: te da puntos de habilidad extra y Premios de Chef para comprar las recetas de nivel alto.",
+      "Combina Cocina con Pesca en Monte Hyjal y Tierras Altas Crepusculares para preparar comida de estadísticas gastando prácticamente cero oro.",
+      "No tires la carne de basilisco, crocolisco ni las aletas de pescado que consigas leveando en Uldum e Hyjal: sirven tanto para subir como para tus diarias.",
+      "Con Premios de Chef puedes conseguir también el Gorro de chef (en Dalaran o vendedores) que acelera mucho el tiempo de cocinado."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué rango equivale Cocina 1–75 en Cataclysm Classic?",
+        "answer": "Equivale a los niveles 450–525 (Ilustre Gran Maestro) de Cataclysm Classic. Los materiales y la mecánica de Premios de Chef son los mismos."
+      },
+      {
+        "question": "¿Dónde se compran las recetas avanzadas de Cataclismo?",
+        "answer": "Justo junto al instructor de Cocina en Ventormenta (Alianza) y Orgrimmar (Horda), a cambio de los Premios de Chef que ganas con la misión diaria."
+      },
+      {
+        "question": "¿Cómo ahorrar oro subiendo Cocina del 1 al 75?",
+        "answer": "Combina Pesca con Cocina usando Gobio estriado (Hyjal) y Pez salvia de la superficie (Tierras Altas Crepusculares), y aprovecha las diarias para avanzar con recetas económicas."
+      },
+      {
+        "question": "¿Qué festín de Cataclismo es el más buscado para bandas?",
+        "answer": "En Cataclysm Classic el Festín de marisco magnífico es el estándar de banda, y su receta se desbloquea mediante el progreso de hermandad con Pesca."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 75,
+        "max": 25,
         "mats": {
-          "Lomo de basilisco azur": 75
+          "Lomo de basilisco azur": 30
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 75: Cataclysm</div>Empieza en Hyjal y usa tus <b>Premios de Chef</b> para comprar recetas avanzadas."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Recetas iniciales</div>Aprende las recetas básicas del instructor en tu capital y cocina carne de <b>Monte Hyjal</b> o <b>Vashj'ir</b> (como <span class=\"recipe-name\">Lomo de basilisco azur</span>) para ganar tus primeros 25 puntos con facilidad."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Lomo de basilisco azur": 45
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Pescado y platos medios</div>Continúa usando carne de Cataclismo o pescado obtenido con Pesca (<b>Gobio estriado</b> y <b>Pez salvia de la superficie</b>) junto a tus primeras recetas compradas con <b>Premios de Chef</b>."
+      },
+      {
+        "min": 50,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 50 – 65: Recetas de Premios de Chef</div>Visita al vendedor junto al instructor en <b>Ventormenta</b> u <b>Orgrimmar</b> y gasta tus <b>Premios de Chef</b> diarios en recetas de estadísticas de nivel 85 para seguir subiendo de forma rentable."
+      },
+      {
+        "min": 65,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 65 – 75: Platos avanzados y festines</div>Completa los últimos 10 puntos con platos avanzados de Premios de Chef o festines de banda (como el <b>Festín de marisco magnífico</b> en Cataclysm Classic)."
       }
     ]
   },
