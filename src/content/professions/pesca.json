@@ -335,19 +335,56 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Pesca",
     "maxLevel": 100,
-    "description": "Mejora tu ciudadela y recluta a Nat Pagle como seguidor.",
+    "description": "Guía completa para subir Pesca en Warlords of Draenor (1–100). Empieza en el estanque de tu Cabaña de pesca de nivel 1, completa el logro de Pesca de Draenor para subirla a nivel 3, recluta a Nat Pagle como seguidor y consigue monturas exclusivas como el Zancudo de agua carmesí y la Tortuga de montar.",
+    "seoTitle": "Guía Pesca Draenor WoD (1-100): Ciudadela | WOWGamerES",
+    "seoDescription": "Sube Pesca de Draenor (WoD) del 1 al 100: Cabaña de pesca de la Ciudadela, cebos por zona, reclutar a Nat Pagle y montura Zancudo de agua carmesí.",
+    "trainer": {
+      "name": "Cabaña de pesca de la Ciudadela e instructores",
+      "location": "Ciudadela (Valle Sombraluna / Cresta Fuego Glacial) · Escudo de Tormenta · Lanza de Guerra",
+      "notes": "Completa la misión introductoria de la Cabaña de pesca en tu Ciudadela para desbloquear la diaria de pesca; al subir la cabaña a nivel 3 podrás reclutar a Nat Pagle."
+    },
+    "tips": [
+      "Aplica siempre el cebo específico de cada zona para sacar peces enormes y completar mucho más rápido el logro Pescador de Draenor.",
+      "Con la Cabaña de pesca a nivel 3 puedes pescar Carpas lunares de paso de agua e invocar al morador de la cueva, que puede soltar la Tortuga de montar y la Tortuga marina.",
+      "Recluta a Nat Pagle y entrégale los peces mastodonte diarios para conseguir Monedas de la suerte de Nat y comprar la montura Zancudo de agua carmesí.",
+      "Aprovecha todo el Pez sable y el resto de capturas para subir Cocina de Draenor al mismo tiempo sin gastar oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea la Cabaña de pesca de nivel 3?",
+        "answer": "Completando el logro «Pescador de Draenor» (pescar 100 ejemplares enormes de cada uno de los siete tipos de pez de Draenor)."
+      },
+      {
+        "question": "¿Cómo se consigue la montura Zancudo de agua carmesí?",
+        "answer": "Al reclutar a Nat Pagle en tu Cabaña de nivel 3, pesca peces mastodonte para ganar 100 Monedas de la suerte de Nat y comprarle la montura."
+      },
+      {
+        "question": "¿Salen tortugas pescando en la Ciudadela?",
+        "answer": "Sí, en la Cabaña de nivel 3 los moradores de la cueva invocados con Carpa lunar de paso de agua tienen probabilidad de soltar tanto la Tortuga de montar como la Tortuga marina."
+      },
+      {
+        "question": "¿Necesito salir de la Ciudadela para subir de 1 a 100?",
+        "answer": "No es obligatorio, pero salir al mundo abierto con cebos te permite desbloquear la Cabaña nivel 3, a Nat Pagle y todas las recompensas especiales."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 50,
+        "max": 35,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 50: Cabaña de Nivel 1</div>Empieza pescando en el estanque de tu propia Ciudadela."
+        "description": "<div class=\"step-title\">Pesca 1 – 35: Cabaña de nivel 1</div>Empieza pescando en el estanque de tu propia <b>Ciudadela</b> y haz la misión diaria de pesca para subir rápido con <b>Pez sable</b>."
       },
       {
-        "min": 50,
+        "min": 35,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 35 – 75: Mundo abierto y cebos por zona</div>Pesca en Valle Sombraluna, Cresta Fuego Glacial, Gorgrond, Talador, Cumbres de Arak y Nagrand usando el cebo específico de cada mapa para capturar peces enormes."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 50 – 100: Mundo Abierto</div>Consigue el logro <b>Maestro de pesca de Draenor</b> para desbloquear la cabaña de nivel 3."
+        "description": "<div class=\"step-title\">Pesca 75 – 100: Cabaña de nivel 3 y Nat Pagle</div>Completa el logro <b>Pescador de Draenor</b> para desbloquear la cabaña de nivel 3, reclutar a <b>Nat Pagle</b>, conseguir <b>Monedas de la suerte de Nat</b> (<b>Zancudo de agua carmesí</b>) y pescar carpas lunares."
       }
     ]
   },

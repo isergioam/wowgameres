@@ -716,7 +716,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Alquimia",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Alquimia (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de Draenor (WoD) del 1 al 100 aprovechando el secreto diario (Secretos de la alquimia de Draenor) para desbloquear el Frasco de fuerza draénico en Ashran o en el Laboratorio de alquimia de tu Ciudadela.",
+    "seoTitle": "Guía Alquimia Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Draenor (WoD) del 1 al 100: Secretos de alquimia, Verbesina, Saeta de Nagrand, Frasco de fuerza draénico y Laboratorio.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Laboratorio de tu Ciudadela",
+      "notes": "Aprende Alquimia de Draenor con el tratado obtenido al matar enemigos en Draenor o comprándolo al instructor de Escudo de Tormenta / Lanza de Guerra. Usa los Secretos diarios para comprar la receta del frasco."
+    },
+    "tips": [
+      "Con un solo Secreto de la alquimia de Draenor puedes comprar la receta del Frasco de fuerza draénico en Ashran o en el Laboratorio de tu Ciudadela.",
+      "Aprovecha el Jardín de hierbas de tu Ciudadela cada día para recolectar gratis Verbesina, Saeta de Nagrand y Atrapamoscas de Gorgrond.",
+      "El Catalizador alquímico diario del Laboratorio sirve para fabricar abalorios de Draenor y Piedra filosofal draénica (útil para oro y transmutación).",
+      "Si buscas ahorrar al máximo en el tramo 55–100, compara cuál de los frascos draénicos (fuerza, intelecto o agilidad) tiene los ingredientes más baratos en tu reino."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde compro la receta de Frasco de fuerza draénico?",
+        "answer": "Al vendedor del Laboratorio de alquimia de tu Ciudadela o en Ashran (Escudo de Tormenta / Lanza de Guerra), a cambio de 1 Secreto de la alquimia de Draenor."
+      },
+      {
+        "question": "¿Sirve el Jardín de hierbas de la Ciudadela para ahorrar oro?",
+        "answer": "Sí. Regenera hierbas de Draenor todos los días y te permite asignar un seguidor con rasgo de Herboristería para elegir qué planta cultivar."
+      },
+      {
+        "question": "¿Puedo usar otro frasco draénico en el paso 55–100?",
+        "answer": "Sí. Todos los frascos draénicos dan los mismos puntos de habilidad y comparten la misma estructura de costes, así que elige el que use las hierbas más baratas en subasta."
+      },
+      {
+        "question": "¿Qué utilidad sigue teniendo Alquimia de Draenor en Retail?",
+        "answer": "Destacan las pociones de velocidad/invisibilidad, la Piedra del alquimista draénica para transmutar o vender, y los frascos para contenido clásico de WoD."
+      }
+    ],
     "steps": [
       {
         "min": 1,

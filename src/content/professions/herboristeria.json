@@ -399,14 +399,63 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Herboristería",
     "maxLevel": 100,
-    "description": "Recolección en Draenor.",
+    "description": "Guía de rutas de Herboristería en Warlords of Draenor (1–100). Aprende dónde recolectar cada planta (Verbesina, Flor estelar, Atrapamoscas de Gorgrond, Orquídea de Talador, Hierba de fuego y Saeta de Nagrand) y cómo exprimir gratis cada día el Jardín de hierbas de tu Ciudadela.",
+    "seoTitle": "Guía Herboristería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Draenor (WoD) 1-100: Jardín de hierbas de la Ciudadela, Verbesina, Atrapamoscas, Hierba de fuego y Saeta de Nagrand.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Jardín de hierbas (Ciudadela)",
+      "notes": "Tu Ciudadela desbloquea un Jardín de hierbas propio donde puedes recolectar todas las plantas de Draenor cada día incluso antes de salir al mundo abierto."
+    },
+    "tips": [
+      "Recoge todos los días los nodos gratuitos del Jardín de hierbas de tu Ciudadela y sube el edificio a nivel 3 para aumentar todavía más la producción.",
+      "Si asignas un seguidor con el rasgo de Herboristería al Jardín de hierbas, podrás elegir exactamente qué hierba cultivar (por ejemplo, Saeta de Nagrand o Verbesina).",
+      "Guarda las Semillas draénicas que recolectes para mantener activos los pedidos diarios del jardín.",
+      "Empareja Herboristería con Alquimia o Inscripción (molido masivo de hierbas de Draenor) para aprovechar cada planta sin gastar oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea el Jardín de hierbas en la Ciudadela?",
+        "answer": "Al llegar a nivel 96 con tu personaje (o subiendo la Ciudadela a nivel 2), aparece una misión rápida dentro de tu Ciudadela que desbloquea el Jardín de hierbas."
+      },
+      {
+        "question": "¿Qué hierba de Draenor conviene cultivar para Inscripción?",
+        "answer": "Cualquiera, porque todas las hierbas de Draenor se muelen en el mismo Pigmento cerúleo; elige simplemente la más barata o abundante."
+      },
+      {
+        "question": "¿Dónde crece Hierba de fuego?",
+        "answer": "Principalmente en Cresta Fuego Glacial, Talador y zonas volcánicas o áridas de Gorgrond y Cumbres de Arak."
+      },
+      {
+        "question": "¿Puedo recolectar en Draenor desde nivel 1 de Herboristería de WoD?",
+        "answer": "Sí. Desde Warlords of Draenor puedes recoger cualquier planta del continente aunque tengas poca habilidad, subiendo rápido hacia 100."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Jardín de la Ciudadela y zonas iniciales</div>Recoge los nodos diarios del <b>Jardín de hierbas</b> de tu Ciudadela y recolecta <strong>Verbesina</strong> y <strong>Flor estelar</strong> en Valle Sombraluna o Cresta Fuego Glacial."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 25 – 50: Gorgrond</div>Recorre los cañones y la jungla de <b>Gorgrond</b> para recolectar <strong>Atrapamoscas de Gorgrond</strong> en abundancia."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 50 – 75: Talador y Cumbres de Arak</div>Recoge <strong>Orquídea de Talador</strong> y <strong>Hierba de fuego</strong>, ambas muy utilizadas en pociones y molido de Inscripción."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 100: Draenor</div>Recolecta <strong>Hierba de fuego y Atrapamoscas</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 75 – 100: Nagrand de Draenor</div>Farmea <strong>Saeta de Nagrand</strong> en las praderas abiertas y mejora el Jardín de hierbas de tu Ciudadela a nivel 3 para maximizar tus hierbas diarias."
       }
     ]
   },

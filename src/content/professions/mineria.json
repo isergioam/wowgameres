@@ -379,14 +379,63 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Minería",
     "maxLevel": 100,
-    "description": "Guía de niveles de Minería en Draenor.",
+    "description": "Guía de rutas de Minería en Warlords of Draenor (1–100) con mapa de recolección. Aprovecha tu Mina de la Ciudadela (nodos gratuitos cada día de Mena de verahierro y Mena Roca Negra) junto a las mejores zonas de mundo abierto en Cresta Fuego Glacial, Gorgrond, Talador y Nagrand.",
+    "seoTitle": "Guía Minería Draenor WoD (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Draenor (WoD) 1-100 con mapa: Mina de la Ciudadela diaria, Mena de verahierro y Mena Roca Negra en Cresta Fuego Glacial y Gorgrond.",
+    "trainer": {
+      "name": "Instructores de Minería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Mina de la Ciudadela",
+      "notes": "A nivel 92 desbloqueas la Mina de Bajaluna (Alianza) o la Excavación Muro de Hielo (Horda) dentro de tu Ciudadela, que regenera nodos de Verahierro y Roca Negra cada día."
+    },
+    "tips": [
+      "Desbloquea tu Mina de la Ciudadela cuanto antes y súbela a nivel 3 (logro de recolección de Piedras draénicas) para multiplicar los nodos diarios.",
+      "Guarda todas las Piedras draénicas que obtengas al picar: sirven para activar pedidos diarios de la mina que te dan menas gratis.",
+      "En Draenor ya no hace falta fundir las menas en barras en la forja; tanto Herrería como Ingeniería y Joyería consumen la mena en bruto.",
+      "Combina Minería con Herrería o Ingeniería para no pagar las grandes cantidades de Verahierro y Roca Negra que piden esas guías."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea la Mina de la Ciudadela?",
+        "answer": "Al alcanzar nivel 92 de personaje (con la Ciudadela activa) aparece una breve misión en la propia Ciudadela que habilita la Mina de Bajaluna (Alianza) o la Excavación Muro de Hielo (Horda)."
+      },
+      {
+        "question": "¿Para qué sirven las Piedras draénicas?",
+        "answer": "Se usan para encargar pedidos en la Mina de tu Ciudadela, que te devuelven Mena de verahierro y Mena Roca Negra cada pocas horas."
+      },
+      {
+        "question": "¿Existen barras fundidas en Warlords of Draenor?",
+        "answer": "No. Todas las profesiones de Draenor trabajan directamente con Mena de verahierro y Mena Roca Negra en bruto."
+      },
+      {
+        "question": "¿Qué zona de mundo abierto tiene más nodos?",
+        "answer": "Gorgrond (cañones rocosos) y los bordes montañosos de Talador y Nagrand destacan por su alta densidad de filones."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/wod_mining.png",
+        "description": "<div class=\"step-title\">Minería 1 – 25: Mina de la Ciudadela y zonas iniciales</div>Recoge los nodos diarios de tu <b>Mina de la Ciudadela</b> y pica <strong>Mena de verahierro</strong> en Cresta Fuego Glacial o Valle Sombraluna."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 25 – 50: Gorgrond</div>Recorre los cañones y paredes rocosas de <b>Gorgrond</b> para recolectar gran cantidad de <strong>Mena Roca Negra</strong> junto a Verahierro."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 75: Talador y Cumbres de Arak</div>Aprovecha las laderas y colinas de ambos mapas con buena densidad de filones y poca competencia."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 100: Draenor</div>Mina en tu ciudadela y en Cresta Fuego Glacial.",
-        "routeImage": "/images/routes/wod_mining.png"
+        "description": "<div class=\"step-title\">Minería 75 – 100: Nagrand y Selva de Tanaan</div>Cierra hasta 100 con filones ricos y mejora tu <b>Mina de la Ciudadela</b> a nivel 3 para maximizar tus menas y pedidos diarios."
       }
     ]
   },

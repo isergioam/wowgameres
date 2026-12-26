@@ -129,19 +129,62 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Arqueología",
     "maxLevel": 100,
-    "description": "Viaja al pasado de los clanes orcos y la avanzada civilización de los Arakkoa.",
+    "description": "Guía de Arqueología en Warlords of Draenor (1–100). Descubre las tres razas arqueológicas de Draenor (Clanes orcos de Draenor, Arakkoa y Ogros), expón las reliquias prístinas en el museo de tu Ciudadela y canjea los Cajones de artefactos restaurados en Ashran.",
+    "seoTitle": "Guía Arqueología Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Arqueología en Draenor (WoD) 1-100: excavaciones de Clanes Orcos, Arakkoa y Ogros, museo de la Ciudadela, Cajones de artefactos y botín.",
+    "trainer": {
+      "name": "Instructores y vendedores de Arqueología",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda)",
+      "notes": "Puedes entregar tus artefactos restaurados en Escudo de Tormenta o Lanza de Guerra a cambio de cajas de fragmentos de otras expansiones o mapas del tesoro de Draenor."
+    },
+    "tips": [
+      "Tener desbloqueado el vuelo en Draenor reduce enormemente el tiempo de viaje entre los yacimientos de Clanes orcos, Arakkoa y Ogros.",
+      "Empaqueta tus artefactos restaurados y canjéalos en Ashran por fragmentos de razas antiguas difíciles de farmear (como Tol’vir para el Vial de las Arenas).",
+      "Las reliquias prístinas que consigas al resolver artefactos inician una misión para exhibirlas de forma permanente en las vitrinas de tu Ciudadela.",
+      "Las piedras angulares de Draenor (como los Pergaminos arakkoa o Glifos ogros) aceleran la resolución de los artefactos raros de cada raza."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué razas arqueológicas existen en Draenor?",
+        "answer": "Tres: Clanes orcos de Draenor, Arakkoa y Ogros. Cada una cuenta con artefactos comunes, reliquias prístinas para tu Ciudadela y recompensas raras."
+      },
+      {
+        "question": "¿Dónde se canjean los Cajones de artefactos restaurados en WoD?",
+        "answer": "En los vendedores de Arqueología de Escudo de Tormenta (Alianza) y Lanza de Guerra (Horda) en Ashran, o también en el Trono del Saber en Pandaria."
+      },
+      {
+        "question": "¿Qué recompensas destacadas tiene Arqueología de Draenor?",
+        "answer": "Juguetes, reliquias de colección y mascotas como el Polluelo de cuervo antiguo, además de la decoración prístina para el ayuntamiento de tu Ciudadela."
+      },
+      {
+        "question": "¿Hace falta nivel máximo para completar las excavaciones?",
+        "answer": "No es obligatorio en Retail, aunque tener vuelo desbloqueado en Draenor hace que el recorrido del 1 al 100 sea muchísimo más rápido."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 50,
+        "max": 35,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 1 – 50: Clanes de Draenor</div>Excava fragmentos de los <b>Orcos de Draenor</b>."
+        "description": "<div class=\"step-title\">Arqueología 1 – 35: Cresta Fuego Glacial y Valle Sombraluna</div>Excava fragmentos de los <b>Clanes orcos de Draenor</b> en las zonas iniciales de cada facción y conserva los artefactos restaurados."
       },
       {
-        "min": 50,
+        "min": 35,
+        "max": 70,
+        "mats": {},
+        "description": "<div class=\"step-title\">Arqueología 35 – 70: Gorgrond y Cumbres de Arak</div>Céntrate en las excavaciones de los <b>Arakkoa</b> para conseguir reliquias, juguetes y piedras angulares."
+      },
+      {
+        "min": 70,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 50 – 100: Nagrand y Gorgrond</div>Busca fragmentos de <b>Ogros y Arakkoa</b>."
+        "description": "<div class=\"step-title\">Arqueología 70 – 100: Talador y Nagrand</div>Completa excavaciones de <b>Ogros</b> para alcanzar el nivel 100 y seguir llenando las vitrinas de tu Ciudadela."
+      },
+      {
+        "min": 100,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Recompensas y Cajones de artefactos:</div><ul><li><b>Cajones de artefactos restaurados:</b> Canjéalos en Ashran por fragmentos de Tol'vir, Pandaren, Enanos o Trols.</li><li><b>Museo de la Ciudadela:</b> Exhibe las versiones prístinas de tus reliquias.</li><li><b>Mascotas y juguetes:</b> Incluye coleccionables exclusivos como el <b>Polluelo de cuervo antiguo</b>.</li></ul>"
       }
     ]
   },

@@ -429,15 +429,66 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Cocina",
     "maxLevel": 100,
-    "description": "Cocina con la carne de las bestias salvajes de Draenor.",
+    "description": "Guía práctica para subir Cocina de Draenor del 1 al 100 utilizando pescado de la Cabaña de pesca y carne del Corral de tu Ciudadela. En Warlords of Draenor muchas recetas avanzadas se descubren automáticamente al cocinar los platos básicos.",
+    "seoTitle": "Guía Cocina Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Cocina de Draenor (WoD) del 1 al 100: recetas con Pez sable, carne del Corral de la Ciudadela, peces gigantes y festines draénicos.",
+    "trainer": {
+      "name": "Instructores de Cocina de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Ciudadela",
+      "notes": "Aprende Cocina de Draenor con el tratado inicial o en Ashran. Muchas recetas avanzadas se descubren automáticamente al cocinar los platos básicos de Draenor."
+    },
+    "tips": [
+      "Construye el Corral y la Cabaña de pesca en tu Ciudadela para obtener carne de bestias y Pez sable gratis todos los días sin pasar por la casa de subastas.",
+      "No te preocupes por buscar recetas de vendedor: en Draenor descubres platos más avanzados automáticamente mientras cocinas.",
+      "Si te sobran Recursos de la Ciudadela, utiliza el Puesto comercial para cambiarlos directamente por carne o pescado cuando haya buen tipo de cambio.",
+      "Combinar Cocina con Pesca en la Cabaña de nivel 3 te permite completar del 1 al 100 gastando apenas oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquean las recetas de Cocina en Draenor?",
+        "answer": "Al cocinar los platos iniciales de pescado o carne (como los filetes de Pez sable) irás descubriendo automáticamente nuevas recetas de estadísticas secundarias y festines."
+      },
+      {
+        "question": "¿Dónde consigo carne barata para subir Cocina de WoD?",
+        "answer": "En el Corral de tu Ciudadela (capturando bestias en Nagrand y otras zonas) o intercambiando Recursos de la Ciudadela en el Puesto comercial."
+      },
+      {
+        "question": "¿Cuál es el pescado más sencillo para empezar del 1 al 50?",
+        "answer": "El Pez sable se pesca en abundancia en el propio estanque de la Cabaña de pesca de tu Ciudadela y en los ríos de todo Draenor."
+      },
+      {
+        "question": "¿Qué festines existen en Warlords of Draenor?",
+        "answer": "Los principales son el Festín de sangre y el Festín de aguas, ambos ideales para subir los últimos puntos hasta 100."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 25,
         "mats": {
-          "Pez sable": 100
+          "Pez sable": 40
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 100: Draenor</div>Usa el <b>Pez sable</b> y aprovecha los materiales que consigas en el corral de tu Ciudadela."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Platos básicos con Pez sable</div>Empieza fileteando y cocinando <span class=\"recipe-name\">Pez sable</span> (de la Cabaña de pesca o ríos de Draenor) para ganar puntos y descubrir nuevas recetas."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Pez sable": 60
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Carne del Corral y zonas iniciales</div>Aprovecha la carne obtenida en Valle Sombraluna, Cresta Fuego Glacial o en el <b>Corral</b> de tu Ciudadela junto al pescado fileteado."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Platos de estadísticas secundarias</div>Prepara las comidas intermedias que hayas descubierto usando pescado y carne de Gorgrond, Talador, Cumbres de Arak y Nagrand."
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 75 – 100: Festines draénicos</div>Cierra hasta el nivel 100 cocinando platos de estadísticas avanzadas, <b>Festín de sangre</b> o <b>Festín de aguas</b>."
       }
     ]
   },

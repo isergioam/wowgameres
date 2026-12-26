@@ -374,14 +374,63 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Desuello",
     "maxLevel": 100,
-    "description": "Desuello en Draenor.",
+    "description": "Rutas completas de Desuello en Warlords of Draenor (1–100). Aprende cuáles son las mejores zonas para farmear Pellejo de bestia bruto y Pelaje suntuoso, desde Valle Sombraluna y Cresta Fuego Glacial hasta Nagrand de Draenor, junto al uso pasivo del Corral de tu Ciudadela.",
+    "seoTitle": "Guía Desuello Draenor WoD (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Draenor (WoD) 1-100: mejores zonas para Pellejo de bestia bruto y Pelaje suntuoso en Valle Sombraluna, Gorgrond y Nagrand.",
+    "trainer": {
+      "name": "Instructores de Desuello de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Ciudadela",
+      "notes": "Al desollar tu primera bestia en Draenor obtendrás un objeto de misión para aprender Desuello de Draenor al instante sin tener que volver a Ashran."
+    },
+    "tips": [
+      "Nagrand de Draenor es la mejor zona de farmeo de toda la expansión gracias a las grandes manadas de uñagrietas, talbuks y lobos.",
+      "El Corral de tu Ciudadela te permite generar Pellejo de bestia bruto y Pelaje suntuoso todos los días sin necesidad de farmear manualmente.",
+      "Guarda todo el Pellejo de bestia bruto si piensas subir Peletería de Draenor: la guía completa consume más de 1.600 unidades.",
+      "Recuerda saquear siempre el cadáver por completo antes de desollar y llevar un Cuchillo de desollar en tu inventario."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se aprende Desuello de Draenor rápidamente?",
+        "answer": "Al desollar tu primera bestia en Draenor recibirás un objeto de misión que desbloquea el rango de Draenor (1–100) al completarlo, o puedes comprarlo en Ashran."
+      },
+      {
+        "question": "¿Cuál es el mejor sitio para farmear Pellejo de bestia bruto?",
+        "answer": "Las llanuras de Nagrand de Draenor tienen la mayor concentración de manadas de bestias de toda la expansión y una reaparición muy rápida."
+      },
+      {
+        "question": "¿Sirve el Corral de la Ciudadela para conseguir Pelaje suntuoso?",
+        "answer": "Sí. Capturar lobos en Nagrand con la trampa del Corral genera pedidos diarios de Pelaje suntuoso gratis."
+      },
+      {
+        "question": "¿Qué profesiones aprovechan mejor Desuello de Draenor?",
+        "answer": "Peletería (Pellejo de bestia bruto) y Sastrería / Ingeniería (Pelaje suntuoso para bolsas y Kits de planeador goblin)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Valle Sombraluna y Cresta Fuego Glacial</div>Desuella lobos, elekks y bestias iniciales en los alrededores de tu Ciudadela para reunir tus primeros <b>Pellejos de bestia brutos</b>."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 50: Gorgrond y Talador</div>Caza bestias y rylaks en las llanuras centrales para acumular pieles a un ritmo constante y con poca competencia."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 50 – 75: Cumbres de Arak</div>Recorre los caminos del sur y oeste del mapa desollando devastadores y lobos."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 100: Draenor</div>Desuella en Nagrand de Draenor.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 75 – 100: Nagrand de Draenor</div>La mejor zona de toda la expansión: farmea manadas de uñagrietas, talbuks y lobos para obtener <b>Pellejo de bestia bruto</b>, <b>Pelaje suntuoso</b> y bestias para el <b>Corral</b> de tu Ciudadela."
       }
     ]
   },

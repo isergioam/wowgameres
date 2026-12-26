@@ -603,7 +603,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Sastrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Sastrería (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía de nivelación de Sastrería de Draenor (1–100) con Pelaje suntuoso. Utiliza Secretos diarios para comprar el patrón de Bordado de tejido de maleficio y aprovecha el Emporio de sastrería de tu Ciudadela para fabricar la popular Bolsa de tejido de maleficio (30 casillas) y la montura Alfombra reptante.",
+    "seoTitle": "Guía Sastrería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Sastrería Draenor (WoD) 1-100: Pelaje suntuoso, Venda antiséptica, Bordado de tejido de maleficio y bolsa de 30 casillas.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Emporio de sastrería (Ciudadela)",
+      "notes": "Usa Secretos de sastrería de Draenor en Ashran o en el Emporio de sastrería para comprar los patrones de Bordado de tejido de maleficio y Bolsa de tejido de maleficio."
+    },
+    "tips": [
+      "Farmea Pelaje suntuoso en Nagrand de Draenor (lobos y bestias) o genéralo pasivamente mediante el Corral y el Puesto comercial de tu Ciudadela.",
+      "Crea Paño de tejido de maleficio diario en el Emporio de sastrería para fabricar Bolsas de tejido de maleficio (30 casillas) o la montura Alfombra reptante.",
+      "Necesitas 1 Secreto de sastrería de Draenor para comprar el patrón de Bordado de tejido de maleficio del tramo 50–100.",
+      "Si no tienes prisa por llegar a 100, puedes usar tus enfriamientos diarios de Paño de tejido de maleficio para ahorrar cientos de pieles."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se fabrica la Bolsa de tejido de maleficio de 30 casillas?",
+        "answer": "Con 100 Paños de tejido de maleficio (enfriamiento diario de Sastrería o pedidos del Emporio de sastrería) y 10 Tierra hechicera."
+      },
+      {
+        "question": "¿Cómo se consigue la montura Alfombra reptante?",
+        "answer": "Comprando el patrón en Ashran o en tu Emporio de sastrería con Secretos de sastrería de Draenor y fabricándola con Paño de tejido de maleficio y Aire hechicero."
+      },
+      {
+        "question": "¿Dónde conseguir tanto Pelaje suntuoso barato?",
+        "answer": "En los campos de lobos de Nagrand de Draenor, en los pedidos diarios del Corral o cambiando Recursos de la Ciudadela en el Puesto comercial."
+      },
+      {
+        "question": "¿Por qué la guía usa Venda antiséptica del 2 al 50?",
+        "answer": "Porque en Retail las vendas se integraron en Sastrería y ofrecen el tramo más económico y directo antes de pasar a Bordado de tejido de maleficio."
+      }
+    ],
     "steps": [
       {
         "min": 1,

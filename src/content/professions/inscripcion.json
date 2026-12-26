@@ -481,7 +481,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Inscripción (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía rápida para subir Inscripción de Draenor (1–100) mediante el molido masivo de hierbas de Draenor para producir Pigmento cerúleo y fabricar Cristal volátil. Aprovecha tu Jardín de hierbas y el Recinto de escriba de la Ciudadela para ahorrar oro.",
+    "seoTitle": "Guía Inscripción Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Draenor (WoD) del 1 al 100: molido masivo de hierbas, Pigmento cerúleo, Cristal volátil, Cartas de presagio y Recinto.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Recinto de escriba (Ciudadela)",
+      "notes": "Usa el Recinto de escriba de tu Ciudadela o los vendedores de Ashran para comprar técnicas con Secretos de inscripción de Draenor (como Cartas de presagio y Pintura de guerra)."
+    },
+    "tips": [
+      "Aprende la técnica de molido masivo de hierbas de Draenor (muele 20 hierbas de golpe) para ahorrarte cientos de clics al sacar Pigmento cerúleo.",
+      "Compra siempre la hierba de Draenor más barata en subasta (Verbesina, Flor estelar, Atrapamoscas, etc.): todas producen exactamente el mismo Pigmento cerúleo.",
+      "Fabrica Pintura de guerra diaria para desbloquear Cartas de presagio (fuente clásica de oro al vendedor) y glifos cosméticos.",
+      "El Jardín de hierbas de tu Ciudadela te regala hierbas gratis todos los días para ir moliendo sin gastar oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué hierba es mejor moler para obtener Pigmento cerúleo?",
+        "answer": "Cualquier hierba de Draenor sirve por igual, así que compra simplemente la más económica en la casa de subastas o utiliza las del Jardín de tu Ciudadela."
+      },
+      {
+        "question": "¿Cómo se desbloquea el molido masivo de Draenor?",
+        "answer": "Mediante los instructores y vendedores de Inscripción de Draenor en Ashran o en el Recinto de escriba de tu Ciudadela."
+      },
+      {
+        "question": "¿Para qué sirve la Pintura de guerra diaria?",
+        "answer": "Para fabricar Cartas de presagio, naipes antiguos de la Luna Negra, bastones de transfiguración y glifos estéticos."
+      },
+      {
+        "question": "¿Se pueden subir los últimos puntos sin gastar tantos pigmentos?",
+        "answer": "Sí, si no tienes prisa puedes subir poco a poco usando la Pintura de guerra diaria y los pedidos del Recinto de escriba."
+      }
+    ],
     "steps": [
       {
         "min": 1,

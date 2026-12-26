@@ -520,7 +520,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Joyería (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía de nivelación de Joyería de Draenor (1–100) en dos pasos sencillos. Fabrica un Secreto diario para comprar el boceto de Taladita de versatilidad y utiliza Mena Roca Negra (de tu Mina de la Ciudadela) junto a Atrapamoscas de Gorgrond (del Jardín de hierbas).",
+    "seoTitle": "Guía Joyería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Joyería Draenor (WoD) 1-100: Secretos de joyería, Mena Roca Negra, Atrapamoscas de Gorgrond, Taladita de versatilidad y Boutique.",
+    "trainer": {
+      "name": "Instructores de Joyería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Boutique de joyería (Ciudadela)",
+      "notes": "Usa 1 Secreto de joyería de Draenor para comprar el boceto de Taladita de versatilidad en Ashran o en la Boutique de joyería de tu Ciudadela."
+    },
+    "tips": [
+      "A diferencia de otras expansiones, en Draenor no necesitas prospectar menas: las recetas usan directamente Mena Roca Negra junto con hierbas.",
+      "Combina tu Mina de la Ciudadela (Mena Roca Negra) con el Jardín de hierbas (Atrapamoscas de Gorgrond) para fabricar las 196 Taladitas casi gratis.",
+      "Si no tienes prisa, puedes aprovechar la receta diaria de Cristal de taladita para gastar muchos menos minerales en el tramo final.",
+      "Construir la Boutique de joyería de nivel 2 con un seguidor te desbloquea una misión diaria que recompensa con oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué no aparece la Prospección de menas en Draenor?",
+        "answer": "En Warlords of Draenor Blizzard simplificó Joyería eliminando la prospección y haciendo que las gemas se fabriquen directamente con Mena Roca Negra y hierbas."
+      },
+      {
+        "question": "¿Dónde compro el boceto de Taladita de versatilidad?",
+        "answer": "En Escudo de Tormenta / Lanza de Guerra o en la Boutique de joyería de tu Ciudadela, pagando con 1 Secreto de joyería de Draenor."
+      },
+      {
+        "question": "¿Necesito Atrapamoscas de Gorgrond además de Mena Roca Negra?",
+        "answer": "Sí, necesitas aproximadamente 196 Atrapamoscas de Gorgrond para completar la ruta del 2 al 100 junto con las 980 Menas Roca Negra."
+      },
+      {
+        "question": "¿Cómo ahorrar oro si las menas están caras en mi reino?",
+        "answer": "Usa la Mina y el Jardín de hierbas de tu Ciudadela cada día, además del Puesto comercial para cambiar Recursos de la Ciudadela por Mena Roca Negra."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -537,7 +568,7 @@
           "Mena Roca Negra": 980,
           "Atrapamoscas de Gorgrond": 196
         },
-        "description": "<strong>Joyería 2 – 100</strong><br><span class=\"recipe-name\">Taladita de versatilidad &rarr;</span> 980 Mena Roca Negra."
+        "description": "<strong>Joyería 2 – 100</strong><br><span class=\"recipe-name\">Taladita de versatilidad &rarr;</span> 980 Mena Roca Negra, 196 Atrapamoscas de Gorgrond."
       }
     ]
   },

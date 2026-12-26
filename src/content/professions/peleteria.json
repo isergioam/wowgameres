@@ -939,7 +939,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Peletería (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía rápida de Peletería de Draenor (1–100) utilizando Pellejo de bestia bruto. Fabrica Tambores de furia (útil Heroísmo / Ansia de sangre portátil) hasta 55 y remata hasta 100 con Kit de reforma de cuero comprado en la Tenería de tu Ciudadela.",
+    "seoTitle": "Guía Peletería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Peletería de Draenor (WoD) del 1 al 100: Tambores de furia, Kit de reforma de cuero, Pellejo de bestia bruto, Corral de Ciudadela y consejos.",
+    "trainer": {
+      "name": "Instructores de Peletería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Tenería (Ciudadela)",
+      "notes": "Necesitas Secretos de peletería de Draenor para comprar la receta de Kit de reforma de cuero (55–100) en Ashran o en la Tenería de tu Ciudadela."
+    },
+    "tips": [
+      "Los Tambores de furia que fabricas entre 1 y 55 otorgan Celeridad de grupo tipo Heroísmo, así que puedes guardarlos o venderlos en subasta.",
+      "Para conseguir los 1.625 Pellejos de bestia brutos más barato, combina farmeo en Nagrand de Draenor con pedidos del Corral y el Puesto comercial de tu Ciudadela.",
+      "Fabrica Cuero bruñido cada día en la Tenería para ahorrar pieles y poder construir la montura Aullador de arnés de piel de lobo.",
+      "Usa 1 Secreto de peletería de Draenor para comprar la receta de Kit de reforma de cuero del tramo 55–100."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué utilidad siguen teniendo los Tambores de furia?",
+        "answer": "Permiten activar un beneficio de Celeridad similar a Heroísmo / Ansia de sangre en grupos o solitario sin depender de un chamán, mago o cazador."
+      },
+      {
+        "question": "¿Cómo se consigue la montura de Peletería de Draenor?",
+        "answer": "Se trata del Aullador de arnés de piel de lobo, fabricado con 100 unidades de Cuero bruñido y 20 Aire hechicero desde la receta de la Tenería."
+      },
+      {
+        "question": "¿Dónde comprar la receta de Kit de reforma de cuero?",
+        "answer": "Al vendedor de Peletería en Ashran (Escudo de Tormenta / Lanza de Guerra) o en la Tenería de tu Ciudadela usando Secretos de peletería de Draenor."
+      },
+      {
+        "question": "¿Cómo ahorrar oro con los 1.625 Pellejos de bestia brutos?",
+        "answer": "Empareja con Desuello en Nagrand de Draenor, activa pedidos del Corral de la Ciudadela y cambia Recursos de la Ciudadela en el Puesto comercial."
+      }
+    ],
     "steps": [
       {
         "min": 1,

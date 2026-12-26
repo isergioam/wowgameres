@@ -801,7 +801,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Encantamiento",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Encantamiento (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Encantamiento de Draenor es una de las profesiones más rápidas y económicas de todo World of Warcraft: puedes subir del 1 al 100 usando únicamente 180 unidades de Polvo draénico con la receta Polvo encantado. Además, incluye el Estudio de encantamiento de la Ciudadela y el codiciado Tomo de ilusiones: Draenor.",
+    "seoTitle": "Guía Encantamiento Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Encantamiento de Draenor (WoD) del 1 al 100 rápido y barato: Polvo draénico, Polvo encantado, Estudio de encantamiento e ilusiones de arma.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Estudio de encantamiento (Ciudadela)",
+      "notes": "Aprende Encantamiento de Draenor en Ashran o mediante el objeto inicial de Draenor. Usa los Secretos diarios para comprar fórmulas de anillo, capa y el Tomo de ilusiones: Draenor."
+    },
+    "tips": [
+      "Con una sola receta (Polvo encantado) puedes pasar de 1 a 100 sin comprar ninguna fórmula extra: solo necesitas 180 unidades de Polvo draénico.",
+      "El Estudio de encantamiento de tu Ciudadela permite a cualquiera de tus personajes desencantar equipo de Draenor incluso sin tener Encantamiento.",
+      "Si coleccionas transfiguraciones, compra la receta del Tomo de ilusiones: Draenor con tus Secretos diarios para desbloquear apariencias de arma.",
+      "Para conseguir Polvo draénico barato, desencanta el botín verde de bandas/mazmorras antiguas de WoD o canjea Recursos de la Ciudadela en el Puesto comercial."
+    ],
+    "faqs": [
+      {
+        "question": "¿Realmente se sube del 1 al 100 solo con Polvo encantado?",
+        "answer": "Sí. Es uno de los atajos más sencillos del juego: basta con tener 180 Polvos draénicos y fabricar Polvo encantado hasta alcanzar el nivel 100."
+      },
+      {
+        "question": "¿Dónde conseguir Polvo draénico barato?",
+        "answer": "Desencantando objetos verdes de Warlords of Draenor (bandas/mazmorras), comprando en el Puesto comercial de tu Ciudadela o en la casa de subastas."
+      },
+      {
+        "question": "¿Cómo se consigue el Tomo de ilusiones: Draenor?",
+        "answer": "Comprando la fórmula al vendedor de Encantamiento en Ashran o en tu Estudio de encantamiento usando Secretos de encantamiento de Draenor y fabricándolo con Cristal temporal."
+      },
+      {
+        "question": "¿Qué ventaja da tener el Estudio de encantamiento en la Ciudadela?",
+        "answer": "Incluye una fuente de desencantamiento para tus alters, pedidos diarios de Cristal temporal y un vendedor de fórmulas de Draenor."
+      }
+    ],
     "steps": [
       {
         "min": 1,

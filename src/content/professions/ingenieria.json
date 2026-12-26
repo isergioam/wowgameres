@@ -798,7 +798,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Ingeniería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Ingeniería (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía de nivelación de Ingeniería de Draenor (1–100) utilizando Mena de verahierro, Mena Roca Negra y Saeta de Nagrand. Además de alcanzar el máximo con Sigilador 54 y Delicado montaje de Didi, desbloquearás utilidades que siguen siendo imprescindibles en cualquier expansión como el Kit de planeador goblin, Bligtrón 5000 y la Centrifugadora de agujero de gusano.",
+    "seoTitle": "Guía Ingeniería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Draenor (WoD) 1-100: Sigilador 54, Delicado montaje de Didi, Kit de planeador goblin, Bligtrón 5000 y Taller de Ciudadela.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · Taller de ingeniería (Ciudadela)",
+      "notes": "Compra los esquemas de Ingeniería de Draenor en Ashran o en tu Taller de ingeniería usando Secretos de ingeniería de Draenor."
+    },
+    "tips": [
+      "El Kit de planeador goblin (Mena de verahierro + Pelaje suntuoso) sigue vendiéndose muy bien en subasta y resulta utilísimo en todo World of Warcraft.",
+      "Recoge gratis cada día Mena de verahierro y Mena Roca Negra en la Mina de tu Ciudadela para abaratar los más de 2.000 minerales que consume la ruta.",
+      "Fabrica Piezas de engranaje de resorte diarias para construir el Bligtrón 5000 y la Centrifugadora de agujero de gusano: Draenor.",
+      "Si prefieres evitar gastar tantos minerales de golpe, alterna con recetas diarias de Piezas de engranaje de resorte y pedidos del Taller de ingeniería."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se aprende a fabricar el Kit de planeador goblin?",
+        "answer": "Comprando el esquema en Ashran o en tu Taller de ingeniería de la Ciudadela a cambio de 1 Secreto de ingeniería de Draenor."
+      },
+      {
+        "question": "¿Qué diferencia hay entre Bligtrón 5000 y otros Bligtrones?",
+        "answer": "El Bligtrón 5000 de Draenor entrega paquetes diarios que pueden contener oro, mascotas, juguetes y objetos raros exclusivos de su tabla de botín."
+      },
+      {
+        "question": "¿Para qué sirve la Centrifugadora de agujero de gusano: Draenor?",
+        "answer": "Es un juguete de teletransporte exclusivo de ingenieros que te lleva a cualquier zona de Draenor cada 4 horas, ideal para farmear bandas antiguas."
+      },
+      {
+        "question": "¿Dónde comprar la receta de Delicado montaje de Didi?",
+        "answer": "Al vendedor de Ingeniería en Ashran o en el Taller de ingeniería de tu Ciudadela usando Secretos de ingeniería de Draenor."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -407,15 +407,54 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 100,
-    "description": "Auxilio médico extremo en el Draenor salvaje utilizando pelajes suntuosos.",
+    "description": "Guía de Primeros Auxilios en Warlords of Draenor (1–100) utilizando Pelaje suntuoso para fabricar Vendas antisépticas. Nota: en World of Warcraft Retail actual esta profesión fue eliminada como secundaria independiente y la receta de Venda antiséptica pasó a Sastrería de Draenor.",
+    "seoTitle": "Guía Primeros Auxilios Draenor (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios en Draenor (WoD 1-100): Pelaje suntuoso necesario, Vendas antisépticas, zonas de farmeo e integración en Sastrería.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios (WoD) / Sastrería en Retail",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda)",
+      "notes": "En World of Warcraft Retail actual, Primeros Auxilios fue eliminado como profesión independiente y la receta de Venda antiséptica pasó a Sastrería de Draenor."
+    },
+    "tips": [
+      "A diferencia de otras expansiones que pedían paño de tela, Draenor utiliza Pelaje suntuoso tanto para Sastrería como para las Vendas antisépticas.",
+      "El mejor lugar para farmear Pelaje suntuoso son los lobos y bestias de Nagrand de Draenor, además de los pedidos del Corral de tu Ciudadela.",
+      "Si tienes Recursos de la Ciudadela sobrantes, puedes comprar Pelaje suntuoso directamente en el Puesto comercial.",
+      "En Retail actual encontrarás esta misma receta de Venda antiséptica dentro de Sastrería de Draenor (ver nuestra guía de Sastrería WoD)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está Primeros Auxilios en World of Warcraft Retail?",
+        "answer": "Blizzard integró sus vendas en Sastrería. En Retail actual la receta Venda antiséptica aparece dentro de Sastrería de Draenor."
+      },
+      {
+        "question": "¿Por qué Draenor usa Pelaje suntuoso en lugar de tela?",
+        "answer": "Porque en Warlords of Draenor Blizzard reemplazó los paños de humanoides por Pelaje suntuoso obtenido de bestias para unificar Sastrería y Primeros Auxilios."
+      },
+      {
+        "question": "¿Cuánto Pelaje suntuoso se necesita del 1 al 100?",
+        "answer": "Unas 150 unidades de Pelaje suntuoso fabricando Vendas antisépticas."
+      },
+      {
+        "question": "¿Dónde se consigue Pelaje suntuoso más rápido?",
+        "answer": "En los grupos de lobos y bestias de Nagrand de Draenor, mediante pedidos diarios del Corral de la Ciudadela o en el Puesto comercial."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {
+          "Pelaje suntuoso": 75
+        },
+        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 50: Primeras Vendas antisépticas</div>A diferencia de otras expansiones, en Draenor usarás <b>Pelaje suntuoso</b> para fabricar <span class=\"recipe-name\">Vendas antisépticas</span> de alta eficiencia."
+      },
+      {
+        "min": 50,
         "max": 100,
         "mats": {
-          "Pelaje suntuoso": 150
+          "Pelaje suntuoso": 75
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 100</div><br>A diferencia de otras expansiones, en Draenor usarás <span class=\"recipe-name\">Vendas antisépticas</span> de alta eficiencia hechas con pelaje de bestia."
+        "description": "<div class=\"step-title\">Primeros Auxilios 50 – 100: Tramo final</div>Continúa fabricando <span class=\"recipe-name\">Vendas antisépticas</span> hasta alcanzar 100 (en Retail actual esta receta se encuentra dentro de Sastrería de Draenor)."
       }
     ]
   },

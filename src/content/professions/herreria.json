@@ -892,7 +892,38 @@
     "expansionName": "Warlords of Draenor (WoD)",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Herrería (1-100) en Warlords of Draenor (WoD) de World of Warcraft.",
+    "description": "Guía rápida de Herrería de Draenor (1–100) en dos pasos sencillos. Fabrica tu primer Secreto de herrería de Draenor para comprar el diseño de Remodelador de veracero y aprovecha la Mena de verahierro gratuita de tu Mina de la Ciudadela para abaratar la subida.",
+    "seoTitle": "Guía Herrería Draenor WoD (1-100) | WOWGamerES",
+    "seoDescription": "Sube Herrería de Draenor (WoD) del 1 al 100: Secretos de herrería, Mena de verahierro, Remodelador de veracero, La Forja de la Ciudadela y ahorro.",
+    "trainer": {
+      "name": "Instructores de Herrería de Draenor",
+      "location": "Escudo de Tormenta (Alianza) · Lanza de Guerra (Horda) · La Forja (Ciudadela)",
+      "notes": "Necesitas fabricar 1 Secreto de herrería de Draenor para comprar la receta de Remodelador de veracero en Ashran o en La Forja de tu Ciudadela."
+    },
+    "tips": [
+      "Antes de comprar casi 3.000 Menas de verahierro en subasta, recoge los nodos diarios de tu Mina de la Ciudadela y revisa el Puesto comercial.",
+      "Con solo 1 Secreto de herrería de Draenor podrás comprar la receta de Remodelador de veracero en Ashran o en La Forja de tu Ciudadela.",
+      "Si no tienes prisa, puedes subir usando la receta diaria de Lingote de veracero y los pedidos de La Forja para gastar muchísima menos mena.",
+      "Conserva algunos Lingotes de veracero para fabricar transfiguraciones clásicas de armas y armaduras de Draenor muy buscadas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea la receta de Remodelador de veracero?",
+        "answer": "Fabricando 1 Secreto de herrería de Draenor (coste: 5 Mena de verahierro) y comprando el diseño en Ashran o en La Forja de tu Ciudadela."
+      },
+      {
+        "question": "¿Hay una forma más barata que gastar 2.940 Menas de verahierro?",
+        "answer": "Sí, aunque más lenta: puedes fabricar Lingote de veracero cada día y subir poco a poco usando la Mina de tu Ciudadela y el Puesto comercial."
+      },
+      {
+        "question": "¿En Draenor hace falta fundir la Mena de verahierro en barras?",
+        "answer": "No. Todas las recetas de Herrería de Draenor consumen directamente la mena en bruto."
+      },
+      {
+        "question": "¿Qué recompensas útiles sigue teniendo Herrería de WoD?",
+        "answer": "Armas y armaduras de placas de aspecto muy popular para transfiguración, además de objetos de utilidad como las armas mejorables de Draenor."
+      }
+    ],
     "steps": [
       {
         "min": 1,
