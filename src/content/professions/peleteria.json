@@ -283,7 +283,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Peletería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Peletería (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Peletería Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Aprende a convertir restos de cuero, pellejos curtidos y refuerzos de armadura en puntos de habilidad gastando el mínimo oro posible.",
+    "seoTitle": "Guía Peletería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Sube Peletería Vanilla y Classic del 1 al 300: cueros ligeros a bastos, refuerzos de armadura, instructores y consejos para gastar menos oro.",
+    "trainer": {
+      "name": "Instructores de Peletería Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "En Retail puedes subir del 1 al 300 con cualquier instructor de capital. En WoW Classic Era el rango Artesano (225–300) se aprende en Tierras del Interior (Alianza) o Feralas (Horda), con especializaciones Elemental, Tribal y Escamas de dragón."
+    },
+    "tips": [
+      "Combina Peletería con Desuello para abastecerte de cuero ligero, medio, pesado, grueso y basto mientras subes de nivel o farmeas en Azeroth.",
+      "Compra hilo burdo, hilo refinado, hilo de seda, hilo rúnico, sal y tintes únicamente al vendedor de suministros de peletería, nunca en subasta.",
+      "Guarda los Cinturones de cuero refinado y los pellejos medios y pesados curtidos: se consumen directamente en los siguientes pasos de la guía.",
+      "En WoW Classic Era, elige tu especialización (Tribal, Elemental o Escamas de dragón) según las recetas de banda o equipo pre-raid que te interese fabricar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué especialización de Peletería elegir en WoW Classic Era?",
+        "answer": "Peletería Tribal es muy demandada por piezas como los guantes y pantalones de cuerosauro; Elemental destaca en cuero de daño físico y resistencias; y Escamas de dragón se centra en malla de cazador y chamán."
+      },
+      {
+        "question": "¿De dónde saco los Restos de cuero estropeado del inicio?",
+        "answer": "Se obtienen desollando bestias de nivel bajo en las zonas iniciales (Elwynn, Dun Morogh, Durotar, Mulgore o Tirisfal). Puedes saltarte el primer tramo si compras directamente Cuero ligero barato."
+      },
+      {
+        "question": "¿Qué hago con los brazales y capas verdes que fabrico?",
+        "answer": "Si tienes un personaje con Encantamiento, desencántalos para recuperar polvos y esencias. En caso contrario, véndelos al vendedor para recuperar parte del oro invertido."
+      },
+      {
+        "question": "¿Dónde se desbloquea Peletería Artesana (225–300) en Classic Era?",
+        "answer": "Los jugadores de la Alianza acuden a Pico Nidal (Tierras del Interior) y los de la Horda a Campamento Mojache (Feralas). En Retail basta cualquier capital."
+      }
+    ],
     "steps": [
       {
         "min": 1,

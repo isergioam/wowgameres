@@ -3,7 +3,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Inscripción",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Inscripción (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción Clásica (1–300) para el tramo clásico de World of Warcraft Retail y servidores Classic desde Wrath of the Lich King en adelante (Inscripción no existía en WoW Classic Era 1.15). Aprende qué tintas crear y cómo moler hierbas baratas para reducir costes.",
+    "seoTitle": "Guía Inscripción Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Sube Inscripción Clásica (Vanilla) del 1 al 300: tintas, pigmentos por molido de hierbas, pergaminos, instructores y trucos para ahorrar oro.",
+    "trainer": {
+      "name": "Instructores de Inscripción Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "Disponible en Retail (Inscripción Clásica 1–300) y en servidores WotLK / Cataclysm Classic. No existe en WoW Classic Era ni en TBC Classic."
+    },
+    "tips": [
+      "Antes de empezar, compra un Juego de caligrafía virtuoso y abundantes Pergaminos ligeros al vendedor de suministros de inscripción.",
+      "Sale mucho más barato comprar hierbas clásicas económicas en subasta (o recogerlas con Herboristería) y molerlas tú mismo que adquirir pigmentos sueltos.",
+      "Usa las investigaciones diarias de tintas para descubrir glifos clásicos con buena salida estética y venderlos en la casa de subastas.",
+      "Compara siempre el coste de fabricar pergaminos de estadísticas frente a glifos descubiertos que permanezcan en color naranja."
+    ],
+    "faqs": [
+      {
+        "question": "¿Existe Inscripción en WoW Classic Era (1.15)?",
+        "answer": "No. Inscripción se introdujo en Wrath of the Lich King, así que el tramo clásico 1–300 solo está disponible en Retail y en versiones Classic desde WotLK en adelante."
+      },
+      {
+        "question": "¿De dónde salen los pigmentos de alabastro, esmeralda, violeta y plata?",
+        "answer": "Se obtienen utilizando la habilidad Moler sobre hierbas de Azeroth clásico según su rango de habilidad. Emparejar con Herboristería te ahorra casi todo el gasto."
+      },
+      {
+        "question": "¿Qué necesito además de pigmentos y tintas?",
+        "answer": "Necesitas un Juego de caligrafía virtuoso y lotes de Pergamino ligero, ambos disponibles en el vendedor de suministros junto al instructor."
+      },
+      {
+        "question": "¿Merece la pena fabricar Tarots y Pergaminos para subir?",
+        "answer": "Sí, especialmente en los tramos donde ya no tienes glifos naranjas o prefieres no depender del tiempo de reutilización de las investigaciones de tinta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -70,7 +101,7 @@
           "Pigmento quemado": 1,
           "Tinta Estrella del Alba": 1
         },
-        "description": "<strong>Inscripción 125 – 142</strong><br>Tarot extrañó."
+        "description": "<strong>Inscripción 125 – 142</strong><br>Tarot extraño."
       },
       {
         "min": 142,

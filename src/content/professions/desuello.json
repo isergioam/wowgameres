@@ -42,7 +42,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Desuello",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Desuello (1-300). La profesión perfecta para combinar con Peletería y ganar oro mientras subes de nivel.",
+    "description": "Guía de nivelación de Desuello Clásico (1–300) con mapas de ruta para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Incluye las zonas con mayor densidad de bestias desde el nivel 1 hasta Cráter de Un’Goro y consejos para calcular qué nivel de habilidad necesitas en cada mapa.",
+    "seoTitle": "Guía Desuello Vanilla Classic (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello Vanilla y Classic (1-300) con mapas: zonas con mayor densidad de bestias desde Los Baldíos hasta Cráter de Un'Goro.",
+    "trainer": {
+      "name": "Instructores de Desuello Clásico",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "Compra un Cuchillo de desollar al vendedor de suministros antes de empezar. En Classic Era debes subir de rango con el instructor al llegar a 50, 125 y 200."
+    },
+    "tips": [
+      "Recuerda la fórmula de Classic: para desollar una bestia de nivel 21 o superior necesitas aproximadamente su nivel multiplicado por 5 (un enemigo nivel 60 requiere 300 de habilidad).",
+      "Saquear por completo el cadáver es obligatorio antes de que aparezca el cursor de desollar; si matas en grupo, recoge rápido el botín para no perder pieles.",
+      "En WoW Classic Era, un encantamiento de +5 Desuello en guantes (o el Cuchillo de desollar de Finkle) te permite desollar jefes y bestias de nivel 63 como La Bestia u Onyxia.",
+      "Combina Desuello con Peletería para transformar tus pieles en equipo o vende el cuero grueso y basto en subasta para generar oro constante mientras subes."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se calcula qué nivel de Desuello necesito para una bestia?",
+        "answer": "Entre nivel 1 y 10 basta con tener Desuello 1; de nivel 11 a 20 necesitas ((nivel - 10) × 10); y a partir de nivel 21 la fórmula es nivel × 5. Por ejemplo, una bestia nivel 40 exige 200 de habilidad."
+      },
+      {
+        "question": "¿Por qué no me deja desollar un enemigo que ya he matado?",
+        "answer": "Primero asegúrate de haber saqueado todos los objetos del cadáver y de llevar un Cuchillo de desollar en tu inventario. Además, solo se pueden desollar bestias, dragonantes y algunos no-muertos o elementales específicos."
+      },
+      {
+        "question": "¿Para qué sirve pasar de 300 de Desuello en Classic Era?",
+        "answer": "Para desollar criaturas de nivel 61–63 (como en bandas de nivel 60 o Cumbre de Roca Negra) necesitas 305–315 de habilidad, alcanzable con encantamiento de guantes (+5) y el Cuchillo de Finkle (+10)."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para completar del 225 al 300?",
+        "answer": "Cráter de Un’Goro ofrece la mejor densidad de bestias de todo Azeroth clásico, incluyendo cuerosaurios muy valiosos si juegas en WoW Classic Era."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -62,7 +93,7 @@
         "min": 110,
         "max": 185,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 110 – 185: Los Humedales o Ashenvale</div>Céntrate en raptores y dragones para cuero de alta calidad.",
+        "description": "<div class=\"step-title\">Desuello 110 – 185: Los Humedales o Vallefresno</div>Céntrate en raptores y dragonantes para cuero de alta calidad.",
         "routeImage": "/images/routes/generic_skinning_route.png"
       },
       {

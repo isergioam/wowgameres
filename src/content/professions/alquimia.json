@@ -130,7 +130,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Alquimia",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Alquimia (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia Clásica del 1 al 300 tanto en World of Warcraft Retail como en WoW Classic Era, Hardcore y Anniversary. Incluye la lista exacta de hierbas y un recorrido optimizado que reutiliza tus Pociones de sanación menor en el tramo 60–105 para ahorrar oro.",
+    "seoTitle": "Guía Alquimia Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Sube Alquimia Vanilla y Classic del 1 al 300 gastando menos oro: lista exacta de hierbas, pociones clave, instructores y consejos de ahorro.",
+    "trainer": {
+      "name": "Instructores de Alquimia Clásica",
+      "location": "Ventormenta y Forjaz (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "En Retail puedes aprender Alquimia Clásica 1–300 directamente en cualquier capital. En WoW Classic Era necesitas desbloquear los rangos de Aprendiz, Oficial, Experto y Artesano (en Entrañas para la Horda o Bastión Plumaluna en Feralas para la Alianza)."
+    },
+    "tips": [
+      "No vendas ni consumas las 50 primeras Pociones de sanación menor: se reutilizan directamente en el tramo 60–105 para fabricar Pociones de sanación inferior.",
+      "Empareja Alquimia con Herboristería para recoger Flor de paz, Brezospina, Alga estranguladora, Sangrerregia y Sansam dorado sin pagar sobreprecios en subasta.",
+      "Compra siempre los viales de cristal directamente al vendedor de suministros de alquimia junto al instructor; en la casa de subastas suelen estar inflados.",
+      "En WoW Classic Era, fabrica una Piedra filosofal en cuanto alcances 225 para desbloquear transmutaciones rentables como la de Arcanita."
+    ],
+    "faqs": [
+      {
+        "question": "¿Sirve esta guía tanto para Retail como para WoW Classic Era?",
+        "answer": "Sí. La progresión de recetas y hierbas del 1 al 300 es casi idéntica. La principal diferencia es que en Retail aprendes todo en una capital, mientras que en Classic Era debes visitar instructores de rango superior al llegar a 50, 125 y 200."
+      },
+      {
+        "question": "¿Qué hago si no consigo Alga estranguladora entre 140 y 155?",
+        "answer": "Puedes sustituir las Pociones de maná inferior por Aceite de Fuego fabricado con Pargo de fuego (pescado o comprado en subasta). Además, el Aceite de Fuego es útil para otras recetas clásicas."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Alquimia en Vanilla?",
+        "answer": "Herboristería es la compañera natural porque te abastece de todas las hierbas de la guía. Pesca también ayuda mucho si quieres preparar aceites elementales y pociones de agua o fuego."
+      },
+      {
+        "question": "¿Es rentable subir Alquimia al máximo en Classic?",
+        "answer": "Sí. Al llegar a 300 puedes fabricar frascos, pociones de protección y elixires de banda con demanda constante, además de vender el enfriamiento diario de transmutaciones."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -139,7 +170,7 @@
           "Flor de paz": 59,
           "Hojaplata": 59
         },
-        "description": "<strong>Alquimia 1 – 60</strong><br><span class=\"recipe-name\">Poción de sanación menor &rarr;</span> 59 Flor de paz, 59 Hojaplata.<br>Guárdalas porque las necesitaras en el próximo paso."
+        "description": "<strong>Alquimia 1 – 60</strong><br><span class=\"recipe-name\">Poción de sanación menor &rarr;</span> 59 Flor de paz, 59 Hojaplata.<br>Guárdalas porque las necesitarás en el próximo paso."
       },
       {
         "min": 60,

@@ -92,7 +92,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 300,
-    "description": "Guía de Primeros Auxilios (1-300) en WoW Classic. Esencial para todas las clases que no pueden curarse.",
+    "description": "Guía de Primeros Auxilios (1–300) para WoW Classic Era, Hardcore y Anniversary. Es una profesión secundaria imprescindible para reducir tiempos muertos entre combates y sobrevivir en mazmorras o mundo abierto. Nota: en World of Warcraft Retail esta profesión fue eliminada y sus vendas se integraron en Sastrería.",
+    "seoTitle": "Guía Primeros Auxilios Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios WoW Classic (1-300): paños exactos, libro de Experto, misión de Triaje en Theramore o Sentencia y mejores zonas de farmeo.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios (Classic)",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "En WoW Classic Era compra «Primeros Auxilios para expertos» en Castillo de Stromgarde (Alianza) o Muralla de Brackenwall (Horda) para pasar de 150, y haz la misión de Triaje en Isla Theramore (Alianza) o Sentencia (Horda) a nivel 225. En Retail esta profesión fue integrada en Sastrería."
+    },
+    "tips": [
+      "En la misión de Triaje (nivel 225), coloca las vendas de misión en una barra accesible y cura primero siempre a los pacientes en estado crítico, después a los graves y por último a los leves.",
+      "Compra también los manuales de Venda de seda gruesa y Venda de tejido mágico (gruesa) en el mismo vendedor del libro de Experto para no atascarte en 180 y 240.",
+      "Farmea paños mientras subes de nivel en mazmorras de humanoides: Monasterio Escarlata (seda), Zul’Farrak (tejido mágico) y Stratholme (paño rúnico).",
+      "Además de vendas, aprende a fabricar antivenenos: resultan muy útiles en mazmorras y encuentros clásicos con venenos fuertes."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué pasó con Primeros Auxilios en World of Warcraft Retail?",
+        "answer": "Blizzard integró la fabricación de vendas dentro de la profesión Sastrería. Si juegas Retail, consulta nuestra guía de Sastrería Vanilla; si juegas Classic Era, Hardcore o Anniversary, esta guía es la correcta."
+      },
+      {
+        "question": "¿Cómo superar fácilmente la misión de Triaje a nivel 225?",
+        "answer": "No te quedes quieto en el centro esperando: rota la cámara constantemente, asigna las vendas de misión a un atajo de teclado y prioriza siempre a los pacientes que caen en estado crítico."
+      },
+      {
+        "question": "¿Dónde se compran los manuales de seda y tejido de mago?",
+        "answer": "La Alianza los compra en el Castillo de Stromgarde (Tierras Altas de Arathi) y la Horda en la Muralla de Brackenwall (Marjal Revolcafango), en el mismo vendedor que ofrece el libro de Experto."
+      },
+      {
+        "question": "¿Es obligatoria Primeros Auxilios en WoW Hardcore?",
+        "answer": "No es obligatoria por sistema, pero sí altamente recomendable para cualquier clase: tener vendas pesadas al día salva vidas en combate y reduce enormemente el tiempo de recuperación."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -124,7 +155,7 @@
         "mats": {
           "Paño de tejido de mago": 90
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 210 – 260: Tejido de Mago</div><br>Crea <span class=\"recipe-name\">Vendas de tejido de mago pesadas</span>. Los ogros de Tanaris son ideales para esto. <b>Tip:</b> A nivel 225 debes hacer la misión de Triaje en Theramore (Alianza) o Hammerfall (Horda)."
+        "description": "<div class=\"step-title\">Primeros Auxilios 210 – 260: Tejido de Mago</div><br>Crea <span class=\"recipe-name\">Vendas de tejido de mago pesadas</span>. Los ogros de Tanaris son ideales para esto. <b>Tip:</b> A nivel 225 debes hacer la misión de Triaje en Theramore (Alianza) o Sentencia (Horda)."
       },
       {
         "min": 260,

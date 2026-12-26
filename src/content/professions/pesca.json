@@ -36,7 +36,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Pesca",
     "maxLevel": 300,
-    "description": "Domina el arte de la pesca en los lagos y océanos del Azeroth clásico.",
+    "description": "Guía completa para subir Pesca Clásica (1–300) en los lagos, ríos y costas de Azeroth clásico, válida para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Incluye zonas por tramo, uso de cebos, la misión de Nat Pagle en Marjal Revolcafango y las recompensas del concurso de Vega de Tuercespina.",
+    "seoTitle": "Guía Pesca Vanilla Classic (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Sube Pesca Vanilla y Classic del 1 al 300: zonas por nivel, libro de Experto, misión de Nat Pagle en Marjal Revolcafango y concurso de Tuercespina.",
+    "trainer": {
+      "name": "Instructores de Pesca Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "En Retail puedes pescar en cualquier agua clásica del 1 al 300 sin restricciones de rango. En WoW Classic Era necesitas comprar «Pesca para expertos» en Bahía del Botín (150–225) y completar la misión de Nat Pagle en Marjal Revolcafango (225–300)."
+    },
+    "tips": [
+      "En WoW Classic Era, aplica siempre cebos (+25, +50, +75 o +100) a tu caña de pescar para evitar que los peces se escapen al cambiar a zonas de nivel superior.",
+      "Guarda los Bocazas de aceite y Pargos de fuego que pesques: tienen buena demanda en subasta porque Alquimia los usa para Aceite de boca negra y Aceite de Fuego.",
+      "Participa los domingos en el Gran espectáculo de pesca de Vega de Tuercespina si quieres conseguir el Sombrero de pesca, el Anzuelo de arcanita o la caña de premio.",
+      "Aprovecha para subir Cocina en paralelo usando todo el pescado que captures en cada mapa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea Pesca Artesana (225–300) en Classic Era?",
+        "answer": "Con Pesca en 225 y personaje nivel 35+, visita a Nat Pagle en Marjal Revolcafango para aceptar «Nat Pagle, pescador extremo» y captura los cuatro peces especiales que te pide en distintos mapas de Azeroth."
+      },
+      {
+        "question": "¿Dónde se compra el libro «Pesca para expertos»?",
+        "answer": "Se compra al vendedor de suministros de pesca en Bahía del Botín (Vega de Tuercespina) cuando alcanzas 125–150 en WoW Classic Era. En Retail no hace falta comprarlo."
+      },
+      {
+        "question": "¿Cuándo se celebra el concurso de pesca de Tuercespina?",
+        "answer": "Todos los domingos por la tarde en Vega de Tuercespina (hora del reino). Conviene fijar la Piedra de hogar en Bahía del Botín para entregar rápido los peces."
+      },
+      {
+        "question": "¿Qué caña de pescar es recomendable en Vanilla?",
+        "answer": "La Caña de pescar fuerte (+5) y, sobre todo, la Caña de hierro de Nat Pagle (+20) o el Anzuelo de arcanita del concurso de Tuercespina son excelentes para evitar fallos en aguas de nivel 55–60."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -201,7 +201,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Herrería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Herrería (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Herrería Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Aprende a aprovechar piedras férreas, burdas, pesadas, sólidas y densas junto a lingotes de cobre, bronce, hierro, mitril y torio para gastar el mínimo oro posible.",
+    "seoTitle": "Guía Herrería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía completa de Herrería Vanilla y Classic (1-300): menas y barras exactas, piedras de pulir para ahorrar oro, instructores y consejos.",
+    "trainer": {
+      "name": "Instructores de Herrería Clásica",
+      "location": "Ventormenta y Forjaz (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "En Retail se aprende del 1 al 300 en el Barrio de los Enanos (Ventormenta), La Gran Fundición (Forjaz) o el Valle del Honor (Orgrimmar). En Classic Era, el rango Artesano (225–300) se desbloquea en Bahía del Botín."
+    },
+    "tips": [
+      "Guarda todas las Piedras de pulir férrea, burda y pesada que fabriques en los primeros pasos: vuelven a utilizarse en recetas posteriores de cobre, bronce y hierro.",
+      "Lleva siempre un Martillo de herrero en la bolsa y sitúate junto a un yunque; además, si combinas con Minería, usa la forja para fundir tus propias barras.",
+      "Antes de comprar barras de hierro, acero o mitril en subasta, compara su precio con la mena correspondiente y funde tú mismo las que salgan más baratas.",
+      "En WoW Classic Era puedes especializarte en Forjador de armas o Forjador de armaduras al alcanzar nivel 40 y 200 de habilidad."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo ahorrar oro en el tramo 270–295 de torio?",
+        "answer": "Los Brazales de torio imperiales consumen muchas barras de torio, por lo que conviene comparar el precio de la mena de torio para fundirla tú mismo o farmearla en Cráter de Un’Goro, Cuna del Invierno y Silithus."
+      },
+      {
+        "question": "¿Necesito tirar las piedras de pulir que fabrico al principio?",
+        "answer": "No. Conserva al menos 10 Piedras de pulir férreas, 23 burdas y 50 pesadas, ya que se reutilizan en las piedras de afilar y brazales de tramos siguientes."
+      },
+      {
+        "question": "¿Qué especialización de Herrería conviene elegir en Classic Era?",
+        "answer": "Forjador de armaduras destaca por piezas de placas muy buscadas en bandas tempranas y defensivas, mientras que Forjador de armas permite fabricar armas épicas clásicas según tu clase."
+      },
+      {
+        "question": "¿Puedo desencantar el equipo de hierro y mitril que fabrico?",
+        "answer": "Sí. Si tienes un alter con Encantamiento (o un amigo encantador), desencantar brazales y pantalones verdes recupera polvos y esencias que amortizan buena parte del gasto."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -54,31 +54,62 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Herboristería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Herboristería (1-300) en World of Warcraft Classic. Aprende a recolectar las plantas más raras de Azeroth.",
+    "description": "Guía de rutas de Herboristería Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Recorre las mejores zonas de Reinos del Este y Kalimdor para recolectar desde Flor de paz y Brezospina hasta Sansam dorado, Flor de peste y Salviargenta de montaña.",
+    "seoTitle": "Guía Herboristería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Vanilla y Classic (1-300): mejores zonas para Flor de paz, Brezospina, Sangrerregia, Solea y Sansam dorado paso a paso.",
+    "trainer": {
+      "name": "Instructores de Herboristería Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "Activa «Buscar hierbas» en el minimapa tras hablar con el instructor. En WoW Classic Era debes volver al instructor al alcanzar 50, 125 y 200 para desbloquear los rangos superiores."
+    },
+    "tips": [
+      "Aprende a leer el terreno: Alga estranguladora crece junto a ríos y lagos, Vidarraíz en las bases de los árboles y Salviargenta de montaña pegada a laderas y riscos.",
+      "Si juegas en Classic con un druida, la forma de viaje y los encantamientos de velocidad de botas aceleran muchísimo las rutas circulares; los tauren cuentan además con el bonus racial Cultivo.",
+      "Lleva una bolsa de herboristería en Classic Era para no quedarte sin espacio al recoger plantas con buena demanda de banda como Hojasueño, Flor de peste o Setelo.",
+      "Empareja Herboristería con Alquimia (o con Inscripción en Retail/WotLK+) para aprovechar todas tus plantas sin depender de la casa de subastas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Necesito alguna herramienta en la bolsa para recolectar hierbas?",
+        "answer": "No. A diferencia de Minería o Desuello, Herboristería no requiere herramienta para recoger plantas; solo necesitas aprender la profesión y activar «Buscar hierbas»."
+      },
+      {
+        "question": "¿Cuándo tengo que volver al instructor en WoW Classic Era?",
+        "answer": "En Classic Era debes regresar al instructor al alcanzar los niveles 50, 125 y 200 para aprender Oficial, Experto y Artesano. En Retail puedes subir del 1 al 300 sin volver."
+      },
+      {
+        "question": "¿Qué hierbas de Vanilla se venden mejor en subasta?",
+        "answer": "En Classic suelen destacar Hojasueño, Flor de peste, Sansam dorado, Salviargenta de montaña, Setelo y el Loto negro (necesario para frascos de banda)."
+      },
+      {
+        "question": "¿Por qué es tan útil buscar junto al agua entre 100 y 150?",
+        "answer": "El Alga estranguladora aparece casi exclusivamente en ríos, costas y lagos, y es muy solicitada tanto para subir Herboristería como para pociones de Alquimia."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 50,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 50: Zonas de Inicio</div>Recolecta <strong>Flor de paz, Hoja de plata y Tierraíz</strong> en las zonas de inicio.<br>Horda: Claros de Tirisfal o Mulgore.<br>Alianza: Bosque de Elwynn o Dun Morogh."
+        "description": "<div class=\"step-title\">Herboristería 1 – 50: Zonas de Inicio</div>Recolecta <strong>Flor de paz, Hojaplata y Raíz de tierra</strong> en las zonas de inicio.<br>Horda: Claros de Tirisfal o Mulgore.<br>Alianza: Bosque de Elwynn o Dun Morogh."
       },
       {
         "min": 50,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 50 – 100: Reinos del Este</div>Busca <strong>Marregal y Brezoespina</strong> en Laderas de Hillsbrad o Los Baldíos."
+        "description": "<div class=\"step-title\">Herboristería 50 – 100: Reinos del Este</div>Busca <strong>Marregal y Brezospina</strong> en Laderas de Trabalomas o Los Baldíos."
       },
       {
         "min": 100,
         "max": 150,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 100 – 150: Pantano y Montaña</div>Céntrate en <strong>Alga finas y Vid de raíz</strong> en Pantano de las Penas o Sierra Espolón."
+        "description": "<div class=\"step-title\">Herboristería 100 – 150: Pantano y Montaña</div>Céntrate en <strong>Alga estranguladora y Vidarraíz</strong> en Pantano de las Penas o Sierra Espolón."
       },
       {
         "min": 150,
         "max": 170,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 150 – 170: Sangrerregia</div>Busca <strong>Sangrerregia</strong> en Vega de Tuercespina. También encontrarás mucha Vid de raíz."
+        "description": "<div class=\"step-title\">Herboristería 150 – 170: Sangrerregia</div>Busca <strong>Sangrerregia</strong> en Vega de Tuercespina. También encontrarás mucha Vidarraíz."
       },
       {
         "min": 170,
@@ -96,13 +127,13 @@
         "min": 230,
         "max": 270,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 230 – 270: Solgladiolo</div>Azshara o Tierras del Interior. Busca en zonas soleadas y abiertas."
+        "description": "<div class=\"step-title\">Herboristería 230 – 270: Solea</div>Azshara o Tierras del Interior. Busca en zonas soleadas y abiertas."
       },
       {
         "min": 270,
         "max": 300,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 270 – 300: Sansam y Plagaflor</div>Tierras de la Peste del Este o Cráter de Un'Goro. También busca <strong>Salvia de plata de montaña</strong> en zonas elevadas."
+        "description": "<div class=\"step-title\">Herboristería 270 – 300: Sansam dorado y Flor de peste</div>Tierras de la Peste del Este o Cráter de Un'Goro. También busca <strong>Salviargenta de montaña</strong> en zonas elevadas."
       }
     ]
   },

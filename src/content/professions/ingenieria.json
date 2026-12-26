@@ -297,7 +297,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Ingeniería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Ingeniería (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Ingeniería Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Casi todas las pólvoras, tornillos y marcos que fabricas se reutilizan en los pasos siguientes, convirtiendo esta ruta en una de las más eficientes para subir la profesión.",
+    "seoTitle": "Guía Ingeniería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Vanilla y Classic (1-300): lista de pólvoras, barras y piezas reutilizables, instructores y consejos de Ingeniería Gnómica o Goblin.",
+    "trainer": {
+      "name": "Instructores de Ingeniería Clásica",
+      "location": "Ventormenta y Forjaz (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "En Retail se aprende en cualquier capital del 1 al 300. En WoW Classic Era el rango Artesano (225–300) se entrena en Gadgetzan (Tanaris) y puedes especializarte en Ingeniería Gnómica o Goblin a partir de 200."
+    },
+    "tips": [
+      "Nunca vendas ni tires la Pólvora férrea, burda, potente o sólida, ni tampoco los Puñados de tornillos de cobre, Cacharros zumbones o Marcos de bronce: todos se reutilizan.",
+      "Lleva siempre una Llave inglesa y un Martillo de herrero en tu inventario antes de empezar a fabricar.",
+      "Empareja Ingeniería con Minería: además de barras de cobre, bronce, mitril y torio, las piedras necesarias (férrea, burda, pesada, sólida y densa) salen de los mismos filones.",
+      "Compara precios entre Ingeniería Gnómica (teletransportes, juguetes y abalorios) y Goblin (explosivos, zapadores y bombas) antes de elegir especialización en Classic Era."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué es mejor en Classic: Ingeniería Gnómica o Goblin?",
+        "answer": "Ingeniería Goblin es la favorita para PvE y bandas por sus cargas de zapador y explosivos; Ingeniería Gnómica destaca por abalorios únicos, gadgets y utilidades en PvP. Muchos jugadores suben una para crear objetos ligados y luego cambian."
+      },
+      {
+        "question": "¿Se reutilizan las piezas intermedias de esta guía?",
+        "answer": "Sí. Las pólvoras, tornillos de cobre, cacharros zumbones y marcos de bronce alimentan directamente las bombas y ovejas explosivas de los tramos siguientes."
+      },
+      {
+        "question": "¿Dónde se aprende Ingeniería Artesana (225–300) en Classic Era?",
+        "answer": "En Gadgetzan (Tanaris), tanto para la Alianza como para la Horda. En Retail basta con acudir a cualquier instructor de capital."
+      },
+      {
+        "question": "¿Vale la pena subir Ingeniería Clásica en Retail?",
+        "answer": "Sí. Aunque el equipo de combate se queda antiguo, desbloqueas teletransportes clásicos, gafas de transfiguración, mascotas y juguetes exclusivos muy útiles."
+      }
+    ],
     "steps": [
       {
         "min": 1,

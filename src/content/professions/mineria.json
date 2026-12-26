@@ -48,7 +48,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Minería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Minería (1-300) en Vanilla (Classic) de World of Warcraft. La minería es una profesión de recolección esencial para Herrería, Ingeniería y Joyería.",
+    "description": "Rutas completas de nivelación de Minería Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Incluye mapas de recolección para cobre, estaño, hierro, mitril y torio, junto con trucos de fundición en forja para saltar tramos lentos.",
+    "seoTitle": "Guía Minería Vanilla Classic (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de farmeo de Minería Vanilla y Classic (1-300): Cobre, Estaño, Hierro, Mitril y Torio con mapas paso a paso, fundición e instructores.",
+    "trainer": {
+      "name": "Instructores de Minería Clásica",
+      "location": "Ventormenta y Forjaz (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "Aprende Minería y compra un Pico de minero antes de salir. Activa «Buscar minerales» en el minimapa y recuerda fundir menas en la forja para ganar puntos gratuitos."
+    },
+    "tips": [
+      "Fundir menas en la forja es la forma más rápida de saltar los tramos iniciales de estaño, plata, hierro, oro, mitril y torio sin dar vueltas de más.",
+      "Conserva las piedras férreas, burdas, pesadas, sólidas y densas que caen al picar filones: son esenciales para subir Herrería e Ingeniería.",
+      "En WoW Classic Era, recuerda volver al instructor al llegar a 50, 125 y 200 para desbloquear los rangos de Oficial, Experto y Artesano.",
+      "En Classic, encanta unos guantes baratos con +5 Minería para poder picar filones de mayor nivel antes de tiempo y acelerar el tramo de Torio rico."
+    ],
+    "faqs": [
+      {
+        "question": "¿Necesito equipar el Pico de minero?",
+        "answer": "En WoW Classic Era y Retail basta con llevar el Pico de minero dentro de tus bolsas para extraer mineral; no hace falta tenerlo equipado en la mano."
+      },
+      {
+        "question": "¿Hasta qué nivel puedo subir solo fundiendo menas?",
+        "answer": "Puedes subir numerosos puntos gratis fundiendo Cobre, Estaño, Bronce, Plata, Hierro, Oro, Mitril, Veraplata y Torio. Revisa la forja antes de salir a farmear cada tramo."
+      },
+      {
+        "question": "¿Cuáles son las mejores zonas para farmear Mitril y Torio?",
+        "answer": "Para Mitril destacan Tierras Inhóspitas, Tierras del Interior y Tanaris. Para Torio y Torio rico, las mejores rutas circulares están en Cráter de Un’Goro, Cuna del Invierno y Silithus."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Minería?",
+        "answer": "Herrería, Ingeniería y Joyería (esta última desde TBC/Retail) dependen directamente de las barras y gemas que obtienes al picar filones."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -75,7 +106,7 @@
         "min": 175,
         "max": 230,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 175 – 230: Mitril</div>Zonas recomendadas: Tierras Altas de Arathi o Las Mil Agujas. <b>Tip:</b> Puedes fundir Mitril a partir de 175 para ganar niveles extra.",
+        "description": "<div class=\"step-title\">Minería 175 – 230: Mitril</div>Zonas recomendadas: Tierras Inhóspitas, Tierras del Interior o Tanaris. <b>Tip:</b> Puedes fundir Mitril a partir de 175 para ganar niveles extra.",
         "routeImage": "/images/routes/vanilla_mithril.webp"
       },
       {
@@ -89,7 +120,7 @@
         "min": 275,
         "max": 300,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 275 – 300: Torio Rico</div>Cuna del Invierno (Winterspring) y Silithus. Busca los filones de Torio Rico para los últimos puntos."
+        "description": "<div class=\"step-title\">Minería 275 – 300: Torio Rico</div>Cuna del Invierno y Silithus. Busca los filones de Torio Rico para los últimos puntos."
       }
     ]
   },

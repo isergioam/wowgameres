@@ -68,7 +68,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Cocina",
     "maxLevel": 300,
-    "description": "Guía maestra de Cocina 1-300. Aprende a preparar desde simples costillas hasta el legendario Manjar de Dragón.",
+    "description": "Guía maestra de Cocina Clásica (1–300) para World of Warcraft Retail y WoW Classic Era, Hardcore y Anniversary. Aprende las recetas más baratas de cada tramo, dónde comprar los libros de rango en Classic Era y cómo completar la misión de Artesano en Gadgetzan.",
+    "seoTitle": "Guía Cocina Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Cocina Vanilla y Classic (1-300): recetas clave, vendedores, libro de Experto, misión de Artesano en Gadgetzan y consejos para ahorrar oro.",
+    "trainer": {
+      "name": "Instructores de Cocina Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar, Entrañas y Cima del Trueno (Horda)",
+      "notes": "En Retail se aprende del 1 al 300 directamente en capitales. En WoW Classic Era necesitas el «Libro de cocina para expertos» (Vallefresno para Alianza / Desolace para Horda) al llegar a 150 y la misión «Almeja sorpresa» en Gadgetzan (Tanaris) a nivel 225."
+    },
+    "tips": [
+      "Combina Cocina con Pesca: cocinar los peces que pescas (como Bocazas de aceite, Pargo de lodo o Pez dardo) es la forma más barata de subir casi sin gastar oro.",
+      "Compra todas las especias (especias suaves, picantes, calmantes) directamente al vendedor de suministros de cocina junto a la hoguera.",
+      "En WoW Classic Era, ten preparada la carne de almeja y los huevos gigantes antes de viajar a Gadgetzan para completar rápido la misión de Artesano a nivel 225.",
+      "Completa la cadena de misiones de Silithus al llegar a 285 si quieres aprender la receta de Empanada del desierto (+20 Fuerza) para cerrar el tramo 285–300."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se compra el «Libro de cocina para expertos» en Classic Era?",
+        "answer": "Los jugadores de la Alianza lo compran en Costa Oscura / Vallefresno (Silvanas/Atalaya de la Brisa de Plata) y los de la Horda en Desolace (Aldea Cazasombras). En Retail ya no es necesario."
+      },
+      {
+        "question": "¿Cómo se desbloquea Cocina Artesana (225–300) en Classic Era?",
+        "answer": "Al llegar a 225 de Cocina y nivel 35 de personaje, acepta la misión «Almeja sorpresa» en Gadgetzan (Tanaris). Necesitarás llevar huevos gigantes, carne de almeja aromática y quesos de vendedor."
+      },
+      {
+        "question": "¿Puedo subir Cocina sin farmear carne de bestias?",
+        "answer": "Sí. Subir Pesca en paralelo te permite cocinar pescado desde nivel 1 hasta casi 300 y además obtienes consumibles útiles para tu personaje o para vender en subasta."
+      },
+      {
+        "question": "¿Dónde se aprende Empanada del desierto (285–300)?",
+        "answer": "En el Fuerte Cenarion de Silithus mediante la cadena de misiones «Receta para el desastre», usando Carne de reptador de las arenas."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -84,7 +115,7 @@
         "mats": {
           "Carne de oso ahumada": 40
         },
-        "description": "<div class=\"step-title\">Cocina 40 – 80: Carne de oso ahumada</div>Caza osos en Loch Modan o Darkshore. La receta se compra a los vendedores locales."
+        "description": "<div class=\"step-title\">Cocina 40 – 80: Carne de oso ahumada</div>Caza osos en Loch Modan o Costa Oscura. La receta se compra a los vendedores locales."
       },
       {
         "min": 80,
@@ -100,7 +131,7 @@
         "mats": {
           "Chuletillas de raptor": 50
         },
-        "description": "<div class=\"step-title\">Cocina 130 – 175: Chuletillas de raptor</div>Caza raptores en Humedales (Wetlands) o Tierras Altas de Arathi."
+        "description": "<div class=\"step-title\">Cocina 130 – 175: Chuletillas de raptor</div>Caza raptores en Los Humedales o Tierras Altas de Arathi."
       },
       {
         "min": 175,
@@ -116,7 +147,7 @@
         "mats": {
           "Tortilla de monstruo": 25
         },
-        "description": "<div class=\"step-title\">Cocina 225 – 250: Tortilla de monstruo</div>Usa los <b>Huevos Gigantes</b> de los búhos en Cuna del Invierno (Winterspring) o los pajararracos de Tanaris."
+        "description": "<div class=\"step-title\">Cocina 225 – 250: Tortilla de monstruo</div>Usa los <b>Huevos Gigantes</b> de los búhos en Cuna del Invierno o los pajararracos de Tanaris."
       },
       {
         "min": 250,
@@ -124,7 +155,7 @@
         "mats": {
           "Filete de oso jugoso": 40
         },
-        "description": "<div class=\"step-title\">Cocina 250 – 285: Filete de oso jugoso</div>Caza osos de nivel 55+ en Cuna del Invierno o Felwood."
+        "description": "<div class=\"step-title\">Cocina 250 – 285: Filete de oso jugoso</div>Caza osos de nivel 55+ en Cuna del Invierno o Frondavil."
       },
       {
         "min": 285,

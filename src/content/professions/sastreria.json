@@ -231,7 +231,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Sastrería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Sastrería (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Sastrería Clásica (1–300) optimizada para la ruta más barata en World of Warcraft Retail, aprovechando las vendas integradas en Sastrería (menos de 450 paños en total). Si juegas en WoW Classic Era, Hardcore o Anniversary, recuerda que las vendas pertenecen a Primeros Auxilios y deberás subir transformando paños en madejas, prendas y bolsas.",
+    "seoTitle": "Guía Sastrería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Sastrería Vanilla y Classic (1-300): ruta ultrabarata con vendas en Retail, alternativa con madejas para Classic Era, instructores y consejos.",
+    "trainer": {
+      "name": "Instructores de Sastrería Clásica",
+      "location": "Ventormenta, Forjaz y Darnassus (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "En Retail, Primeros Auxilios se integró en Sastrería, lo que permite subir 1–300 gastando menos de 450 paños con vendas. En WoW Classic Era el rango Artesano (225–300) se entrena en Pantano de las Penas (Horda) o Marjal Revolcafango (Alianza) fabricando madejas y piezas de tela."
+    },
+    "tips": [
+      "En Retail, usa las recetas de vendas de esta tabla: es con diferencia el camino más barato y rápido del 1 al 300 sin necesidad de comprar tintes ni hilos.",
+      "En WoW Classic Era, convierte tus paños en madejas (lino, lana, seda, tejido mágico y rúnico) y fabrica bolsas o piezas de armadura hasta llegar a 300.",
+      "Farmea tus propios paños en mazmorras rápidas: Monasterio Escarlata (lana y seda), Zul’Farrak (tejido mágico) y Stratholme (paño rúnico).",
+      "Combina Sastrería con Encantamiento si fabricas piezas de tela: podrás desencantarlas al momento para recuperar materiales mágicos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué esta guía sube Sastrería con vendas?",
+        "answer": "En World of Warcraft Retail Blizzard eliminó Primeros Auxilios como profesión independiente y movió las vendas a Sastrería. Usarlas es el atajo oficial más económico para completar Sastrería Clásica 1–300."
+      },
+      {
+        "question": "¿Cómo subo Sastrería en WoW Classic Era si no tengo vendas?",
+        "answer": "En Classic Era debes fabricar Madejas de paño y luego piezas de ropa o bolsas (como Bolsa de paño de seda o Bolsa de paño rúnico), comprando hilos y tintes al vendedor de suministros."
+      },
+      {
+        "question": "¿Dónde se farmea cada tipo de paño clásico?",
+        "answer": "Lino en zonas iniciales y Minas de la Muerte; Lana en humanoides de nivel 15–25 (como Los Baldíos o Mazmorras de Ventormenta); Seda en Monasterio Escarlata; Tejido mágico en Tanaris y Zul’Farrak; y Paño rúnico en Stratholme y Scholomance."
+      },
+      {
+        "question": "¿Dónde se aprende Sastrería Artesana (225–300) en Classic Era?",
+        "answer": "Los jugadores de la Horda la aprenden en Pantano de las Penas (Rocal) y los de la Alianza en la Isla Theramore (Marjal Revolcafango). En Retail se aprende directamente en las capitales."
+      }
+    ],
     "steps": [
       {
         "min": 1,

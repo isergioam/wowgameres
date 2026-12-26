@@ -3,7 +3,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Joyería",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Joyería (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Joyería Clásica (1–300) válida para World of Warcraft Retail y servidores Classic a partir de The Burning Crusade (Joyería no existía en WoW Classic Era 1.15). Incluye el recorrido de engarces, filigranas y gemas para aprovechar cada mena prospectada.",
+    "seoTitle": "Guía Joyería Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Joyería Clásica (Vanilla) 1-300: barras, gemas, engarces y estatuas de piedra, instructores y consejos de Prospección para ahorrar oro.",
+    "trainer": {
+      "name": "Instructores de Joyería Clásica",
+      "location": "Ventormenta y El Exodar (Alianza) · Orgrimmar y Ciudad de Lunargenta (Horda)",
+      "notes": "Disponible en Retail (Joyería Clásica 1–300) y en Classic a partir de TBC. En WoW Classic Era 1.15 la profesión todavía no existía."
+    },
+    "tips": [
+      "Compra un Juego de joyero en el vendedor de suministros antes de comenzar a crear hilos, engarces y anillos.",
+      "Conserva el Hilo de cobre delicado, los Engarces de bronce, la Filigrana de mitril y los Engarces de torio: se reutilizan en las recetas de gemas de cada tramo.",
+      "Utiliza Prospección sobre menas de cobre, estaño, hierro, mitril y torio si sus precios están bajos en subasta; suele salir más económico que comprar cada gema por separado.",
+      "Empareja Joyería con Minería para recolectar tanto las barras como las piedras pesadas y sólidas de las estatuas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Está disponible Joyería en WoW Classic Era (1.15)?",
+        "answer": "No. Joyería llegó con The Burning Crusade, por lo que esta guía 1–300 se aplica a Retail y a las expansiones Classic desde TBC en adelante."
+      },
+      {
+        "question": "¿Qué es más barato: prospectar menas o comprar las gemas directamente?",
+        "answer": "Depende de tu reino, pero prospectar menas de cobre, hierro, mitril y torio suele ser más rentable porque además obtienes gemas extra que puedes revender en subasta."
+      },
+      {
+        "question": "¿Puedo vender o desencantar los anillos y colgantes creados?",
+        "answer": "Sí. Las piezas de calidad poco común (verdes) se pueden desencantar para recuperar polvos y esencias o venderse para transfiguración y personajes secundarios."
+      },
+      {
+        "question": "¿Conviene tirar los engarces y filigranas intermedios?",
+        "answer": "No. Guarda el Hilo de cobre delicado, Engarce de bronce, Filigrana de mitril y Engarce de torio, ya que se consumen en los pasos inmediatamente posteriores."
+      }
+    ],
     "steps": [
       {
         "min": 1,

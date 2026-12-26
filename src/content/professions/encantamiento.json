@@ -209,7 +209,38 @@
     "expansionName": "Vanilla (Classic)",
     "professionName": "Encantamiento",
     "maxLevel": 300,
-    "description": "Guía de nivelación de Encantamiento (1-300) en Vanilla (Classic) de World of Warcraft.",
+    "description": "Guía de nivelación de Encantamiento Clásico (1–300) optimizada con los materiales de la versión actual de Retail (Polvo extraño, Polvo de ilusión ligero/enriquecido y Esencias eternas). También incluye notas prácticas para adaptar la progresión de varas rúnicas y materiales en WoW Classic Era.",
+    "seoTitle": "Guía Encantamiento Vanilla Classic (1-300) | WOWGamerES",
+    "seoDescription": "Sube Encantamiento Vanilla y Classic del 1 al 300: lista exacta de polvos y esencias, varas rúnicas, instructores y trucos para ahorrar oro.",
+    "trainer": {
+      "name": "Instructores de Encantamiento Clásico",
+      "location": "Ventormenta y Forjaz (Alianza) · Orgrimmar y Entrañas (Horda)",
+      "notes": "En Retail basta con la Vara rúnica de cobre y cualquier instructor de capital. En WoW Classic Era debes fabricar varas progresivas (plata, oro, veraplata y arcanita) y acudir a Uldaman para desbloquear el rango Artesano."
+    },
+    "tips": [
+      "En Retail y expansiones con vitelas, aplica los encantamientos sobre Pergamino de encantamiento (comprado al vendedor) para venderlos o reutilizarlos; en Classic Era puedes reencantar una misma pieza barata.",
+      "Combina Encantamiento con Sastrería o desencanta el botín verde que obtengas en mazmorras clásicas para abaratar enormemente el gasto en polvos y esencias.",
+      "Compra las varas básicas (como Vara de cobre) y Madera simple al vendedor de suministros de encantamiento junto al instructor, evitando sobreprecios en subasta.",
+      "Si juegas en WoW Classic Era, ten en cuenta que los materiales intermedios (como Polvo de alma, Polvo visionario y Polvo onírico) se unificaron posteriormente en Polvo de ilusión ligero y enriquecido en Retail."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué aparecen Polvo de ilusión ligero y enriquecido en lugar de Polvo visionario?",
+        "answer": "Blizzard unificó varios polvos y esencias clásicas en Retail para simplificar el inventario y la casa de subastas. En Retail verás Polvo extraño, Polvo de ilusión ligero y enriquecido, mientras que en Classic Era se mantienen los polvos originales."
+      },
+      {
+        "question": "¿Qué varas rúnicas necesito para subir del 1 al 300?",
+        "answer": "En Retail únicamente necesitas fabricar la Vara rúnica de cobre al principio. En WoW Classic Era, en cambio, debes crear también las varas de plata, oro, veraplata y arcanita conforme avanzas de tramo."
+      },
+      {
+        "question": "¿Cómo puedo gastar menos oro subiendo Encantamiento?",
+        "answer": "Desencanta todos los objetos verdes de misiones y mazmorras de Azeroth clásico, y empareja la profesión con Sastrería para transformar paño barato en piezas desencantables."
+      },
+      {
+        "question": "¿Dónde se aprende Encantamiento Artesano (225–300) en Classic Era?",
+        "answer": "A diferencia de otras profesiones, en WoW Classic Era la instructora de Artesano se encuentra en el interior de la mazmorra Uldaman (Tierras Inhóspitas). En Retail se aprende directamente en las capitales."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -260,7 +291,7 @@
         "mats": {
           "Polvo de ilusión ligero": 40
         },
-        "description": "<strong>Encantamiento 135 – 155</strong><br><span class=\"recipe-name\">Encantar brazales: aguante inferior &rarr;</span> 40 Polvo de ilusión ligera."
+        "description": "<strong>Encantamiento 135 – 155</strong><br><span class=\"recipe-name\">Encantar brazales: aguante inferior &rarr;</span> 40 Polvo de ilusión ligero."
       },
       {
         "min": 155,
@@ -268,7 +299,7 @@
         "mats": {
           "Polvo de ilusión ligero": 80
         },
-        "description": "<strong>Encantamiento 155 – 180</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza inferior &rarr;</span> 80 Polvo de ilusión ligera."
+        "description": "<strong>Encantamiento 155 – 180</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza inferior &rarr;</span> 80 Polvo de ilusión ligero."
       },
       {
         "min": 180,
@@ -276,7 +307,7 @@
         "mats": {
           "Polvo de ilusión ligero": 50
         },
-        "description": "<strong>Encantamiento 180 – 220</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza &rarr;</span> 50 Polvo de ilusión ligera."
+        "description": "<strong>Encantamiento 180 – 220</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza &rarr;</span> 50 Polvo de ilusión ligero."
       },
       {
         "min": 220,
@@ -284,7 +315,7 @@
         "mats": {
           "Polvo de ilusión enriquecido": 10
         },
-        "description": "<strong>Encantamiento 220 – 225</strong><br><span class=\"recipe-name\">Encantar capa: defensa superior &rarr;</span> 10 Polvo de ilusión rico."
+        "description": "<strong>Encantamiento 220 – 225</strong><br><span class=\"recipe-name\">Encantar capa: defensa superior &rarr;</span> 10 Polvo de ilusión enriquecido."
       },
       {
         "min": 225,
@@ -292,7 +323,7 @@
         "mats": {
           "Polvo de ilusión enriquecido": 20
         },
-        "description": "<strong>Encantamiento 225 – 235</strong><br><span class=\"recipe-name\">Encantar botas: aguante &rarr;</span> 20 Polvo de ilusión rico."
+        "description": "<strong>Encantamiento 225 – 235</strong><br><span class=\"recipe-name\">Encantar botas: aguante &rarr;</span> 20 Polvo de ilusión enriquecido."
       },
       {
         "min": 235,
@@ -300,7 +331,7 @@
         "mats": {
           "Polvo de ilusión enriquecido": 20
         },
-        "description": "<strong>Encantamiento 235 – 245</strong><br><span class=\"recipe-name\">Encantar pechera: salud excelente &rarr;</span> 20 Polvo de ilusión rico."
+        "description": "<strong>Encantamiento 235 – 245</strong><br><span class=\"recipe-name\">Encantar pechera: salud excelente &rarr;</span> 20 Polvo de ilusión enriquecido."
       },
       {
         "min": 245,
@@ -308,7 +339,7 @@
         "mats": {
           "Esencia eterna superior": 20
         },
-        "description": "<strong>Encantamiento 245 – 255</strong><br><span class=\"recipe-name\">Elixir de intelecto superior &rarr;</span> 20 Esencia eterna superior."
+        "description": "<strong>Encantamiento 245 – 255</strong><br><span class=\"recipe-name\">Encantar capa: resistencia superior &rarr;</span> 20 Esencia eterna superior."
       },
       {
         "min": 255,
@@ -317,7 +348,7 @@
           "Esencia eterna superior": 10,
           "Polvo de ilusión enriquecido": 10
         },
-        "description": "<strong>Encantamiento 255 – 260</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza superior &rarr;</span> 10 Esencia eterna superior, 10 Polvo de ilusión rico."
+        "description": "<strong>Encantamiento 255 – 260</strong><br><span class=\"recipe-name\">Encantar brazales: fuerza superior &rarr;</span> 10 Esencia eterna superior, 10 Polvo de ilusión enriquecido."
       },
       {
         "min": 260,
@@ -333,7 +364,7 @@
         "mats": {
           "Polvo de ilusión enriquecido": 160
         },
-        "description": "<strong>Encantamiento 265 – 300</strong><br><span class=\"recipe-name\">Encantar escudo: aguante superior &rarr;</span> 160 Polvo de ilusión rico."
+        "description": "<strong>Encantamiento 265 – 300</strong><br><span class=\"recipe-name\">Encantar escudo: aguante superior &rarr;</span> 160 Polvo de ilusión enriquecido."
       }
     ]
   },
