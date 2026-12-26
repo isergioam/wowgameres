@@ -1,6 +1,32 @@
 // @ts-check
+import fs from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+
+const noSummaryNewsSlugs = new Set();
+const newsDateBySlug = new Map();
+try {
+  const rawNews = fs.readFileSync(new URL('./src/content/news/latest.json', import.meta.url), 'utf8');
+  const newsItems = JSON.parse(rawNews);
+  if (Array.isArray(newsItems)) {
+    for (const item of newsItems) {
+      if (!item || !item.slug) continue;
+      if (item.date) {
+        const parsed = new Date(item.date);
+        if (!Number.isNaN(parsed.getTime())) {
+          newsDateBySlug.set(item.slug, parsed.toISOString());
+        }
+      }
+      if (!item.summary || String(item.summary).trim().length === 0) {
+        noSummaryNewsSlugs.add(item.slug);
+      }
+    }
+  }
+} catch {
+  // Si latest.json no existe o no es legible, continuar sin filtrado adicional
+}
+
+const buildLastmod = new Date().toISOString();
 
 // https://astro.build/config
 export default defineConfig({
@@ -102,14 +128,41 @@ export default defineConfig({
     '/categoria/vanilla/': '/guias/vanilla/',
     '/categoria/pandaria/': '/guias/mop/',
 
-    /* Profesiones hacia la última expansión a petición del usuario */
-    '/alquimia/': '/guias/alquimia/tww/',
-    '/peleteria/': '/guias/peleteria/tww/',
-    '/herreria/': '/guias/herreria/tww/',
-    '/inscripcion/': '/guias/inscripcion/tww/',
-    '/joyeria/': '/guias/joyeria/tww/'
+    /* Profesiones hacia la última expansión (Midnight) */
+    '/alquimia/': '/guias/alquimia/midnight/',
+    '/peleteria/': '/guias/peleteria/midnight/',
+    '/herreria/': '/guias/herreria/midnight/',
+    '/inscripcion/': '/guias/inscripcion/midnight/',
+    '/joyeria/': '/guias/joyeria/midnight/',
+    '/encantamiento/': '/guias/encantamiento/midnight/',
+    '/ingenieria/': '/guias/ingenieria/midnight/',
+    '/sastreria/': '/guias/sastreria/midnight/',
+    '/mineria/': '/guias/mineria/midnight/',
+    '/herboristeria/': '/guias/herboristeria/midnight/',
+    '/desuello/': '/guias/desuello/midnight/',
+    '/cocina/': '/guias/cocina/midnight/',
+    '/pesca/': '/guias/pesca/midnight/'
   },
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => {
+        if (page.includes('/laboratorio/')) return false;
+        if (/\/noticias\/\d+\/$/.test(page)) return false;
+        const newsMatch = page.match(/\/noticias\/([^/]+)\/$/);
+        if (newsMatch && noSummaryNewsSlugs.has(newsMatch[1])) return false;
+        return true;
+      },
+      serialize: (item) => {
+        const newsMatch = item.url.match(/\/noticias\/([^/]+)\/$/);
+        if (newsMatch && newsDateBySlug.has(newsMatch[1])) {
+          item.lastmod = newsDateBySlug.get(newsMatch[1]);
+        } else {
+          item.lastmod = buildLastmod;
+        }
+        return item;
+      },
+    }),
+  ],
   image: {
     domains: ["wowgameres.com"],
     remotePatterns: [

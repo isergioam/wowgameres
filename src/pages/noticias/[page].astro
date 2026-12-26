@@ -41,6 +41,15 @@ interface Props {
 const { page, allNews } = Astro.props;
 const { data: newsItems } = page;
 
+const searchableNews = allNews.map(({ title, description, slug, image, date, category }) => ({
+  title,
+  description,
+  slug,
+  image,
+  date,
+  category,
+}));
+
 // Orden fijo de categorías definido por el usuario
 const CATEGORY_ORDER = [
   "Todas",
@@ -62,8 +71,9 @@ const title = `Noticias WoW - Página ${page.currentPage} | WOWGamerES`;
 const description = "Explora el historial completo de noticias de World of Warcraft, Midnight y Classic.";
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} robots="noindex, follow">
   <main class="content main-news-section">
+    <h1 class="pagination-heading">Noticias de World of Warcraft — Página {page.currentPage}</h1>
     <div class="toolbar-sticky">
       <section class="news-command-bar">
         <div class="category-dropdown" id="category-dropdown-container">
@@ -180,7 +190,7 @@ const description = "Explora el historial completo de noticias de World of Warcr
   </main>
 </BaseLayout>
 
-<script define:vars={{ allNews }}>
+<script define:vars={{ allNews: searchableNews }}>
   const searchInput = document.getElementById("news-search");
   const catToggleBtn = document.getElementById("cat-toggle-btn");
   const catMenuPanel = document.getElementById("cat-menu-panel");
@@ -459,6 +469,14 @@ const description = "Explora el historial completo de noticias de World of Warcr
 
   .main-news-section {
     padding-top: 40px !important;
+  }
+  .pagination-heading {
+    font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+    font-weight: 800;
+    color: var(--toolbar-text);
+    border-left: 4px solid var(--toolbar-accent);
+    padding-left: 14px;
+    margin: 0 0 24px 0;
   }
   .gallery-container {
     padding-top: 40px;

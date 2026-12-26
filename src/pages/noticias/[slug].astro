@@ -13,19 +13,78 @@ export async function getStaticPaths() {
 }
 
 const { news } = Astro.props;
+const hasSummary = Boolean(news.summary && news.summary.trim().length > 0);
 
 const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
   year: 'numeric',
   month: 'long',
   day: 'numeric'
 });
+
+const articleUrl = new URL(`/noticias/${news.slug}/`, Astro.site).toString();
+const schemaJSON = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsArticle",
+      headline: news.title,
+      description: news.description,
+      image: news.image ? [news.image] : undefined,
+      datePublished: news.date,
+      inLanguage: "es",
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": articleUrl,
+      },
+      author: {
+        "@type": "Organization",
+        name: "WOWGamerES",
+        url: "https://wowgameres.com/",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "WOWGamerES",
+        url: "https://wowgameres.com/",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://wowgameres.com/images/WOWGamerES_Logo_white.webp",
+        },
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Inicio",
+          item: "https://wowgameres.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Noticias",
+          item: "https://wowgameres.com/noticias/",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: news.title,
+          item: articleUrl,
+        },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout 
   title={`${news.title} | WOWGamerES`} 
   description={news.description}
   image={news.image}
+  robots={hasSummary ? undefined : "noindex, follow"}
 >
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(schemaJSON)} />
   <!-- Hero Cinematic Details -->
   <header class="news-hero-detail">
     <div class="hero-bg">
@@ -37,7 +96,7 @@ const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
         <nav class="news-breadcrumb">
           <a href="/">Inicio</a> 
           <span class="sep">/</span> 
-          <a href="/noticias">Noticias</a>
+          <a href="/noticias/">Noticias</a>
           <span class="sep">/</span> 
           <span class="current">{news.category}</span>
         </nav>
@@ -54,25 +113,21 @@ const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
   <article class="news-article">
     <div class="news-body">
 
-      {/* Toggle — solo aparece si hay resumen Y contenido */}
-      {news.summary && news.content && (
-        <div class="view-toggle">
-          <button id="btn-summary" class="toggle-btn active">
-            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
-            Resumen
-          </button>
-          <button id="btn-full" class="toggle-btn">
-            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            Artículo completo
-          </button>
-        </div>
-      )}
-
-      {/* Vista: Resumen */}
-      {news.summary && (
+      {/* Vista con resumen original */}
+      {hasSummary ? (
         <div id="view-summary" class="view-panel">
-          <div class="ai-summary">
+          <div class="view-toggle">
+            <span class="toggle-btn active">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              Resumen
+            </span>
+            <a href={news.url} target="_blank" rel="noopener noreferrer" class="toggle-btn external-source-link">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Leer artículo completo en Blizzard ↗
+            </a>
+          </div>
 
+          <div class="ai-summary">
             {/* Cabecera visual del resumen */}
             {news.image && (
               <div class="summary-hero-img">
@@ -90,19 +145,12 @@ const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
               ))}
             </div>
           </div>
-          {!news.content && <p class="no-content">{news.description}</p>}
         </div>
-      )}
-
-      {/* Vista: Artículo completo */}
-      {news.content && (
-        <div id="view-full" class="view-panel" style={news.summary ? "display:none;" : ""}>
+      ) : news.content ? (
+        <div class="view-panel">
           <div class="content-wrapper" set:html={news.content} />
         </div>
-      )}
-
-      {/* Si no hay resumen, mostrar el contenido directamente */}
-      {!news.summary && !news.content && (
+      ) : (
         <p class="no-content">{news.description}</p>
       )}
 
@@ -114,40 +162,17 @@ const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
         <a href={news.url} target="_blank" rel="noopener noreferrer">Ver fuente original &rarr;</a>
       </div>
       <div class="back-link">
-        <a href="/noticias">&larr; Volver a noticias</a>
+        <a href="/noticias/">&larr; Volver a noticias</a>
       </div>
     </footer>
   </article>
 
   <!-- Botón Flotante para volver rápido -->
-  <a href="/noticias" class="floating-back-btn" aria-label="Volver a noticias">
+  <a href="/noticias/" class="floating-back-btn" aria-label="Volver a noticias">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
     <span>VOLVER</span>
   </a>
 </BaseLayout>
-
-<script>
-  const btnSummary = document.getElementById('btn-summary');
-  const btnFull = document.getElementById('btn-full');
-  const viewSummary = document.getElementById('view-summary');
-  const viewFull = document.getElementById('view-full');
-
-  if (btnSummary && btnFull && viewSummary && viewFull) {
-    btnSummary.addEventListener('click', () => {
-      btnSummary.classList.add('active');
-      btnFull.classList.remove('active');
-      viewSummary.style.display = 'block';
-      viewFull.style.display = 'none';
-    });
-
-    btnFull.addEventListener('click', () => {
-      btnFull.classList.add('active');
-      btnSummary.classList.remove('active');
-      viewFull.style.display = 'block';
-      viewSummary.style.display = 'none';
-    });
-  }
-</script>
 
 <style is:global>
   :root {
@@ -348,6 +373,16 @@ const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
     background: var(--news-summary-bg);
     color: var(--news-accent);
     opacity: 1;
+  }
+
+  .external-source-link {
+    text-decoration: none;
+    opacity: 0.85;
+  }
+  .external-source-link:hover {
+    opacity: 1;
+    color: var(--news-accent);
+    background: var(--news-summary-bg);
   }
 
   .toggle-btn svg {

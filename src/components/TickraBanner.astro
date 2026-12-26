@@ -20,6 +20,7 @@ const PLAY_STORE_URL =
 <aside
   class={`tickra-promo-wrapper ${variant === "guide" ? "tickra-variant-guide" : "tickra-variant-home"}`}
   aria-label="Promoción de aplicación Tickra"
+  data-nosnippet
 >
   <div class="tickra-promo-card">
     <!-- Resplandor ambiental decorativo -->
@@ -37,12 +38,12 @@ const PLAY_STORE_URL =
           <span class="tickra-ai-tag">✨ Potenciada con IA</span>
         </div>
 
-        <h3 class="tickra-headline">
+        <p class="tickra-headline">
           ¿Controlas cada moneda de oro en la subasta?{" "}
           <span class="tickra-gradient-text">
             Haz lo mismo con tus tickets y gastos reales
           </span>
-        </h3>
+        </p>
 
         <p class="tickra-description">
           Descubre <strong>Tickra</strong>, nuestra aplicación para Android que
@@ -143,6 +144,9 @@ const PLAY_STORE_URL =
                 alt="Logo de Tickra"
                 width={72}
                 height={72}
+                format="webp"
+                loading="lazy"
+                decoding="async"
                 class="tickra-app-icon"
               />
             </div>

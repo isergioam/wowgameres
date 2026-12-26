@@ -11,6 +11,15 @@ const allNews = newsEntry ? newsEntry.data : [];
 const featuredNews = allNews[0];
 const initialNews = allNews.slice(1, 10);
 
+const searchableNews = allNews.map(({ title, description, slug, image, date, category }) => ({
+  title,
+  description,
+  slug,
+  image,
+  date,
+  category,
+}));
+
 // Orden fijo de categorías definido por el usuario
 const CATEGORY_ORDER = [
   "Todas",
@@ -191,7 +200,7 @@ const description =
   </main>
 </BaseLayout>
 
-<script define:vars={{ allNews }}>
+<script define:vars={{ allNews: searchableNews }}>
   const searchInput = document.getElementById("news-search");
   const catToggleBtn = document.getElementById("cat-toggle-btn");
   const catMenuPanel = document.getElementById("cat-menu-panel");

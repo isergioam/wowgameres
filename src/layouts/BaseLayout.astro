@@ -10,13 +10,15 @@ interface Props {
 	description?: string;
 	image?: string;
 	preloadImage?: string;
+	robots?: string;
 }
 
 const { 
 	title = "WOWGamerES – Guías de Nivelación de Profesiones WoW", 
 	description = "Las mejores guías de profesiones para World of Warcraft: Alquimia, Herrería, Minería, Herboristería, Cocina y más. Sube de nivel rápido y ahorra oro.",
 	image = "/images/WOWGamerES_Logo_white.webp",
-	preloadImage
+	preloadImage,
+	robots
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -30,7 +32,8 @@ const defaultVersion = isForeverPath ? "forever" : "retail";
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="color-scheme" content="light dark" />
-		<link rel="icon" type="image/svg+xml" href="/images/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" type="image/x-icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		
 		{preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
@@ -38,6 +41,7 @@ const defaultVersion = isForeverPath ? "forever" : "retail";
 		<!-- Etiquetas Meta Principales -->
 		<title>{title}</title>
 		<meta name="description" content={description} />
+		{robots && <meta name="robots" content={robots} />}
 		<link rel="canonical" href={canonicalURL} />
 
 		<!-- Open Graph / Facebook / Discord -->
@@ -107,6 +111,9 @@ const defaultVersion = isForeverPath ? "forever" : "retail";
 				format="webp"
 				widths={[640, 1024, 2048]}
 				sizes="(max-width: 640px) 640px, (max-width: 1024px) 1024px, 2048px"
+				loading="lazy"
+				decoding="async"
+				fetchpriority="low"
 			/>
 		</div>
 		

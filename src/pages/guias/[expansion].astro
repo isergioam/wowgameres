@@ -137,9 +137,29 @@ const secondary = filteredProfessions.filter((p) => p.type === "secondary");
 
 const optimizedTitle = `Guías de Profesiones WoW ${expName} | Rutas y Listas de Materiales | WOWGamerES`;
 const seoDescription = `Todas las guías de profesiones de Artesanía para la expansión ${expName} de World of Warcraft. Optimiza tu farmeo y ahorra oro con WOWGamerES.`;
+
+const expansionSchemaJSON = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Inicio",
+      item: "https://wowgameres.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: expName,
+      item: `https://wowgameres.com/guias/${expansion}/`,
+    },
+  ],
+};
 ---
 
 <BaseLayout title={optimizedTitle} description={seoDescription}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(expansionSchemaJSON)} />
   {
     (() => {
       // Intentamos cargar una imagen de fondo para la expansión (o usamos una genérica)
@@ -159,6 +179,9 @@ const seoDescription = `Todas las guías de profesiones de Artesanía para la ex
                 width={1920}
                 height={1080}
                 quality="mid"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
               />
             )}
             <div class="hero-overlay" />
@@ -206,6 +229,8 @@ const seoDescription = `Todas las guías de profesiones de Artesanía para la ex
                               width={500}
                               height={350}
                               quality="mid"
+                              loading="lazy"
+                              decoding="async"
                             />
                           );
                         }
@@ -246,6 +271,8 @@ const seoDescription = `Todas las guías de profesiones de Artesanía para la ex
                             width={500}
                             height={350}
                             quality="mid"
+                            loading="lazy"
+                            decoding="async"
                           />
                         );
                       }
@@ -286,6 +313,8 @@ const seoDescription = `Todas las guías de profesiones de Artesanía para la ex
                             width={500}
                             height={350}
                             quality="mid"
+                            loading="lazy"
+                            decoding="async"
                           />
                         );
                       }

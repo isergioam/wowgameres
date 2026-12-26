@@ -184,9 +184,32 @@ const latestNews = newsData.slice(0, 3);
 const title = "Guías de Profesiones WoW & Noticias de Azeroth | WOWGamerES";
 const description =
   "Las mejores guías de nivelación de profesiones para World of Warcraft y las últimas noticias de Azeroth resumidas por IA. Optimiza tu juego con WOWGamerES.";
+
+const homeSchemaJSON = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      name: "WOWGamerES",
+      url: "https://wowgameres.com/",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://wowgameres.com/images/WOWGamerES_Logo_white.webp",
+      },
+    },
+    {
+      "@type": "WebSite",
+      name: "WOWGamerES",
+      url: "https://wowgameres.com/",
+      inLanguage: "es",
+      description,
+    },
+  ],
+};
 ---
 
 <BaseLayout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(homeSchemaJSON)} />
   <main>
     <div class="hero-top-wrapper">
       <div class="hero-background">
@@ -208,7 +231,8 @@ const description =
           height={1080}
           format="avif"
           quality="mid"
-          loading="eager"
+          loading="lazy"
+          decoding="async"
           class="hero-img-asset hero-bg-forever"
         />
       </div>
@@ -234,9 +258,9 @@ const description =
 
         <!-- Modo Forever: Contenido Hero -->
         <div class="hero-content hero-mode-forever">
-          <h1 class="gradient-title forever-gradient-title">
+          <p class="gradient-title forever-gradient-title" role="heading" aria-level="1">
             Guías de Profesiones<br />WoW Forever
-          </h1>
+          </p>
           <p class="hero-description">
             Bienvenido a tu hogar permanente en <strong>World of Warcraft: Forever</strong>.
             Aprende a subir de nivel tus profesiones clásicas del 1 al 300 con
@@ -389,7 +413,7 @@ const description =
   <!-- Sección Cinemática Informativa (Minimalista) -->
   <section class="cinematic-info-section">
     <div class="cinematic-bg">
-      <Image src={heroImage} alt="Cinematic Background" class="bg-img" />
+      <Image src={heroImage} alt="Cinematic Background" loading="lazy" decoding="async" class="bg-img" />
       <div class="cinematic-overlay"></div>
     </div>
     <div class="cinematic-container">
@@ -1133,7 +1157,8 @@ const description =
       padding: 140px 40px 80px;
       margin-top: 0 !important;
     }
-    .hero-section h1 {
+    .hero-section h1,
+    .hero-section .gradient-title {
       font-size: 2.8rem;
     }
     .expansions-section-overlap {
