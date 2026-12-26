@@ -259,14 +259,65 @@
   "tww": {
     "expansionName": "The War Within",
     "professionName": "Pesca",
-    "maxLevel": 100,
-    "description": "Pesca en las profundidades de Khaz Algar y participa en los eventos costeros.",
+    "maxLevel": 300,
+    "seoTitle": "Guía Pesca WoW The War Within 1-300 | Zonas y Derbi",
+    "seoDescription": "Sube Pesca 1-300 en WoW The War Within: zonas de Khaz Algar, bancos de peces en Santificación y Azj-Kahet, Derbi de Pesca de Santificación y mejoras de sedal.",
+    "description": "Guía completa de Pesca de The War Within (1-300) en Khaz Algar. Mejores zonas por tramo, bancos de peces en Santificación y Azj-Kahet, Derbi de Pesca semanal y mejoras de equipo.",
+    "trainer": {
+      "name": "Instructor de Pesca de Khaz Algar",
+      "location": "Dornogal (Isla de Dorn)",
+      "notes": "Pesca en Khaz Algar llega hasta nivel 300 y cuenta con el evento semanal del Derbi de Pesca de Santificación los sábados."
+    },
+    "tips": [
+      "Pesca siempre en bancos de peces cuando quieras combinar subida rápida con materiales de valor para Cocina y Alquimia.",
+      "No te pierdas el Derbi de Pesca de Santificación los sábados para conseguir monedas, recompensas y mejoras útiles de pesca.",
+      "Equipa una caña de pescar y señuelos o mejoras de sedal de Khaz Algar para reducir los fallos y mejorar la captura de peces raros.",
+      "Combina Pesca con Cocina para abastecer tus propias comidas y festines de banda en Khaz Algar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuál es el nivel máximo de Pesca en The War Within?",
+        "answer": "Pesca de Khaz Algar alcanza el nivel 300, a diferencia de las profesiones principales que llegan hasta 100."
+      },
+      {
+        "question": "¿Dónde se aprende Pesca de Khaz Algar?",
+        "answer": "Hablando con el instructor de Pesca en Dornogal (Isla de Dorn), donde también encontrarás suministros básicos."
+      },
+      {
+        "question": "¿Qué es el Derbi de Pesca de Santificación?",
+        "answer": "Es el evento semanal de pesca que se celebra los sábados en Santificación (Hallowfall) y ofrece recompensas exclusivas para pescadores."
+      },
+      {
+        "question": "¿Qué zona es mejor para los últimos niveles de Pesca en TWW?",
+        "answer": "Santificación y las aguas profundas de Azj-Kahet son ideales para completar los niveles altos y buscar peces raros."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 100: Khaz Algar</div>Concéntrate en las zonas de Santificación (Hallowfall)."
+        "description": "<div class=\"step-title\">Pesca 1 – 75: Isla de Dorn</div>Comienza en las aguas costeras y estanques interiores de la <strong>Isla de Dorn</strong> para subir los primeros niveles cómodamente cerca de Dornogal.",
+        "routeImage": "/images/routes/generic_fishing_route.webp"
+      },
+      {
+        "min": 75,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 75 – 150: Cavernas Resonantes</div>Explora los lagos y canales de las <strong>Cavernas Resonantes</strong> centrándote en bancos de peces para mejorar el valor de cada captura."
+      },
+      {
+        "min": 150,
+        "max": 225,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 150 – 225: Santificación (Hallowfall) y Derbi semanal</div>Pesca en los ríos y costas de <strong>Santificación (Hallowfall)</strong>. Si coincide en sábado, participa en el <strong>Derbi de Pesca de Santificación</strong> para obtener recompensas y mejoras de sedal.",
+        "routeImage": "/images/routes/generic_fishing_route.webp"
+      },
+      {
+        "min": 225,
+        "max": 300,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 225 – 300: Aguas profundas de Azj-Kahet</div>Remata hasta nivel 300 en las aguas profundas de <strong>Azj-Kahet</strong>, buscando bancos poco comunes y peces raros con gran demanda en subasta."
       }
     ]
   },

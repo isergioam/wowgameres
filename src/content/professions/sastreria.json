@@ -645,7 +645,38 @@
     "expansionName": "The War Within",
     "professionName": "Sastrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Sastrería (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Sastrería WoW The War Within 1-100 | Materiales",
+    "seoDescription": "Guía de Sastrería 1-100 en WoW The War Within (Khaz Algar): rollos de Tejetela, desenmarañar tela, equipo azul, bolsas y Pedidos de Clientes hasta nivel 100.",
+    "description": "Guía completa de nivelación de Sastrería (1-100) en The War Within (Khaz Algar). Rollos de Tejetela, desenmarañar tela, equipamiento de tela, bolsas y pedidos épicos hasta nivel 100.",
+    "trainer": {
+      "name": "Instructor de Sastrería de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Invierte pronto en la rama que aumenta la obtención de Tejetela de enemigos humanoides y combina con Encantamiento para aprovechar las piezas sobrantes."
+    },
+    "tips": [
+      "Desbloquea la especialización de recolección de tela lo antes posible si haces mazmorras o farmeos de humanoides en Khaz Algar.",
+      "Activa el filtro de 'Bonus de primera fabricación' al llegar a nivel 25 para exprimir las recetas del instructor.",
+      "Desencanta las piezas azules y verdes que fabriques (si tienes Encantamiento) para recuperar Polvo de tormenta y Fragmentos resplandecientes.",
+      "Revisa diariamente los Pedidos de Clientes NPC en Dornogal para completar los últimos niveles sin arruinarte."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Sastrería de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Sastrería de Khaz Algar."
+      },
+      {
+        "question": "¿Qué tela principal se utiliza en Sastrería de Khaz Algar?",
+        "answer": "La tela base de The War Within es la Tejetela, que se transforma en rollos y bobinas de tejehilo para fabricar equipo y bolsas."
+      },
+      {
+        "question": "¿Con qué profesión combina mejor Sastrería en TWW?",
+        "answer": "Encantamiento es la pareja ideal porque te permite desencantar las piezas de tela que fabricas subiendo nivel."
+      },
+      {
+        "question": "¿Cómo subir Sastrería del 75 al 100 en The War Within?",
+        "answer": "Completando fabricaciones épicas con Chispa de presagios mediante Pedidos Públicos o Pedidos de Clientes NPC."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -654,24 +685,30 @@
           "Tejetela": 100,
           "Bobina de tejehilo": 50
         },
-        "description": "<strong>Sastrería 1 – 25</strong><br>Rollos y vendas de Khaz Algar."
+        "description": "<strong>Sastrería 1 – 25: Rollos de Tejetela y desenmarañar</strong><br>Aprende Sastrería en Dornogal y convierte <strong>Tejetela</strong> en rollos y bobinas de tejehilo. Al llegar a nivel 25 desbloqueas tu primera Especialización."
       },
       {
         "min": 25,
-        "max": 60,
+        "max": 55,
         "mats": {
           "Tejetela": 200,
           "Bobina de tejehilo": 100
         },
-        "description": "<strong>Sastrería 25 – 60</strong><br>Equipamiento de tela azul (Calidad rara)."
+        "description": "<strong>Sastrería 25 – 55: Equipamiento azul y primeras fabricaciones</strong><br>Activa el filtro de <em>Bonus de primera fabricación</em> y elabora piezas de tela raras (azules) para sumar puntos de conocimiento y habilidad."
       },
       {
-        "min": 60,
+        "min": 55,
+        "max": 75,
+        "mats": {},
+        "description": "<strong>Sastrería 55 – 75: Bolsas y Pedidos de Clientes NPC</strong><br>Aprovecha recetas de bolsas, hilos mágicos y los Pedidos de Clientes NPC de Dornogal para avanzar de forma económica antes del tramo épico."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {
           "Chispa de presagios": 5
         },
-        "description": "<strong>Sastrería 60 – 100</strong><br>Fabricaciones de Chispa y sistemas de pedidos."
+        "description": "<strong>Sastrería 75 – 100: Equipo épico con Chispa</strong><br>Remata hasta nivel 100 fabricando piezas épicas de tela con <strong>Chispa de presagios</strong> mediante Pedidos Públicos o Pedidos de Clientes NPC."
       }
     ]
   },

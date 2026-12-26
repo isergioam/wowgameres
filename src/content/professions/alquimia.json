@@ -981,7 +981,38 @@
     "expansionName": "The War Within",
     "professionName": "Alquimia",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Alquimia (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Alquimia WoW The War Within 1-100 | Materiales",
+    "seoDescription": "Sube Alquimia 1-100 en WoW The War Within (Khaz Algar): pociones algarianas, Experimentación salvaje/meticulosa, lista de hierbas y frascos hasta nivel 100.",
+    "description": "Guía completa de nivelación de Alquimia (1-100) en The War Within (Khaz Algar). Pociones algarianas, Experimentación salvaje y meticulosa, lista de materiales y frascos de nivel máximo.",
+    "trainer": {
+      "name": "Instructor de Alquimia de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Compra el Vial dorado directamente al vendedor de suministros de alquimia junto al instructor. Las especializaciones se desbloquean a nivel 25."
+    },
+    "tips": [
+      "No compres Vial dorado en la casa de subastas: cómpralo al vendedor de suministros junto al instructor en Dornogal.",
+      "Combina Experimentación salvaje y meticulosa para descubrir nuevas recetas de Khaz Algar y sumar puntos extra de conocimiento.",
+      "Al llegar a nivel 25 elige tu primera Especialización (Pociones, Frascos o Taumaturgia) según el contenido que hagas o el oro que busques.",
+      "Empareja Alquimia con Herboristería para farmear tu propia Micoflor, Flor de la bendición y Lanza de Arathor."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Alquimia de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Alquimia de Khaz Algar."
+      },
+      {
+        "question": "¿Cómo se descubren las recetas de Alquimia en Khaz Algar?",
+        "answer": "Mediante Experimentación salvaje y meticulosa usando hierbas de Khaz Algar como Micoflor, Flor de la bendición, Orbínida y Cebo mortal."
+      },
+      {
+        "question": "¿Qué nivel se necesita para desbloquear Especializaciones en TWW?",
+        "answer": "Las especializaciones de Alquimia se desbloquean al alcanzar nivel 25 de profesión en Khaz Algar."
+      },
+      {
+        "question": "¿Cómo subir Alquimia del 60 al 100 en The War Within?",
+        "answer": "Elaborando frascos de alto nivel como Frasco de maestría templada junto con Loto anulador, Residuo de línea ley, Flor de la bendición y Lanza de Arathor."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -990,7 +1021,7 @@
           "Micoflor": 60,
           "Vial dorado": 50
         },
-        "description": "<strong>Alquimia 1 – 10</strong><br><span class=\"recipe-name\">10x Poción de sanación algariana &rarr;</span> 60 Micoflor, 50 Vial dorado."
+        "description": "<strong>Alquimia 1 – 10: Pociones iniciales</strong><br><span class=\"recipe-name\">10x Poción de sanación algariana &rarr;</span> 60 Micoflor, 50 Vial dorado. Compra los viales directamente al vendedor en Dornogal."
       },
       {
         "min": 10,
@@ -1002,7 +1033,7 @@
           "Orbínida": 20,
           "Cebo mortal": 20
         },
-        "description": "<strong>Alquimia 10 – 21</strong><br>Experimentación salvaje con diferentes hierbas."
+        "description": "<strong>Alquimia 10 – 21: Experimentación salvaje</strong><br>Realiza <strong>Experimentación salvaje</strong> con diferentes hierbas de Khaz Algar para empezar a descubrir fórmulas y avanzar rápidamente."
       },
       {
         "min": 21,
@@ -1013,7 +1044,7 @@
           "Lanza de Arathor": 6,
           "Vial dorado": 15
         },
-        "description": "<strong>Alquimia 21 – 25</strong><br>Fabrica para conseguir el bonus de primera fabricación."
+        "description": "<strong>Alquimia 21 – 25: Bonus de primera fabricación</strong><br>Activa el filtro de <em>Bonus de primera fabricación</em> y elabora una unidad de cada nueva receta para sumar puntos de habilidad y conocimiento antes de desbloquear tu especialización a nivel 25."
       },
       {
         "min": 25,
@@ -1022,13 +1053,13 @@
           "Micoflor": 20,
           "Lanza de Arathor": 10
         },
-        "description": "<strong>Alquimia 25 – 30</strong><br><span class=\"recipe-name\">Polvo de pétalo &rarr;</span> 20 Micoflor, 10 Lanza de Arathor."
+        "description": "<strong>Alquimia 25 – 30: Polvo de pétalo</strong><br><span class=\"recipe-name\">Polvo de pétalo &rarr;</span> 20 Micoflor, 10 Lanza de Arathor. Te ayudará a alcanzar el umbral para experimentar con más calma."
       },
       {
         "min": 30,
         "max": 60,
         "mats": {},
-        "description": "<strong>Alquimia 30 – 60</strong><br>Continúa con Experimentación salvaje o meticulosa."
+        "description": "<strong>Alquimia 30 – 60: Experimentación avanzada</strong><br>Continúa combinando <strong>Experimentación salvaje</strong> y <strong>Experimentación meticulosa</strong> para desbloquear tus frascos y pociones principales sin malgastar reactivos caros."
       },
       {
         "min": 60,
@@ -1039,7 +1070,7 @@
           "Flor de la bendición": 540,
           "Lanza de Arathor": 540
         },
-        "description": "<strong>Alquimia 60 – 100</strong><br>Frasco de maestría templada o similar."
+        "description": "<strong>Alquimia 60 – 100: Frascos de nivel máximo</strong><br>Completa los últimos niveles fabricando <strong>Frasco de maestría templada</strong> (o los frascos equivalentes de tu especialización) y aprovecha los Pedidos de Clientes NPC cuando estén disponibles."
       }
     ]
   },

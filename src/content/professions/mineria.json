@@ -267,21 +267,66 @@
     "expansionName": "The War Within",
     "professionName": "Minería",
     "maxLevel": 100,
-    "description": "Minería en las profundidades de Khaz Algar.",
+    "seoTitle": "Guía Minería WoW The War Within 1-100 | Rutas y Menas",
+    "seoDescription": "Sube Minería 1-100 en WoW The War Within (Khaz Algar): rutas de Bismuto, Aqirita y Mena de colmilloférreo en Isla de Dorn, Cavernas Resonantes y Azj-Kahet.",
+    "description": "Guía completa de Minería de The War Within (1-100) en Khaz Algar. Rutas de farmeo por zona, menas principales (Bismuto, Aqirita y Mena de colmilloférreo), vetas sobrecargadas y especializaciones.",
+    "trainer": {
+      "name": "Instructor de Minería de Khaz Algar",
+      "location": "Dornogal (Plaza de la Forja, Isla de Dorn)",
+      "notes": "En Khaz Algar existen 3 menas principales: Bismuto (Isla de Dorn y Cavernas Resonantes), Aqirita (zonas subterráneas y Azj-Kahet) y Mena de colmilloférreo (zonas boscosas y Santificación)."
+    },
+    "tips": [
+      "Desbloquea cuanto antes la rama de especialización que te permite picar menas sin desmontar de tu montura voladora.",
+      "Prioriza Destreza (Deftness) al principio para picar más rápido y reducir interrupciones de enemigos cercanos.",
+      "Aprovecha la habilidad Sobrecargar depósito en vetas especiales para obtener recursos extra y reducir su reutilización picando depósitos comunes.",
+      "Empareja Minería con Herrería, Joyería o Ingeniería para abastecerte de Bismuto, Aqirita y Mena de colmilloférreo sin gastar oro en subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Minería de The War Within?",
+        "answer": "Puedes aprender Minería de Khaz Algar hablando con el instructor de Minería en Dornogal (Plaza de la Forja), en la Isla de Dorn."
+      },
+      {
+        "question": "¿Qué menas principales hay en Khaz Algar?",
+        "answer": "Las tres menas principales de The War Within son Bismuto, Aqirita y Mena de colmilloférreo, cada una disponible en varias calidades."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para empezar a subir Minería en TWW?",
+        "answer": "La Isla de Dorn es ideal para los primeros niveles gracias a la alta densidad de depósitos de Bismuto y su terreno abierto para volar."
+      },
+      {
+        "question": "¿Con qué profesión conviene combinar Minería en The War Within?",
+        "answer": "Herrería, Joyería e Ingeniería son las mejores parejas, ya que consumen grandes cantidades de Bismuto, Aqirita y Mena de colmilloférreo."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 35,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 1 – 35: Isla de Dorn (Bismuto)</div>Aprende Minería de Khaz Algar en Dornogal y recorre las rutas circulares de la <strong>Isla de Dorn</strong> picando depósitos de <strong>Bismuto</strong>. Es la zona más cómoda para empezar por su visibilidad y gran densidad de nodos.",
+        "routeImage": "/images/routes/tww_dorn.webp"
+      },
+      {
+        "min": 35,
         "max": 60,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 60: Isla de Dorn</div>Mina Bismuto rápidamente.",
+        "description": "<div class=\"step-title\">Minería 35 – 60: Cavernas Resonantes y Santificación</div>Continúa subiendo entre las <strong>Cavernas Resonantes</strong> y <strong>Santificación</strong> para combinar <strong>Bismuto</strong> con depósitos de <strong>Mena de colmilloférreo</strong> en laderas y zonas boscosas.",
         "routeImage": "/images/routes/tww_dorn.webp"
       },
       {
         "min": 60,
+        "max": 80,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 60 – 80: Azj-Kahet (Aqirita y vetas enriquecidas)</div>Desplázate a <strong>Azj-Kahet</strong> para farmear <strong>Aqirita</strong> y vetas ricas o con modificadores especiales, que ofrecen mayor probabilidad de subir punto y mejores materiales.",
+        "routeImage": "/images/routes/tww_mining_deep.webp"
+      },
+      {
+        "min": 80,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 60 – 100: Azj-Kahet</div>Busca Hierrogarra y Aqirita.",
-        "routeImage": "/images/routes/tww_mining_deep.png"
+        "description": "<div class=\"step-title\">Minería 80 – 100: Especializaciones y Sobrecargar depósitos</div>Remata hasta nivel 100 encadenando depósitos especiales con <strong>Sobrecargar depósito</strong>, completando los Puntos de Conocimiento semanales y mejorando tu equipo de minero (pico, casco y mochila de profesión).",
+        "routeImage": "/images/routes/tww_mining_deep.webp"
       }
     ]
   },

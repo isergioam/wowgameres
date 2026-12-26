@@ -245,14 +245,64 @@
     "expansionName": "The War Within",
     "professionName": "Herboristería",
     "maxLevel": 100,
-    "description": "Recolección en las profundidades de Khaz Algar.",
+    "seoTitle": "Guía Herboristería WoW The War Within 1-100 | Rutas",
+    "seoDescription": "Guía de Herboristería 1-100 en WoW The War Within: rutas de Micoflor, Flor de la bendición, Lanza de Arathor, Orbínida y Cebo mortal en todo Khaz Algar.",
+    "description": "Guía completa de Herboristería de The War Within (1-100) en Khaz Algar. Mejores zonas para farmear Micoflor, Flor de la bendición, Orbínida, Lanza de Arathor, Cebo mortal y Loto anulador.",
+    "trainer": {
+      "name": "Instructor de Herboristería de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Aprende Herboristería de Khaz Algar en Dornogal y prioriza la rama Botánica para recolectar sin desmontar de tu montura voladora."
+    },
+    "tips": [
+      "Invierte pronto en la especialización Botánica para recoger hierbas sin desmontar de tu montura y ganar mucha velocidad de farmeo.",
+      "Prioriza Micoflor y Flor de la bendición en Isla de Dorn durante tus primeros 35 puntos antes de saltar a las zonas subterráneas.",
+      "Usa Sobrecargar hierbas en nodos especiales para obtener reactivos extra y acelera su enfriamiento recogiendo plantas normales.",
+      "Combina Herboristería con Alquimia o Inscripción para ahorrar una gran cantidad de oro en frascos, pociones y tintas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Herboristería de The War Within?",
+        "answer": "Con el instructor de Herboristería de Khaz Algar situado en el Distrito de Artesanos de Dornogal (Isla de Dorn)."
+      },
+      {
+        "question": "¿Qué hierbas se recolectan en Khaz Algar?",
+        "answer": "Las principales son Micoflor, Flor de la bendición, Orbínida, Lanza de Arathor y Cebo mortal, además del raro Loto anulador."
+      },
+      {
+        "question": "¿Cómo recoger plantas sin desmontar en The War Within?",
+        "answer": "Invirtiendo puntos de conocimiento en la especialización Botánica dentro del árbol de talentos de Herboristería de Khaz Algar."
+      },
+      {
+        "question": "¿Dónde encontrar Cebo mortal y Loto anulador?",
+        "answer": "En las zonas más profundas de Khaz Algar, especialmente Azj-Kahet, combinando la recolección con Percepción y Fineza."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 35,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 1 – 35: Isla de Dorn</div>Recorre las praderas y costas de la <strong>Isla de Dorn</strong> recolectando <strong>Micoflor</strong> y <strong>Flor de la bendición</strong>. Son nodos abundantes que te permiten despegar rápidamente mientras desbloqueas tus primeros puntos de conocimiento.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
+      },
+      {
+        "min": 35,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 35 – 60: Cavernas Resonantes</div>Baja a las <strong>Cavernas Resonantes</strong> para sumar <strong>Orbínida</strong> y <strong>Micoflor</strong> en cavernas húmedas y rutas alrededor de los lagos subterráneos."
+      },
+      {
+        "min": 60,
+        "max": 80,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 60 – 80: Santificación</div>En <strong>Santificación</strong> abunda <strong>Lanza de Arathor</strong> junto a <strong>Flor de la bendición</strong>, ambas muy demandadas para frascos de Alquimia."
+      },
+      {
+        "min": 80,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 100: Khaz Algar</div>Recolecta <strong>Musgo de micelio y Loto de las profundidades</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 80 – 100: Azj-Kahet y Sobrecargar hierbas</div>Completa el tramo final en <strong>Azj-Kahet</strong> recolectando <strong>Cebo mortal</strong> y buscando el raro <strong>Loto anulador</strong>. Aprovecha la habilidad <strong>Sobrecargar hierbas</strong> en nodos especiales para conseguir motas y hierbas adicionales.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
       }
     ]
   },

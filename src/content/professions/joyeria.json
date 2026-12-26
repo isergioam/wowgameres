@@ -583,7 +583,38 @@
     "expansionName": "The War Within",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Joyería (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Joyería WoW The War Within 1-100 | Prospección",
+    "seoDescription": "Guía de Joyería 1-100 en WoW The War Within (Khaz Algar): prospección de Bismuto y Aqirita, tallado de gemas algarianas, anillos, collares y pedidos a 100.",
+    "description": "Guía completa de nivelación de Joyería (1-100) en The War Within (Khaz Algar). Prospección de Bismuto y Aqirita, tallado de gemas, joyería rara/épica y Pedidos de Clientes.",
+    "trainer": {
+      "name": "Instructor de Joyería de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Decide en nivel 25 si prefieres especializarte en tallado de gemas algarianas o en anillos y collares de alta calidad."
+    },
+    "tips": [
+      "Prospecta Bismuto y Aqirita si están baratos en subasta para obtener tus propias gemas y abaratar los primeros niveles.",
+      "Activa el filtro de 'Bonus de primera fabricación' en cada nueva talla de gema antes de repetir una receta.",
+      "Usa Concentración para vender gemas de rango máximo cuando los márgenes de subasta sean favorables.",
+      "Empareja Joyería con Minería para prospectar menas farmeadas por ti mismo en Khaz Algar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Joyería de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Joyería de Khaz Algar."
+      },
+      {
+        "question": "¿Qué menas se prospectan en Khaz Algar?",
+        "answer": "Principalmente Bismuto y Aqirita (junto con Mena de colmilloférreo según las gemas que busques)."
+      },
+      {
+        "question": "¿En qué conviene especializarse primero en Joyería de TWW?",
+        "answer": "Depende de tu objetivo: tallado de gemas para vender en subasta de forma constante o anillos/collares épicos para pedidos."
+      },
+      {
+        "question": "¿Cómo subir Joyería del 70 al 100?",
+        "answer": "Mediante anillos, collares y engarces épicos con Chispa de presagios a través de Pedidos Públicos o de Clientes NPC."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -591,7 +622,7 @@
         "mats": {
           "Bismuto": 75
         },
-        "description": "<strong>Joyería 1 – 15</strong><br>Prospección de materiales de TWW."
+        "description": "<strong>Joyería 1 – 15: Prospección inicial</strong><br>Aprende Joyería en Dornogal y prospecta <strong>Bismuto</strong> para obtener tus primeras gemas y polvo de gemas de Khaz Algar."
       },
       {
         "min": 15,
@@ -599,7 +630,7 @@
         "mats": {
           "Gemas comunes": 50
         },
-        "description": "<strong>Joyería 15 – 40</strong><br>Tallas de gemas de TWW."
+        "description": "<strong>Joyería 15 – 40: Tallas de gemas y primeras fabricaciones</strong><br>Activa el filtro <em>Bonus de primera fabricación</em> y talla gemas algarianas comunes. Al nivel 25 desbloqueas tu primera Especialización."
       },
       {
         "min": 40,
@@ -607,7 +638,7 @@
         "mats": {
           "Gemas raras": 30
         },
-        "description": "<strong>Joyería 40 – 70</strong><br>Joyas de alta calidad."
+        "description": "<strong>Joyería 40 – 70: Joyería de alta calidad y reactivos</strong><br>Pasa a elaborar joyas raras, reactivos opcionales y tallas avanzadas de mayor demanda en la casa de subastas."
       },
       {
         "min": 70,
@@ -616,7 +647,7 @@
           "Chispa de presagios": 5,
           "Gemas raras": 50
         },
-        "description": "<strong>Joyería 70 – 100</strong><br>Equipamiento épico con Chispa de presagios."
+        "description": "<strong>Joyería 70 – 100: Anillos y collares épicos</strong><br>Completa los últimos 30 niveles con joyería épica que requiere <strong>Chispa de presagios</strong> mediante Pedidos Públicos o Pedidos de Clientes NPC."
       }
     ]
   },

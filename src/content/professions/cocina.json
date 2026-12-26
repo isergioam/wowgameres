@@ -284,15 +284,68 @@
     "expansionName": "The War Within",
     "professionName": "Cocina",
     "maxLevel": 100,
-    "description": "Cocina gourmet para las profundidades de Khaz Algar.",
+    "seoTitle": "Guía Cocina WoW The War Within 1-100 | Ruta y Festines",
+    "seoDescription": "Guía de Cocina 1-100 en WoW The War Within (Khaz Algar): cómo desbloquear recetas por combinación de ingredientes, subida económica y mejores festines.",
+    "description": "Guía completa de Cocina de The War Within (1-100) en Khaz Algar. Recetas iniciales de vendedor, descubrimiento culinario de platos de estadísticas y mejores festines como el Estofado de todo.",
+    "trainer": {
+      "name": "Instructor de Cocina de Khaz Algar",
+      "location": "Dornogal (Posada y Distrito de Artesanos)",
+      "notes": "En The War Within las recetas avanzadas de cocina se aprenden combinando ingredientes básicos mediante las recetas del instructor y descubrimientos culinarios."
+    },
+    "tips": [
+      "Compra las especias y reactivos básicos directamente al vendedor de cocina de Dornogal para evitar pagar de más en la casa de subastas.",
+      "Guarda las carnes, peces y verduras que obtengas subiendo nivel en Khaz Algar para reducir casi a cero el gasto de subida.",
+      "A partir de nivel 50 prioriza recetas de estadísticas secundarias y comidas de grupo que también puedas vender en subasta.",
+      "Para contenido de banda y míticas+, el Estofado de todo es una de las opciones estrella de Cocina de Khaz Algar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Cocina de The War Within?",
+        "answer": "En Dornogal (Isla de Dorn), cerca de la posada y el Distrito de Artesanos, junto al vendedor de suministros de cocina."
+      },
+      {
+        "question": "¿Cómo se aprenden las recetas avanzadas de Cocina en Khaz Algar?",
+        "answer": "A través del instructor para la base y combinando ingredientes locales de Khaz Algar mediante el sistema de descubrimiento culinario."
+      },
+      {
+        "question": "¿Cuál es la comida destacada de Cocina en The War Within?",
+        "answer": "El Estofado de todo destaca como uno de los platos principales para contenido de nivel máximo y grupos de banda."
+      },
+      {
+        "question": "¿Conviene subir Cocina junto a Pesca en Khaz Algar?",
+        "answer": "Sí, subir Pesca a la par te permite abastecerte de peces locales para preparar comidas y festines sin depender de los precios de subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 25,
         "mats": {
-          "Carne": 100
+          "Carne": 30
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 100: Khaz Algar</div>El <b>Estofado de todo</b> es el plato estrella del contenido final actual."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Preparaciones básicas en Dornogal</div>Compra especias y suministros básicos en el vendedor junto al instructor de Dornogal y cocina tus primeras raciones sencillas aprovechando carne y restos de farmeo de Isla de Dorn."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Descubrimiento de platos de Khaz Algar</div>Combina carnes, pescados y verduras locales para desbloquear nuevas recetas culinarias de Khaz Algar y aprovechar los puntos de subida que otorgan los platos intermedios."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Comidas de estadísticas y raciones abundantes</div>Pasa a elaborar comidas que potencien estadísticas secundarias o supervivencia: te servirán tanto para tu progreso en mazmorras como para vender en subasta y recuperar parte del oro."
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 75 – 100: Platos finales y Estofado de todo</div>Completa los últimos 25 puntos cocinando platos avanzados y festines de banda. El <strong>Estofado de todo</strong> es el plato estrella del contenido final de Khaz Algar."
       }
     ]
   },

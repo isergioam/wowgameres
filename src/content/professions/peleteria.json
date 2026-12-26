@@ -1007,7 +1007,38 @@
     "expansionName": "The War Within",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Peletería (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Peletería WoW The War Within 1-100 | Materiales",
+    "seoDescription": "Sube Peletería 1-100 en WoW The War Within: lista de Cuero cargado de tormenta y Quitina penumbrosa, equipo raro, primeras fabricaciones y pedidos hasta 100.",
+    "description": "Guía completa de nivelación de Peletería (1-100) en The War Within (Khaz Algar). Lista de materiales con Cuero cargado de tormenta y Quitina penumbrosa, armaduras raras y pedidos épicos.",
+    "trainer": {
+      "name": "Instructor de Peletería de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Peletería de Khaz Algar combina Cuero cargado de tormenta (de bestias) con Quitina penumbrosa (de arácnidos y nerubianos)."
+    },
+    "tips": [
+      "Activa el filtro de 'Bonus de primera fabricación' para recorrer todas las recetas de cuero y malla del instructor con el mínimo gasto.",
+      "Revisa cada día los Pedidos de Clientes NPC en Dornogal: aportan puntos de habilidad y conocimiento sin gastar todo tu oro.",
+      "En nivel 25 elige entre especializarte en armaduras de cuero, de malla o en reactivos/parches según tu personaje.",
+      "Combina Peletería con Desuello para conseguir tu propio Cuero cargado de tormenta y Quitina penumbrosa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Peletería de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Peletería de Khaz Algar."
+      },
+      {
+        "question": "¿Qué materiales base se necesitan para Peletería en Khaz Algar?",
+        "answer": "Principalmente Cuero cargado de tormenta y Quitina penumbrosa, complementados con pieles y reactivos raros en los últimos niveles."
+      },
+      {
+        "question": "¿Cómo subir Peletería del 75 al 100 en The War Within?",
+        "answer": "Fabricando piezas épicas de cuero o malla con Chispa de presagios mediante Pedidos Públicos o Pedidos de Clientes NPC."
+      },
+      {
+        "question": "¿Con qué profesión es mejor combinar Peletería en TWW?",
+        "answer": "Desuello es la pareja natural para farmear ambos materiales base en Isla de Dorn, Santificación y Azj-Kahet."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -1016,25 +1047,33 @@
           "Cuero cargado de tormenta": 100,
           "Quitina penumbrosa": 50
         },
-        "description": "<strong>Peletería 1 – 25</strong><br>Refuerzos y parches de Khaz Algar."
+        "description": "<strong>Peletería 1 – 25: Refuerzos y parches iniciales</strong><br>Elabora refuerzos y piezas iniciales con <strong>Cuero cargado de tormenta</strong> y <strong>Quitina penumbrosa</strong> hasta desbloquear tus Especializaciones a nivel 25."
       },
       {
         "min": 25,
-        "max": 60,
+        "max": 55,
         "mats": {
           "Cuero cargado de tormenta": 200,
           "Plumaje incomparable": 20
         },
-        "description": "<strong>Peletería 25 – 60</strong><br>Equipamiento de cuero y malla azul."
+        "description": "<strong>Peletería 25 – 55: Primeras fabricaciones de cuero y malla</strong><br>Activa el filtro de <em>Bonus de primera fabricación</em> y crea piezas azules de cuero y malla para aprovechar cada punto de conocimiento y habilidad."
       },
       {
-        "min": 60,
+        "min": 55,
+        "max": 75,
+        "mats": {
+          "Pellejo de cristal imbuido": 10
+        },
+        "description": "<strong>Peletería 55 – 75: Equipo raro y parches de armadura</strong><br>Avanza elaborando parches de armadura y equipo raro de mayor nivel, apoyándote en los Pedidos de Clientes NPC para ahorrar materiales."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {
           "Chispa de presagios": 5,
-          "Pellejo de cristal imbuido": 20
+          "Pellejo de cristal imbuido": 10
         },
-        "description": "<strong>Peletería 60 – 100</strong><br>Fabricación épica y sistemas de pedidos."
+        "description": "<strong>Peletería 75 – 100: Armaduras épicas y Pedidos</strong><br>Completa hasta nivel 100 fabricando piezas épicas de cuero o malla con <strong>Chispa de presagios</strong> mediante Pedidos Públicos o de Clientes NPC."
       }
     ]
   },

@@ -1064,7 +1064,38 @@
     "expansionName": "The War Within",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Herrería (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Herrería WoW The War Within 1-100 | Materiales",
+    "seoDescription": "Guía de Herrería 1-100 en WoW The War Within: lista completa de Bismuto, Aqirita y Mena de colmilloférreo, primeras fabricaciones y pedidos hasta nivel 100.",
+    "description": "Guía completa de nivelación de Herrería (1-100) en The War Within (Khaz Algar). Lista de materiales con Bismuto, Aqirita y Mena de colmilloférreo, progresión de armaduras y pedidos épicos.",
+    "trainer": {
+      "name": "Instructor de Herrería de Khaz Algar",
+      "location": "Dornogal (Plaza de la Forja, Isla de Dorn)",
+      "notes": "Desbloquea tu primera Especialización a nivel 25 y revisa diariamente los Pedidos de Clientes NPC para ahorrar materiales en el tramo final."
+    },
+    "tips": [
+      "Activa el filtro de 'Bonus de primera fabricación' mientras subes con piezas de combatiente forjado para ganar conocimiento gratis.",
+      "Revisa cada día los Pedidos de Clientes NPC (Patron Orders) en la mesa de forja: suelen aportar parte de los materiales y otorgan puntos fáciles.",
+      "Reserva tus Chispas de presagios y usa Concentración cuando quieras asegurar calidad máxima en armas o piezas de placas.",
+      "Empareja Herrería con Minería para extraer tu propio Bismuto, Aqirita y Mena de colmilloférreo y reducir mucho el gasto."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Herrería de The War Within?",
+        "answer": "En la Plaza de la Forja de Dornogal (Isla de Dorn), hablando con el instructor de Herrería de Khaz Algar."
+      },
+      {
+        "question": "¿Qué mineral se necesita más para subir Herrería en Khaz Algar?",
+        "answer": "El Bismuto es la base principal en casi todos los tramos, complementado con Aqirita y Mena de colmilloférreo en los niveles medios y altos."
+      },
+      {
+        "question": "¿Cómo subir Herrería del 75 al 100 en The War Within?",
+        "answer": "A través de fabricaciones épicas con Chispa de presagios, Pedidos Públicos o Pedidos de Clientes NPC que aportan puntos hasta nivel 100."
+      },
+      {
+        "question": "¿A qué nivel se desbloquean las especializaciones de Herrería en TWW?",
+        "answer": "A partir de nivel 25 de habilidad en Herrería de Khaz Algar."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -1073,7 +1104,7 @@
           "Bismuto": 75,
           "Cristal refulgente": 30
         },
-        "description": "<strong>Herrería 1 – 15</strong><br><span class=\"recipe-name\">Guardabrazos de combatiente forjado &rarr;</span> 75 Bismuto, 30 Cristal refulgente."
+        "description": "<strong>Herrería 1 – 15: Guardabrazos iniciales</strong><br><span class=\"recipe-name\">Guardabrazos de combatiente forjado &rarr;</span> 75 Bismuto, 30 Cristal refulgente. Aprovecha también el bonus de primera fabricación de las recetas básicas del instructor."
       },
       {
         "min": 15,
@@ -1082,7 +1113,7 @@
           "Bismuto": 120,
           "Cristal refulgente": 45
         },
-        "description": "<strong>Herrería 15 – 30</strong><br><span class=\"recipe-name\">Botas de combatiente forjado &rarr;</span> 120 Bismuto, 45 Cristal refulgente."
+        "description": "<strong>Herrería 15 – 30: Botas de combatiente forjado</strong><br><span class=\"recipe-name\">Botas de combatiente forjado &rarr;</span> 120 Bismuto, 45 Cristal refulgente. Al llegar a nivel 25 desbloqueas las Especializaciones de Herrería."
       },
       {
         "min": 30,
@@ -1092,7 +1123,7 @@
           "Aqirita": 40,
           "Cristal refulgente": 60
         },
-        "description": "<strong>Herrería 30 – 50</strong><br><span class=\"recipe-name\">Coraza de combatiente forjado &rarr;</span> 200 Bismuto, 40 Aqirita, 60 Cristal refulgente."
+        "description": "<strong>Herrería 30 – 50: Coraza de combatiente forjado</strong><br><span class=\"recipe-name\">Coraza de combatiente forjado &rarr;</span> 200 Bismuto, 40 Aqirita, 60 Cristal refulgente. Alterna con cualquier receta nueva del instructor que conserve bonus de primera fabricación."
       },
       {
         "min": 50,
@@ -1102,7 +1133,7 @@
           "Mena de colmilloférreo": 50,
           "Cristal refulgente": 100
         },
-        "description": "<strong>Herrería 50 – 75</strong><br><span class=\"recipe-name\">Gran espada de acero de Arathor &rarr;</span> 250 Bismuto, 50 Mena de colmilloférreo, 100 Cristal refulgente."
+        "description": "<strong>Herrería 50 – 75: Armas de acero de Arathor</strong><br><span class=\"recipe-name\">Gran espada de acero de Arathor &rarr;</span> 250 Bismuto, 50 Mena de colmilloférreo, 100 Cristal refulgente. Aprovecha los Pedidos de Clientes NPC si están disponibles para ahorrar oro."
       },
       {
         "min": 75,
@@ -1113,7 +1144,7 @@
           "Aqirita": 100,
           "Chispa de presagios": 5
         },
-        "description": "<strong>Herrería 75 – 100</strong><br><span class=\"recipe-name\">Martillo de forja de presagios &rarr;</span> Equipamiento épico con Chispa de presagios o pedidos públicos."
+        "description": "<strong>Herrería 75 – 100: Equipo épico y Pedidos</strong><br><span class=\"recipe-name\">Martillo de forja de presagios &rarr;</span> Completa los últimos niveles con equipamiento épico usando <strong>Chispa de presagios</strong>, Pedidos Públicos o Pedidos de Clientes NPC."
       }
     ]
   },

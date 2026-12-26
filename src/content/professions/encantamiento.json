@@ -1019,7 +1019,38 @@
     "expansionName": "The War Within",
     "professionName": "Encantamiento",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Encantamiento (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Encantamiento WoW The War Within 1-100 | Ruta",
+    "seoDescription": "Sube Encantamiento 1-100 en WoW The War Within: lista de Polvo de tormenta, Fragmento resplandeciente y Cristal refulgente, encantamientos clave y ahorro de oro.",
+    "description": "Guía completa de nivelación de Encantamiento (1-100) en The War Within (Khaz Algar). Lista de materiales con Polvo de tormenta, Fragmento resplandeciente y Cristal refulgente, más consejos de desencantado y Concentración.",
+    "trainer": {
+      "name": "Instructor de Encantamiento de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Desencanta todo el equipo verde y azul que consigas en Khaz Algar y aprovecha la Concentración para rentabilizar encantamientos de rango máximo."
+    },
+    "tips": [
+      "Guarda el equipo poco común y raro de misiones y mazmorras de Khaz Algar para desencantarlo y ahorrar mucho oro en Polvo de tormenta.",
+      "Utiliza Concentración para fabricar encantamientos de rango máximo en subasta aunque todavía no tengas la rama al 100 %.",
+      "Combina Encantamiento con Sastrería para desencantar las piezas de tela que fabriques mientras subes de nivel.",
+      "Revisa los bonus de primera fabricación de encantamientos de anillos, botas y brazales antes de repetir recetas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Encantamiento de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), con el instructor de Encantamiento de Khaz Algar."
+      },
+      {
+        "question": "¿Qué material es el más usado para subir Encantamiento en TWW?",
+        "answer": "Polvo de tormenta se usa en casi todos los tramos, acompañado de Fragmento resplandeciente en niveles medios y Cristal refulgente en el tramo final."
+      },
+      {
+        "question": "¿Cómo abaratar la subida de Encantamiento del 65 al 100?",
+        "answer": "Desencantando piezas de mazmorras y bandas de Khaz Algar para conseguir Cristales refulgentes, y aprovechando los Pedidos de Clientes NPC."
+      },
+      {
+        "question": "¿Qué profesión hace mejor sinergia con Encantamiento en Khaz Algar?",
+        "answer": "Sastrería, ya que te permite crear piezas económicas de Tejetela y desencantarlas para recuperar polvo y fragmentos."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -1027,7 +1058,7 @@
         "mats": {
           "Polvo de tormenta": 50
         },
-        "description": "<strong>Encantamiento 1 – 10</strong><br><span class=\"recipe-name\">Encantar capa: Celeridad de gasterópodo &rarr;</span> 50 Polvo de tormenta."
+        "description": "<strong>Encantamiento 1 – 10: Capa inicial</strong><br><span class=\"recipe-name\">Encantar capa: Celeridad de gasterópodo &rarr;</span> 50 Polvo de tormenta. Usa vitelas del vendedor para poder vender los pergaminos en subasta."
       },
       {
         "min": 10,
@@ -1036,7 +1067,7 @@
           "Polvo de tormenta": 15,
           "Fragmento resplandeciente": 5
         },
-        "description": "<strong>Encantamiento 10 – 15</strong><br><span class=\"recipe-name\">Encantar brazales: Alma iluminada &rarr;</span> 15 Polvo de tormenta, 5 Fragmento resplandeciente."
+        "description": "<strong>Encantamiento 10 – 15: Brazales</strong><br><span class=\"recipe-name\">Encantar brazales: Alma iluminada &rarr;</span> 15 Polvo de tormenta, 5 Fragmento resplandeciente."
       },
       {
         "min": 15,
@@ -1045,7 +1076,7 @@
           "Polvo de tormenta": 30,
           "Fragmento resplandeciente": 10
         },
-        "description": "<strong>Encantamiento 15 – 25</strong><br><span class=\"recipe-name\">Encantar botas: Paso de explorador &rarr;</span> 30 Polvo de tormenta, 10 Fragmento resplandeciente."
+        "description": "<strong>Encantamiento 15 – 25: Botas</strong><br><span class=\"recipe-name\">Encantar botas: Paso de explorador &rarr;</span> 30 Polvo de tormenta, 10 Fragmento resplandeciente. Al llegar a nivel 25 desbloqueas las Especializaciones."
       },
       {
         "min": 25,
@@ -1054,7 +1085,7 @@
           "Polvo de tormenta": 45,
           "Fragmento resplandeciente": 15
         },
-        "description": "<strong>Encantamiento 25 – 40</strong><br><span class=\"recipe-name\">Encantar anillo: Glimmer de golpe crítico &rarr;</span> 45 Polvo de tormenta, 15 Fragmento resplandeciente."
+        "description": "<strong>Encantamiento 25 – 40: Anillos</strong><br><span class=\"recipe-name\">Encantar anillo: Glimmer de golpe crítico &rarr;</span> 45 Polvo de tormenta, 15 Fragmento resplandeciente. Aprovecha cualquier bonus de primera fabricación disponible."
       },
       {
         "min": 40,
@@ -1063,7 +1094,7 @@
           "Polvo de tormenta": 150,
           "Fragmento resplandeciente": 25
         },
-        "description": "<strong>Encantamiento 40 – 65</strong><br><span class=\"recipe-name\">Glimmer de fuerza &rarr;</span> 150 Polvo de tormenta, 25 Fragmento resplandeciente."
+        "description": "<strong>Encantamiento 40 – 65: Glimmer de fuerza</strong><br><span class=\"recipe-name\">Glimmer de fuerza &rarr;</span> 150 Polvo de tormenta, 25 Fragmento resplandeciente. Prioriza encantar en vitela los que mejor se vendan en tu reino."
       },
       {
         "min": 65,
@@ -1072,7 +1103,7 @@
           "Polvo de tormenta": 200,
           "Cristal refulgente": 15
         },
-        "description": "<strong>Encantamiento 65 – 80</strong><br><span class=\"recipe-name\">Encantar arma: Autoridad de las profundidades &rarr;</span> 200 Polvo de tormenta, 15 Cristal refulgente."
+        "description": "<strong>Encantamiento 65 – 80: Encantamientos de arma</strong><br><span class=\"recipe-name\">Encantar arma: Autoridad de las profundidades &rarr;</span> 200 Polvo de tormenta, 15 Cristal refulgente."
       },
       {
         "min": 80,
@@ -1081,7 +1112,7 @@
           "Polvo de tormenta": 300,
           "Cristal refulgente": 30
         },
-        "description": "<strong>Encantamiento 80 – 100</strong><br><span class=\"recipe-name\">Autoridad suprema &rarr;</span> 300 Polvo de tormenta, 30 Cristal refulgente."
+        "description": "<strong>Encantamiento 80 – 100: Autoridad suprema</strong><br><span class=\"recipe-name\">Autoridad suprema &rarr;</span> 300 Polvo de tormenta, 30 Cristal refulgente. Usa <strong>Concentración</strong> cuando sea rentable para vender las vitelas a mayor precio."
       }
     ]
   },

@@ -820,34 +820,73 @@
     "expansionName": "The War Within",
     "professionName": "Ingeniería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Ingeniería (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Ingeniería WoW The War Within 1-100 | Reciclaje",
+    "seoDescription": "Guía de Ingeniería 1-100 en WoW The War Within (Khaz Algar): chatarra, inventos, piezas de Bismuto y Mena de colmilloférreo, gafas y pedidos hasta nivel 100.",
+    "description": "Guía completa de nivelación de Ingeniería (1-100) en The War Within (Khaz Algar). Reciclaje de chatarra, prototipos e inventos, gafas, miras y pedidos de fabricación hasta nivel 100.",
+    "trainer": {
+      "name": "Instructor de Ingeniería de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Ingeniería en Khaz Algar se apoya en el sistema de Inventos / prototipos y en el reciclaje de chatarra para descubrir esquemas nuevos."
+    },
+    "tips": [
+      "Aprovecha los Inventos y prototipos diarios para descubrir esquemas nuevos y sumar puntos de habilidad y conocimiento.",
+      "No vendas la chatarra de Khaz Algar antes de revisarla: sirve para desbloquear recetas y reciclar en piezas útiles.",
+      "Compra las piezas de vendedor junto al instructor de Dornogal para evitar pagar sobreprecios en subasta.",
+      "Combina Ingeniería con Minería para extraer tu propio Bismuto, Mena de colmilloférreo y Aqirita."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Ingeniería de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Ingeniería de Khaz Algar."
+      },
+      {
+        "question": "¿Cómo se descubren recetas nuevas de Ingeniería en Khaz Algar?",
+        "answer": "A través del sistema de Inventos y del reciclaje de chatarra de Khaz Algar."
+      },
+      {
+        "question": "¿Qué menas son necesarias para Ingeniería en The War Within?",
+        "answer": "Principalmente Bismuto en los primeros niveles, seguido de Mena de colmilloférreo y Aqirita en los tramos medios y avanzados."
+      },
+      {
+        "question": "¿Cómo subir Ingeniería del 75 al 100?",
+        "answer": "Completando fabricaciones épicas con Chispa de presagios (gafas y herramientas de profesión) mediante Pedidos Públicos o de Clientes NPC."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 25,
         "mats": {
-          "Bismuto": 150,
-          "Piezas de TWW": 50
+          "Bismuto": 150
         },
-        "description": "<strong>Ingeniería 1 – 25</strong><br>Molienda y piezas de Khaz Algar."
+        "description": "<strong>Ingeniería 1 – 25: Piezas básicas y chatarra</strong><br>Aprende Ingeniería en Dornogal, elabora tus primeros componentes con <strong>Bismuto</strong> y recicla chatarra para activar los primeros descubrimientos. A nivel 25 desbloqueas tu primera Especialización."
       },
       {
         "min": 25,
-        "max": 60,
+        "max": 50,
         "mats": {
-          "Bismuto": 300,
-          "Mena de colmilloférreo": 100
+          "Bismuto": 200,
+          "Mena de colmilloférreo": 50
         },
-        "description": "<strong>Ingeniería 25 – 60</strong><br>Gafas, miras y dispositivos de utilidad."
+        "description": "<strong>Ingeniería 25 – 50: Inventos y dispositivos de utilidad</strong><br>Activa el filtro de <em>Bonus de primera fabricación</em> y construye miras, gadgets y prototipos utilizando <strong>Bismuto</strong> y <strong>Mena de colmilloférreo</strong>."
       },
       {
-        "min": 60,
-        "max": 100,
+        "min": 50,
+        "max": 75,
         "mats": {
-          "Chispa de presagios": 5,
+          "Bismuto": 100,
+          "Mena de colmilloférreo": 50,
           "Aqirita": 50
         },
-        "description": "<strong>Ingeniería 60 – 100</strong><br>Fabricaciones de Chispa y sistemas de pedidos."
+        "description": "<strong>Ingeniería 50 – 75: Gafas y herramientas de profesión</strong><br>Avanza fabricando gafas, herramientas de profesión raras y esquemas descubiertos con tus inventos diarios."
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "mats": {
+          "Chispa de presagios": 5
+        },
+        "description": "<strong>Ingeniería 75 – 100: Fabricaciones de Chispa y Pedidos</strong><br>Completa los últimos niveles con gafas y dispositivos épicos que requieren <strong>Chispa de presagios</strong> mediante Pedidos Públicos o Pedidos de Clientes NPC."
       }
     ]
   },

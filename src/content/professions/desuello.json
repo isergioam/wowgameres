@@ -220,14 +220,64 @@
     "expansionName": "The War Within",
     "professionName": "Desuello",
     "maxLevel": 100,
-    "description": "Desuello en Khaz Algar.",
+    "seoTitle": "Guía Desuello WoW The War Within 1-100 | Rutas y Cuero",
+    "seoDescription": "Sube Desuello 1-100 en WoW The War Within: mejores zonas de Khaz Algar para farmear Cuero cargado de tormenta y Quitina penumbrosa, cebos y especializaciones.",
+    "description": "Guía completa de Desuello de The War Within (1-100) en Khaz Algar. Dónde farmear Cuero cargado de tormenta y Quitina penumbrosa, consejos de especialización y cebos de bestias raras.",
+    "trainer": {
+      "name": "Instructor de Desuello de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "Las bestias de Khaz Algar otorgan Cuero cargado de tormenta, mientras que los arácnidos y nerubianos de Azj-Kahet y zonas subterráneas dan Quitina penumbrosa."
+    },
+    "tips": [
+      "Agrupa bestias en pulls controlados para desollar varias seguidas y aprovechar mejor el tiempo de tus herramientas y consumibles.",
+      "Usa Afilar cuchillo siempre que esté disponible para mejorar el rendimiento y la calidad de los cueros obtenidos.",
+      "Si necesitas Quitina penumbrosa en lugar de cuero, céntrate en las criaturas arácnidas y nerubianas de Azj-Kahet.",
+      "Empareja Desuello con Peletería para craftear tu propio equipo o vende directamente el Cuero cargado de tormenta en subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Desuello de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Desuello de Khaz Algar."
+      },
+      {
+        "question": "¿Qué diferencia hay entre Cuero cargado de tormenta y Quitina penumbrosa?",
+        "answer": "El Cuero cargado de tormenta se obtiene principalmente de bestias comunes de Khaz Algar, mientras que la Quitina penumbrosa proviene de arácnidos y nerubianos."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para subir Desuello rápido en TWW?",
+        "answer": "La Isla de Dorn permite subir los primeros niveles con mucha densidad de bestias, y después Azj-Kahet y Santificación ofrecen pulls rápidos y materiales más cotizados."
+      },
+      {
+        "question": "¿Cómo conseguir materiales raros con Desuello en The War Within?",
+        "answer": "Invirtiendo puntos en las especializaciones de Desuello para desbloquear cebos de bestias raras y mantener activo Afilar cuchillo."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 35,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 1 – 35: Isla de Dorn</div>Empieza desollando las bestias de los alrededores de Dornogal y la costa de la <strong>Isla de Dorn</strong> para acumular <strong>Cuero cargado de tormenta</strong> rápidamente mientras desbloqueas tus primeros puntos de especialización.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
+      },
+      {
+        "min": 35,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 35 – 60: Cavernas Resonantes y Santificación</div>Busca grupos densos de bestias y fauna alada en las <strong>Cavernas Resonantes</strong> y <strong>Santificación</strong> para combinar subida de nivel con un flujo constante de cuero."
+      },
+      {
+        "min": 60,
+        "max": 80,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 60 – 80: Azj-Kahet (Quitina penumbrosa)</div>Cuando necesites <strong>Quitina penumbrosa</strong>, desplázate a <strong>Azj-Kahet</strong> para desollar arácnidos y criaturas nerubianas muy solicitadas por Peletería."
+      },
+      {
+        "min": 80,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 100: Khaz Algar</div>Desuella en la Isla de Dorn.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 80 – 100: Afilar cuchillo y cebos de bestias raras</div>Aprovecha tus especializaciones de Desuello junto con <strong>Afilar cuchillo</strong> y los <strong>cebos de bestias raras</strong> para completar los últimos 20 puntos mientras obtienes pieles y materiales de alta calidad.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
       }
     ]
   },

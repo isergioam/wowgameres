@@ -567,16 +567,47 @@
     "expansionName": "The War Within",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Inscripción (1-100) en The War Within de World of Warcraft.",
+    "seoTitle": "Guía Inscripción WoW The War Within 1-100 | Tratados",
+    "seoDescription": "Sube Inscripción 1-100 en WoW The War Within: molienda de hierbas de Khaz Algar, tintas, Tratados semanales, Misivas de estadísticas y bastones hasta 100.",
+    "description": "Guía completa de nivelación de Inscripción (1-100) en The War Within (Khaz Algar). Molienda de hierbas, elaboración de tintas, Tratados semanales, Misivas y bastones épicos hasta nivel 100.",
+    "trainer": {
+      "name": "Instructor de Inscripción de Khaz Algar",
+      "location": "Dornogal (Distrito de Artesanos, Isla de Dorn)",
+      "notes": "La molienda inicial se realiza con hierbas de Khaz Algar como Micoflor, Flor de la bendición y Lanza de Arathor. Compra tintas/vitelas de vendedor en Dornogal."
+    },
+    "tips": [
+      "Muele primero Micoflor y Flor de la bendición para acumular pigmentos y tintas sin depender de precios altos en subasta.",
+      "Los Tratados semanales de profesión tienen demanda constante entre jugadores que buscan Puntos de Conocimiento.",
+      "Aprovecha el bonus de primera fabricación de Misivas de estadísticas y Naipes antes de repetir recetas.",
+      "Combina Inscripción con Herboristería para recolectar tus propias plantas de Khaz Algar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Inscripción de The War Within?",
+        "answer": "En el Distrito de Artesanos de Dornogal (Isla de Dorn), hablando con el instructor de Inscripción de Khaz Algar."
+      },
+      {
+        "question": "¿Qué plantas se muelen para subir Inscripción en Khaz Algar?",
+        "answer": "Principalmente Micoflor, Flor de la bendición y Lanza de Arathor (además de Orbínida y Cebo mortal para pigmentos específicos)."
+      },
+      {
+        "question": "¿Qué objetos de Inscripción se venden mejor en TWW?",
+        "answer": "Las Misivas de estadísticas, los Tratados semanales de profesión y los bastones/manos izquierdas épicas mediante Pedidos."
+      },
+      {
+        "question": "¿Cómo completar el tramo 75-100 de Inscripción en The War Within?",
+        "answer": "Mediante equipamiento épico con Chispa de presagios y Pedidos Públicos o de Clientes NPC."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 15,
         "mats": {
-          "Bismuto": 75,
-          "Flujo resonante": 30
+          "Micoflor": 100,
+          "Flor de la bendición": 40
         },
-        "description": "<strong>Inscripción 1 – 15</strong><br>Molienda de materiales de TWW."
+        "description": "<strong>Inscripción 1 – 15: Molienda de hierbas de Khaz Algar</strong><br>Usa la molienda de Khaz Algar sobre <strong>Micoflor</strong> y <strong>Flor de la bendición</strong> para conseguir tus primeros pigmentos y preparar las tintas iniciales."
       },
       {
         "min": 15,
@@ -585,7 +616,7 @@
           "Tinta nacarada": 60,
           "Pigmento nacarado": 30
         },
-        "description": "<strong>Inscripción 15 – 30</strong><br>Tratado de profesión (TWW)."
+        "description": "<strong>Inscripción 15 – 30: Tratados de profesión</strong><br>Elabora tintas y fabrica tus primeros <strong>Tratados de profesión</strong> para aprovechar bonus de primera fabricación y desbloquear tu especialización a nivel 25."
       },
       {
         "min": 30,
@@ -594,7 +625,7 @@
           "Tinta cálida": 100,
           "Pigmento de cebo mortal": 40
         },
-        "description": "<strong>Inscripción 30 – 50</strong><br>Naipe de la Luna Negra de TWW."
+        "description": "<strong>Inscripción 30 – 50: Naipes de la Luna Negra</strong><br>Avanza elaborando tintas avanzadas y <strong>Naipes de la Luna Negra</strong> de The War Within para aprovechar los puntos de subida intermedios."
       },
       {
         "min": 50,
@@ -603,7 +634,7 @@
           "Tinta cálida": 150,
           "Pigmento de flor": 50
         },
-        "description": "<strong>Inscripción 50 – 75</strong><br>Misivas de estadísticas de TWW."
+        "description": "<strong>Inscripción 50 – 75: Misivas de estadísticas</strong><br>Fabrica <strong>Misivas de estadísticas</strong> de Khaz Algar, muy útiles tanto para tus propios pedidos como para vender en la casa de subastas."
       },
       {
         "min": 75,
@@ -612,7 +643,7 @@
           "Chispa de presagios": 5,
           "Tinta cálida": 100
         },
-        "description": "<strong>Inscripción 75 – 100</strong><br>Equipamiento épico con Chispa de presagios."
+        "description": "<strong>Inscripción 75 – 100: Bastones y equipamiento épico</strong><br>Remata hasta nivel 100 fabricando bastones y objetos de mano izquierda épicos con <strong>Chispa de presagios</strong> mediante Pedidos Públicos o de Clientes NPC."
       }
     ]
   },
