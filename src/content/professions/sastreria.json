@@ -679,8 +679,40 @@
     "expansionName": "Midnight",
     "professionName": "Sastrería",
     "maxLevel": 100,
+    "seoTitle": "Guía Sastrería WoW Midnight 1-100 | Materiales y Ruta Rápida",
+    "seoDescription": "Guía de Sastrería 1-100 en WoW Midnight: instructora Galana en Lunargenta, lista completa de telas y rollos, método barato con CD diario o subida rápida a 100.",
     "description": "Guía completa de nivelación de Sastrería de Midnight (1-100). Ubicación de la instructora Galana en Lunargenta, tejidos de tela brillante, métodos de CD Diario y aceleración a nivel 100.",
     "note": "Instructora: Galana en Ciudad de Lunargenta (/way #2393 48.1 54.1). Hilo de hojaplata y Lana de bordar se compran al vendedor de suministros al lado del instructor.",
+    "trainer": {
+      "name": "Galana",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 48.1 54.1",
+      "notes": "Hilo de hojaplata y Lana de bordar se compran directamente al vendedor de suministros junto a Galana."
+    },
+    "tips": [
+      "Fabrica los 66 Rollos de lino brillante aunque la receta se ponga gris en nivel 20: los necesitarás todos para armaduras y rollos imbuidos posteriores.",
+      "Si no tienes prisa, el Método 1 (CD diario en Labor de aguja ágil) es mucho más económico y te lleva hasta nivel 80 en unas 2 semanas.",
+      "Activa siempre el filtro 'Bonus de primera fabricación' entre nivel 40 y 50 para rascar puntos y conocimiento gratis.",
+      "Empareja Sastrería con Encantamiento para desencantar las piezas de tela que fabriques y recuperar Polvo cantoeterno y Fragmentos radiantes."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está la instructora de Sastrería en WoW Midnight?",
+        "answer": "La instructora Galana está en Ciudad de Lunargenta (/way #2393 48.1 54.1), junto al vendedor de Hilo de hojaplata y Lana de bordar."
+      },
+      {
+        "question": "¿Cuál es la forma más barata de subir Sastrería del 50 al 100?",
+        "answer": "Invierte 5 puntos en Labor de aguja ágil para desbloquear los CDs diarios de Rollo de seda de fuego solar o Rollo de arcanotejido (2 puntos hasta nivel 80) y remata del 80 al 100 con Pedidos de Fabricación de Patronos."
+      },
+      {
+        "question": "¿A qué nivel se desbloquean las especializaciones de Sastrería en Midnight?",
+        "answer": "Puedes desbloquear las especializaciones de Sastrería al alcanzar el nivel 25 de profesión."
+      },
+      {
+        "question": "¿Cómo se sube rápido de nivel 90 a 100 en Sastrería?",
+        "answer": "Elaborando ~13x Gorro de cocina de artesano elegante (receta adquirida por Moxie de artesano) con Mota de luz, Rollo de seda de fuego solar y Fragmento radiante."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -708,7 +740,7 @@
           "Polvo cantoeterno": 6,
           "Hilo de hojaplata": 27
         },
-        "description": "<strong>Sastrería 40 – 50: Primeras Fabricaciones e Toga de sastrería</strong><br>Activa el filtro <em>'Bonus de primera fabricación'</em> y elabora 1 unidad de cada armadura disponible.<br>Equipa la <em>Toga de sastrería de lino brillante</em>.<br>Fabrica ~6x Sobrehombros cortesanos (12 Rollo de lino brillante) para llegar a nivel 50."
+        "description": "<strong>Sastrería 40 – 50: Primeras Fabricaciones y Toga de sastrería</strong><br>Activa el filtro <em>'Bonus de primera fabricación'</em> y elabora 1 unidad de cada armadura disponible.<br>Equipa la <em>Toga de sastrería de lino brillante</em>.<br>Fabrica ~6x Sobrehombros cortesanos (12 Rollo de lino brillante) para llegar a nivel 50."
       },
       {
         "min": 50,

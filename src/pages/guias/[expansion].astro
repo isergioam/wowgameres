@@ -135,8 +135,8 @@ const crafting = filteredProfessions.filter((p) => p.type === "crafting");
 const gathering = filteredProfessions.filter((p) => p.type === "gathering");
 const secondary = filteredProfessions.filter((p) => p.type === "secondary");
 
-const optimizedTitle = `Guías de Profesiones WoW ${expName} | Rutas y Listas de Materiales | WOWGamerES`;
-const seoDescription = `Todas las guías de profesiones de Artesanía para la expansión ${expName} de World of Warcraft. Optimiza tu farmeo y ahorra oro con WOWGamerES.`;
+const optimizedTitle = `Guías de Profesiones WoW ${expName} | Rutas y Materiales | WOWGamerES`;
+const seoDescription = `Todas las guías de profesiones de World of Warcraft: ${expName} (artesanía, recolección y secundarias). Instructores, listas de materiales y rutas para ahorrar oro.`;
 
 const expansionSchemaJSON = {
   "@context": "https://schema.org",
@@ -336,6 +336,52 @@ const expansionSchemaJSON = {
     }
 
     {expansion === "forever" && <ForeverCampingSection />}
+
+    {expansion === "midnight" && (
+      <section class="section midnight-hub-info" id="guia-midnight-profesiones">
+        <div class="hub-card">
+          <span class="hub-kicker">⚔️ RESUMEN DE LA EXPANSIÓN</span>
+          <h2 class="hub-title">Todo sobre las profesiones en WoW: Midnight</h2>
+          <p class="hub-lead">
+            En <strong>World of Warcraft: Midnight</strong> el centro neurálgico de todas las profesiones se encuentra en la renovada <strong>Ciudad de Lunargenta</strong>. Allí tienes reunidos a los instructores, los vendedores de suministros básicos y las mesas de fabricación para subir del 1 al 100 (o del 1 al 300 en Pesca) de la forma más rápida posible.
+          </p>
+
+          <div class="hub-grid">
+            <article class="hub-box">
+              <h3>🏛️ Novedades clave del sistema</h3>
+              <ul>
+                <li><strong>Solo 2 calidades en recolección:</strong> en Midnight existen únicamente rangos <em>Plata</em> y <em>Oro</em> (se eliminó la calidad Bronce), lo que simplifica el inventario y la casa de subastas.</li>
+                <li><strong>Bonus de primera fabricación:</strong> activa siempre este filtro en tu ventana de profesión; te permitirá alcanzar nivel 50–61 en artesanía con el mínimo gasto.</li>
+                <li><strong>Especializaciones a nivel 25:</strong> desbloquea tu primera rama pronto para elegir si quieres enfocarte en equipo, consumibles, herramientas o reactivos diarios.</li>
+                <li><strong>Tramo final 80–100:</strong> los Pedidos de Fabricación Públicos y de Patronos (NPCs) suelen ser la vía más rentable para conseguir los últimos puntos con recetas que permanecen naranjas.</li>
+              </ul>
+            </article>
+
+            <article class="hub-box">
+              <h3>💰 Mejores combinaciones para ahorrar oro</h3>
+              <p>Si quieres evitar pagar sobreprecios en subasta durante los primeros niveles, empareja tu profesión de artesanía con su recolección natural:</p>
+              <ul>
+                <li>
+                  <a href="/guias/alquimia/midnight/">Alquimia</a> + <a href="/guias/herboristeria/midnight/">Herboristería</a>: prepara tus propios frascos, pociones e infusiones con las plantas recolectadas en Canción Eterna, Zul'Aman y Harandar.
+                </li>
+                <li>
+                  <a href="/guias/herreria/midnight/">Herrería</a> + <a href="/guias/mineria/midnight/">Minería</a>: extrae Mena de cobre refulgente y plata brillante para forjar Aleación plateada y equipo de profesión.
+                </li>
+                <li>
+                  <a href="/guias/peleteria/midnight/">Peletería</a> + <a href="/guias/desuello/midnight/">Desuello</a>: combina el farmeo de cueros y bestias de alto valor con tus recetas de armadura y parches.
+                </li>
+                <li>
+                  <a href="/guias/sastreria/midnight/">Sastrería</a> + <a href="/guias/encantamiento/midnight/">Encantamiento</a>: desencanta las piezas de tela que fabriques subiendo nivel para obtener polvo cantoeterno y fragmentos gratis.
+                </li>
+              </ul>
+              <p class="hub-tip">
+                <strong>Extra rentable:</strong> sube también <a href="/guias/pesca/midnight/">Pesca Midnight (1-300)</a>; varios peces raros y de banco se utilizan directamente para los Señuelos Majestuosos de Desuello.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    )}
   </main>
 </BaseLayout>
 
@@ -379,6 +425,113 @@ const expansionSchemaJSON = {
       right: 8px;
       font-size: 0.65rem;
       padding: 3px 8px;
+    }
+  }
+
+  .midnight-hub-info {
+    margin-top: 40px;
+  }
+
+  .hub-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(187, 159, 255, 0.22);
+    border-radius: 20px;
+    padding: 32px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  }
+
+  :global(html:not(.dark-mode)) .hub-card {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(106, 13, 173, 0.18);
+    box-shadow: 0 10px 30px rgba(106, 13, 173, 0.08);
+  }
+
+  .hub-kicker {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    color: var(--primary-purple);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+
+  .hub-title {
+    font-size: clamp(1.45rem, 2.8vw, 2rem);
+    font-weight: 800;
+    margin: 0 0 14px 0;
+    border: none;
+    padding: 0;
+  }
+
+  .hub-lead {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    opacity: 0.9;
+    margin: 0 0 24px 0;
+    max-width: 900px;
+  }
+
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .hub-box {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+
+  :global(html:not(.dark-mode)) .hub-box {
+    background: rgba(247, 244, 255, 0.9);
+    border-color: rgba(106, 13, 173, 0.12);
+  }
+
+  .hub-box h3 {
+    font-size: 1.1rem;
+    margin: 0 0 12px 0;
+    color: var(--primary-purple);
+  }
+
+  .hub-box p,
+  .hub-box li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.92;
+  }
+
+  .hub-box ul {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .hub-box a {
+    color: var(--primary-purple);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .hub-tip {
+    margin: 14px 0 0 0;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(187, 159, 255, 0.25);
+  }
+
+  @media (max-width: 768px) {
+    .hub-card {
+      padding: 20px 18px;
+    }
+
+    .hub-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
     }
   }
 </style>

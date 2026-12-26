@@ -235,21 +235,65 @@
     "expansionName": "Midnight",
     "professionName": "Desuello",
     "maxLevel": 100,
+    "seoTitle": "Guía Desuello WoW Midnight 1-100 | Rutas, Bestias y Difusores",
+    "seoDescription": "Guía de Desuello 1-100 en WoW Midnight: instructor Tyn en Lunargenta, Rastreo de Bestias de Alto Valor, Difusores de motas y Señuelos Majestuosos paso a paso.",
     "description": "Guía completa de Desuello de Midnight (1-100). Instructor Tyn en Lunargenta, Rastreo de Bestias de Alto Valor, sistema de Difusores de motas, Señuelos Majestuosos y Bestias Renombradas.",
     "note": "Instructor: Tyn en Ciudad de Lunargenta (/way #2393 43.3 55.6). Razas con bonus: Worgen (+5), Tauren / Tauren Monte Alto (+2). Novedades: Se eliminaron los cebos de pesca de desuello y el refinado de cueros.",
+    "trainer": {
+      "name": "Tyn",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 43.3 55.6",
+      "notes": "Bonificaciones raciales: Huargen/Worgen (+5) y Tauren / Tauren Monte Alto (+2). Se eliminaron los cebos de pesca de desuello y el refinado de cueros."
+    },
+    "tips": [
+      "Activa siempre Encontrar bestias de alto valor: las criaturas con brillo rojo aparecen marcadas con un cuchillo en el minimapa y entregan de 5 a 10 cueros por desuello.",
+      "Los Difusores (Lightbloom, Wild, Primal y Void) cuestan 2 Motas y devuelven de 1 a 4 al lanzarlos sobre monstruos; úsalos en grupos densos para sacar mayor beneficio.",
+      "Invierte puntos en la especialización Rastreador talentoso para desbloquear los Señuelos Majestuosos (1 uso diario por zona) y farmear Piel, Aleta y Garra majestuosas.",
+      "Si vas a invocar Señuelos Majestuosos, ten a mano peces de Pesca Midnight (Pez dragón arcano, Pez lince, Gobiante sangriento, Lucio pieldehongo, Luminoso tierno, Pulpo ominoso y Pez del vacío nulo)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Desuello en WoW Midnight?",
+        "answer": "El instructor Tyn se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 43.3 55.6."
+      },
+      {
+        "question": "¿Cómo funcionan los Difusores en Desuello de Midnight?",
+        "answer": "En lugar de colocar señuelos en el suelo, en Midnight lanzas difusores directamente a los monstruos (Lightbloom, Wild, Primal y Void Diffusers). Cada uno cuesta 2 Motas y otorga entre 1 y 4 Motas."
+      },
+      {
+        "question": "¿Qué se obtiene de las Bestias Renombradas invocadas con Señuelos Majestuosos?",
+        "answer": "Las Bestias Renombradas sueltan Piel majestuosa, Aleta majestuosa y Garra majestuosa, materiales clave para fabricaciones épicas. Cada señuelo majestuoso tiene reutilización de 1 uso al día por zona."
+      },
+      {
+        "question": "¿Sigue existiendo el refinado de cueros o los cebos de pesca de desuello?",
+        "answer": "No. En Midnight se eliminaron tanto los cebos de pesca de desuello como el refinado de cueros."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 50,
+        "max": 35,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 50: Bestias de Bosques de Canción Eterna y Lunargenta</div>Desuella cualquier bestia en las zonas iniciales para obtener <strong>Cuero templado en el vacío</strong> y <strong>Escamas templadas en el vacío</strong>.<br><strong>Rastreo de Bestias de Alto Valor:</strong> Se activa automáticamente al aprender Desuello de Midnight (habilidad <em>Encontrar bestias de alto valor</em>). Muestra un icono de cuchillo de desuello en el minimapa. Las bestias tienen un brillo rojo y otorgan de 5 a 10 cueros por desuello.",
+        "description": "<div class=\"step-title\">Desuello 1 – 35: Bestias de Bosques de Canción Eterna y Lunargenta</div>Aprende Desuello con Tyn en Lunargenta y desuella cualquier bestia en las zonas iniciales de <strong>Bosques de Canción Eterna</strong> para acumular <strong>Cuero templado en el vacío</strong> y <strong>Escamas templadas en el vacío</strong>.",
         "routeImage": "/images/routes/midnight_skinning.png"
       },
       {
-        "min": 50,
+        "min": 35,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 35 – 60: Rastreo de Bestias de Alto Valor</div>Aprovecha la habilidad automática <em>Encontrar bestias de alto valor</em> (aprendida junto con Desuello de Midnight). Verás un icono de cuchillo de desuello en el minimapa: las bestias marcadas tienen un <strong>brillo rojo</strong> y otorgan de <strong>5 a 10 cueros por desuello</strong>, acelerando notablemente la subida y el oro por hora."
+      },
+      {
+        "min": 60,
+        "max": 80,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 60 – 80: Sistema de Difusores de Motas</div>En Midnight ya no colocas señuelos en el suelo: lanzas <strong>difusores</strong> directamente a los monstruos para obtener Motas.<br>• Variantes disponibles: <strong>Lightbloom</strong>, <strong>Wild</strong>, <strong>Primal</strong> y <strong>Void Diffusers</strong>.<br>• Coste y retorno: cuestan <strong>2 Motas</strong> y otorgan entre <strong>1 y 4 Motas</strong>."
+      },
+      {
+        "min": 80,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 50 – 100: Difusores, Señuelos Majestuosos y Bestias Renombradas</div><strong>Sistema de Difusores:</strong> En lugar de colocar señuelos en el suelo, lanzas difusores a los monstruos para obtener Motas (Lightbloom, Wild, Primal y Void Diffusers, cuestan 2 Motas y otorgan de 1 a 4).<br><strong>Señuelos Majestuosos y Bestias Renombradas:</strong><br>Desbloquea recetas de señuelos en la especialización <em>Rastreador talentoso</em>:<br>• <strong>Señuelo majestuoso de Canción Eterna &rarr;</strong> Invoca a <em>Gloomclaw</em> en Eversong (/way #2395 41.95 79.70). Requiere: 8x Pez dragón arcano, 8x Pez lince.<br>• <strong>Señuelo majestuoso de Zul'Aman &rarr;</strong> Invoca en Zul'Aman. Requiere: 8x Gobiante sangriento.<br>• <strong>Señuelo majestuoso de Harandar &rarr;</strong> Invoca en Harandar. Requiere: 8x Lucio pieldehongo, 8x Luminoso tierno.<br>• <strong>Señuelo majestuoso de Voidstorm &rarr;</strong> Invoca en Voidstorm. Requiere: 4x Pulpo ominoso.<br>• <strong>Señuelo de Gran Bestia &rarr;</strong> Invoca a la Gran Bestia. Requiere: 4x Pez del vacío nulo.<br><em>Drop de Bestias Renombradas: Piel majestuosa, Aleta majestuosa y Garra majestuosa (utilizados para crafteos épicos). Cooldown: 1 uso al día por zona.</em>",
+        "description": "<div class=\"step-title\">Desuello 80 – 100: Señuelos Majestuosos y Bestias Renombradas</div>Desbloquea las recetas de señuelos en la especialización <em>Rastreador talentoso</em> para invocar Bestias Renombradas (cooldown: <strong>1 uso al día por zona</strong>):<br>• <strong>Señuelo majestuoso de Canción Eterna &rarr;</strong> Invoca a <em>Gloomclaw</em> en Eversong (/way #2395 41.95 79.70). Requiere: 8x Pez dragón arcano, 8x Pez lince.<br>• <strong>Señuelo majestuoso de Zul'Aman &rarr;</strong> Invoca en Zul'Aman. Requiere: 8x Gobiante sangriento.<br>• <strong>Señuelo majestuoso de Harandar &rarr;</strong> Invoca en Harandar. Requiere: 8x Lucio pieldehongo, 8x Luminoso tierno.<br>• <strong>Señuelo majestuoso de Voidstorm &rarr;</strong> Invoca en Voidstorm. Requiere: 4x Pulpo ominoso.<br>• <strong>Señuelo de Gran Bestia &rarr;</strong> Invoca a la Gran Bestia. Requiere: 4x Pez del vacío nulo.<br><em>Botín destacado: Piel majestuosa, Aleta majestuosa y Garra majestuosa (materiales para crafteos épicos).</em>",
         "routeImage": "/images/routes/midnight_skinning.png"
       }
     ]

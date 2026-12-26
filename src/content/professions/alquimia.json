@@ -1047,8 +1047,40 @@
     "expansionName": "Midnight",
     "professionName": "Alquimia",
     "maxLevel": 100,
+    "seoTitle": "Guía Alquimia WoW Midnight 1-100 | Materiales y Ruta Barata",
+    "seoDescription": "Sube Alquimia 1-100 en WoW Midnight ahorrando oro: instructor Camberon en Lunargenta, Caldero, lista completa de materiales y mejores recetas hasta 100.",
     "description": "Guía completa de nivelación de Alquimia de Midnight (1-100). Incluye ubicación del instructor Camberon en Ciudad de Lunargenta, descubrimiento en el Caldero, lista de compras y las mejores recetas de pociones y frascos.",
     "note": "Instructor: Camberon en Ciudad de Lunargenta (/way #2393 47.0 52.1). Melaris vende Frascos de vidriosolar y Aceite de duramen. Razas con bonificación: Goblins (+5 Alquimia), Kul Tiranos (+2 Alquimia).",
+    "trainer": {
+      "name": "Camberon",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 47.0 52.1",
+      "notes": "Melaris (justo al lado) vende Frascos de vidriosolar y Aceite de duramen. Bonificaciones raciales: Goblins (+5) y Kul Tiranos (+2)."
+    },
+    "tips": [
+      "Compra siempre los Frascos de vidriosolar y el Aceite de duramen directamente a Melaris junto a Camberon para evitar pagar de más en la casa de subastas.",
+      "No te olvides de interactuar con el Caldero de Camberon al nivel 20 para desbloquear la Piedra filosofal primal y la Poción de maná imbuida de luz.",
+      "Al llegar a nivel 25 elige tu primera Especialización (Pociones, Frascos o Transmutaciones): te ahorrará mucho oro en el tramo 50–100.",
+      "Empareja Alquimia con Herboristería para farmear tu propia Flor de tranquilidad, Azerraíz y Hojargenta, ya que concentran la mayor parte del coste total."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Alquimia en WoW Midnight?",
+        "answer": "El instructor Camberon se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 47.0 52.1, junto a la vendedora Melaris."
+      },
+      {
+        "question": "¿Qué razas tienen bonificación de Alquimia en Midnight?",
+        "answer": "Los Goblins reciben +5 puntos de Alquimia y los Kul Tiranos obtienen +2 puntos de bonificación."
+      },
+      {
+        "question": "¿Cómo se desbloquea la Piedra filosofal primal en Midnight?",
+        "answer": "Interactuando con el Caldero de Camberon situado al lado del instructor de Alquimia en Ciudad de Lunargenta; sirve para investigar y desbloquear la Piedra filosofal primal y la Poción de maná imbuida de luz."
+      },
+      {
+        "question": "¿Qué alternativas hay para subir Alquimia del 50 al 100?",
+        "answer": "La ruta directa usa Potencial de luz (~80 unidades). Si te especializas en Frascos puedes crear Frasco de los magistrados, Frasco de los Caballeros de la Sangre o Frasco del Sol Devastado (~45 unidades), o recurrir a recetas de Transmutación."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -1080,7 +1112,7 @@
           "Mota de energía primigenia": 4,
           "Frasco de vidriosolar": 20
         },
-        "description": "<strong>Alquimia 20 – 27: Descubrimientos del Caldero de Camberon e Primeras Fabricaciones</strong><br>Interactúa con el Caldero de Camberon al lado del instructor para investigar y desbloquear la <em>Piedra filosofal primal</em> y la <em>Poción de maná imbuida de luz</em>.<br>Fabrica 1 de cada para obtener el bonus de primera fabricación:<br>• 1x Suero refrescante (8 Flor de tranquilidad, 3 Sanguispino, 5 Frasco de vidriosolar)<br>• 1x Poción de maná imbuida de luz (8 Flor de tranquilidad, 3 Lirio de maná, 5 Frasco de vidriosolar)<br>• 1x Piedra filosofal primal (2 Derivado estabilizado, 2 Mota de luz, 5 Suero refrescante) - <em>Requerido para transmutaciones</em><br>• 1x Transmutar: Mota de magia salvaje (10 Mota de luz, 1 Derivado estabilizado)<br>• 1x Flora compuesta (4 Mota de magia salvaje, 4 Mota de energía primigenia, 6 Flor de tranquilidad, 4 Hojargenta)<br>• 1x Tónico de iluminación (3 Flor de tranquilidad, 5 Frasco de vidriosolar)<br>• 1x Extracto entrópico (3 Flor de tranquilidad, 5 Frasco de vidriosolar)"
+        "description": "<strong>Alquimia 20 – 27: Descubrimientos del Caldero de Camberon y Primeras Fabricaciones</strong><br>Interactúa con el Caldero de Camberon al lado del instructor para investigar y desbloquear la <em>Piedra filosofal primal</em> y la <em>Poción de maná imbuida de luz</em>.<br>Fabrica 1 de cada para obtener el bonus de primera fabricación:<br>• 1x Suero refrescante (8 Flor de tranquilidad, 3 Sanguispino, 5 Frasco de vidriosolar)<br>• 1x Poción de maná imbuida de luz (8 Flor de tranquilidad, 3 Lirio de maná, 5 Frasco de vidriosolar)<br>• 1x Piedra filosofal primal (2 Derivado estabilizado, 2 Mota de luz, 5 Suero refrescante) - <em>Requerido para transmutaciones</em><br>• 1x Transmutar: Mota de magia salvaje (10 Mota de luz, 1 Derivado estabilizado)<br>• 1x Flora compuesta (4 Mota de magia salvaje, 4 Mota de energía primigenia, 6 Flor de tranquilidad, 4 Hojargenta)<br>• 1x Tónico de iluminación (3 Flor de tranquilidad, 5 Frasco de vidriosolar)<br>• 1x Extracto entrópico (3 Flor de tranquilidad, 5 Frasco de vidriosolar)"
       },
       {
         "min": 27,

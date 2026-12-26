@@ -7,7 +7,20 @@ const professions = defineCollection({
     professionName: z.string(),
     maxLevel: z.number(),
     description: z.string(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     note: z.string().optional(),
+    trainer: z.object({
+      name: z.string(),
+      location: z.string(),
+      coords: z.string().optional(),
+      notes: z.string().optional(),
+    }).optional(),
+    tips: z.array(z.string()).optional(),
+    faqs: z.array(z.object({
+      question: z.string(),
+      answer: z.string(),
+    })).optional(),
     steps: z.array(z.object({
       min: z.number(),
       max: z.number(),

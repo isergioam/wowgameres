@@ -20,12 +20,29 @@ interface Step {
   routeImage?: string;
 }
 
+interface TrainerInfo {
+  name: string;
+  location: string;
+  coords?: string;
+  notes?: string;
+}
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 interface GuideData {
   expansionName: string;
   professionName: string;
   maxLevel: number;
   description: string;
+  seoTitle?: string;
+  seoDescription?: string;
   note?: string;
+  trainer?: TrainerInfo;
+  tips?: string[];
+  faqs?: FaqItem[];
   steps: Step[];
 }
 
@@ -90,8 +107,17 @@ export async function getStaticPaths() {
 }
 
 const { guideData, professionId, expansionId } = Astro.props as Props;
-const { expansionName, professionName, maxLevel, description, steps, note } =
-  guideData;
+const {
+  expansionName,
+  professionName,
+  maxLevel,
+  description,
+  steps,
+  note,
+  trainer,
+  tips,
+  faqs,
+} = guideData;
 const cleanExpansionName = expansionName.replace(/\s*\(.*?\)/g, "").trim();
 
 // Elimina títulos repetitivos dentro de la descripción que duplican la etiqueta NIVEL X - Y
@@ -121,14 +147,32 @@ const cleanStepDescription = (desc: string): string => {
   return cleaned.trim();
 };
 
-// Generamos un título de alto impacto SEO
-const optimizedTitle = `Guía de ${professionName} ${cleanExpansionName} (1-${maxLevel}) Actualizada | WOWGamerES`;
+// Generamos un título y meta descripción optimizados para CTR
+const isGathering = ["mineria", "herboristeria", "desuello", "arqueologia"].includes(professionId);
+const isFishing = professionId === "pesca";
+const defaultTitle = isFishing
+  ? `Guía ${professionName} WoW ${cleanExpansionName} 1-${maxLevel} | Zonas y Peces`
+  : isGathering
+    ? `Guía ${professionName} WoW ${cleanExpansionName} 1-${maxLevel} | Rutas y Zonas`
+    : `Guía ${professionName} WoW ${cleanExpansionName} 1-${maxLevel} | Materiales y Ruta`;
+const optimizedTitle = guideData.seoTitle || defaultTitle;
 
-// Enriquecemos la descripción dinámicamente si es muy corta
+const trimMeta = (text: string, maxLen = 158): string => {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:]+$/, "") + ".";
+};
+
 const baseDescription =
   description ||
-  `Aprende a subir ${professionName} al nivel ${maxLevel} en ${cleanExpansionName}.`;
-const seoDescription = `${baseDescription} Rutas paso a paso, lista de materiales y trucos para ahorrar oro en WoW ${cleanExpansionName}.`;
+  `Aprende a subir ${professionName} al nivel ${maxLevel} en WoW ${cleanExpansionName}.`;
+const seoDescription =
+  guideData.seoDescription ||
+  (baseDescription.length < 110
+    ? `${baseDescription.replace(/\.*$/, ".")} Rutas paso a paso, lista de materiales y trucos para ahorrar oro.`
+    : trimMeta(baseDescription));
 
 const isPngProfession = [
   "mineria",
@@ -282,6 +326,21 @@ const schemaJSON = {
         },
       },
     },
+    ...(faqs && faqs.length > 0
+      ? [
+          {
+            "@type": "FAQPage",
+            mainEntity: faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer,
+              },
+            })),
+          },
+        ]
+      : []),
   ],
 };
 ---
@@ -389,6 +448,29 @@ const schemaJSON = {
         </p>
       )}
     </div>
+
+    {(trainer || note) && (
+      <section class="guide-trainer-box section" id="instructor">
+        <div class="trainer-header">
+          <span class="trainer-kicker">
+            {trainer ? `📍 INSTRUCTOR DE ${professionName.toUpperCase()} (${cleanExpansionName.toUpperCase()})` : "📝 NOTA CLAVE DE LA GUÍA"}
+          </span>
+          {trainer?.coords && (
+            <code class="trainer-coords">{trainer.coords}</code>
+          )}
+        </div>
+        {trainer ? (
+          <div class="trainer-body">
+            <p class="trainer-main">
+              <strong>{trainer.name}</strong> — {trainer.location}
+            </p>
+            {trainer.notes && <p class="trainer-notes">{trainer.notes}</p>}
+          </div>
+        ) : (
+          <p id="guide-note" class="trainer-notes">{note}</p>
+        )}
+      </section>
+    )}
 
     {foreverCampData && (
       <section class="forever-camping-detail-card section" id="campamento">
@@ -610,16 +692,6 @@ const schemaJSON = {
             ))}
           </tbody>
         </table>
-        {
-          note && (
-            <p
-              id="guide-note"
-              style="margin-top: 10px; font-size: 0.9em; opacity: 0.8;"
-            >
-              {note}
-            </p>
-          )
-        }
       </div>
 
 
@@ -770,6 +842,31 @@ const schemaJSON = {
             </a>
           </div>
         </div>
+      )}
+
+      {tips && tips.length > 0 && (
+        <section class="guide-extra-section guide-tips-section" id="consejos">
+          <h2>Consejos clave para subir {professionName} en {cleanExpansionName}</h2>
+          <ul class="guide-tips-list">
+            {tips.map((tip) => (
+              <li>{tip}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {faqs && faqs.length > 0 && (
+        <section class="guide-extra-section guide-faq-section" id="preguntas-frecuentes">
+          <h2>Preguntas frecuentes sobre {professionName} en {cleanExpansionName}</h2>
+          <div class="faq-list">
+            {faqs.map((faq) => (
+              <article class="faq-item">
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </article>
+            ))}
+          </div>
+        </section>
       )}
 
       <!-- Botones de Compartir -->
@@ -1617,6 +1714,150 @@ const schemaJSON = {
     .camp-detail-footer {
       flex-direction: column;
       align-items: flex-start;
+    }
+  }
+
+  .guide-trainer-box {
+    background: rgba(187, 159, 255, 0.08);
+    border: 1px solid rgba(187, 159, 255, 0.28);
+    border-left: 4px solid var(--primary-purple, #bb9fff);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-top: 20px;
+    backdrop-filter: blur(8px);
+  }
+
+  :global(html:not(.dark-mode)) .guide-trainer-box {
+    background: rgba(247, 244, 255, 0.95);
+    border-color: rgba(106, 13, 173, 0.2);
+    border-left-color: #6a0dad;
+  }
+
+  .trainer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .trainer-kicker {
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    color: var(--primary-purple, #bb9fff);
+    text-transform: uppercase;
+  }
+
+  .trainer-coords {
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(187, 159, 255, 0.35);
+    color: #fde68a;
+    user-select: all;
+  }
+
+  :global(html:not(.dark-mode)) .trainer-coords {
+    background: rgba(106, 13, 173, 0.08);
+    border-color: rgba(106, 13, 173, 0.25);
+    color: #5b21b6;
+  }
+
+  .trainer-main {
+    margin: 0 0 6px 0;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .trainer-notes {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    opacity: 0.88;
+  }
+
+  .guide-extra-section {
+    margin: 30px 0;
+    padding: 24px 26px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(187, 159, 255, 0.2);
+    backdrop-filter: blur(8px);
+  }
+
+  :global(html:not(.dark-mode)) .guide-extra-section {
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(106, 13, 173, 0.16);
+    box-shadow: 0 6px 20px rgba(106, 13, 173, 0.06);
+  }
+
+  .guide-extra-section h2 {
+    margin: 0 0 16px 0;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-purple, #bb9fff);
+    border: none;
+    padding: 0;
+  }
+
+  .guide-tips-list {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .guide-tips-list li {
+    font-size: 0.96rem;
+    line-height: 1.6;
+    opacity: 0.92;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .faq-item {
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  :global(html:not(.dark-mode)) .faq-item {
+    background: rgba(247, 244, 255, 0.85);
+    border-color: rgba(106, 13, 173, 0.12);
+  }
+
+  .faq-item h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--text-color);
+  }
+
+  .faq-item p {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.6;
+    opacity: 0.88;
+  }
+
+  @media (max-width: 768px) {
+    .guide-trainer-box,
+    .guide-extra-section {
+      padding: 18px 16px;
+    }
+
+    .guide-extra-section h2 {
+      font-size: 1.15rem;
     }
   }
 </style>

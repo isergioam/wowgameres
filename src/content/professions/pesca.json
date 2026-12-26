@@ -274,8 +274,40 @@
     "expansionName": "Midnight",
     "professionName": "Pesca",
     "maxLevel": 300,
+    "seoTitle": "Guía Pesca WoW Midnight 1-300 | Zonas, Peces y Vórtices",
+    "seoDescription": "Sube Pesca 1-300 en WoW Midnight: instructor Drathen en Lunargenta, libro Guía del pescador, zonas por nivel, Vórtices Oceánicos en Voidstorm y peces raros.",
     "description": "Guía completa de Pesca de Midnight (1-300). Instructor Drathen en Lunargenta, rastreo de bancos de peces, tramos recomendados por zonas (Eversong, Zul'Aman, Harandar, Voidstorm), Vórtices Oceánicos y catálogo de los 20 peces de la expansión.",
     "note": "Instructor: Drathen en Ciudad de Lunargenta (/way #2393 44.7 60.2). Vendedora de suministros al lado vende el libro 'Guía del pescador' para aprender a rastrear bancos de peces en el minimapa.",
+    "trainer": {
+      "name": "Drathen",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 44.7 60.2",
+      "notes": "Compra el libro 'Guía del pescador' a la vendedora de suministros al lado de Drathen para rastrear bancos de peces en el minimapa."
+    },
+    "tips": [
+      "Usa el addon Better Fishing para asignar una única tecla de lanzamiento e interacción rápida al escuchar el sonido del anzuelo.",
+      "En Zul'Aman ten cuidado al pescar el pez raro Cazador sangriento: invoca un espíritu hostil si no utilizas el Resguardo de pescador amani.",
+      "En Voidstorm prioriza los Vórtices Oceánicos (/way 35.86 47.10 o 35.24 46.02) para obtener los peces raros del Vacío.",
+      "No vendas los peces de los Señuelos Majestuosos a precio barato: Pez dragón arcano, Pez lince, Gobiante sangriento, Lucio pieldehongo, Luminoso tierno, Pulpo ominoso y Pez del vacío nulo tienen gran demanda en Desuello."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Pesca en WoW Midnight?",
+        "answer": "El instructor Drathen se encuentra en Ciudad de Lunargenta (/way #2393 44.7 60.2). La vendedora de suministros a su lado vende el libro Guía del pescador para rastrear bancos en el minimapa."
+      },
+      {
+        "question": "¿Qué nivel máximo tiene Pesca en WoW Midnight?",
+        "answer": "A diferencia de las profesiones principales (1-100), Pesca se sube del nivel 1 al 300 en Midnight."
+      },
+      {
+        "question": "¿Dónde pescar en Voidstorm en Midnight?",
+        "answer": "Las aguas profundas son escasas en Voidstorm; dirígete a /way 35.86 47.10 o /way 35.24 46.02 y busca burbujas de Vórtice Oceánico para capturar Mero hueco, Pez del vacío nulo, Pulpo ominoso, Sirena brillante y Sabio deformado."
+      },
+      {
+        "question": "¿Qué peces de Midnight dan más oro en subasta?",
+        "answer": "Los peces requeridos para los Señuelos Majestuosos de Desuello (Pez dragón arcano, Pez lince, Gobiante sangriento, Lucio pieldehongo, Luminoso tierno, Pulpo ominoso y Pez del vacío nulo) suelen mantener una demanda constante."
+      }
+    ],
     "steps": [
       {
         "min": 1,

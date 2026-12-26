@@ -1042,8 +1042,40 @@
     "expansionName": "Midnight",
     "professionName": "Peletería",
     "maxLevel": 100,
+    "seoTitle": "Guía Peletería WoW Midnight 1-100 | Materiales y Ruta 1-100",
+    "seoDescription": "Guía de Peletería 1-100 en WoW Midnight: instructor Talmar en Lunargenta, lista completa de cueros y escamas, primeras fabricaciones al 61 y pedidos hasta 100.",
     "description": "Guía completa de nivelación de Peletería de Midnight (1-100). Instructor Talmar en Lunargenta, lista de materiales con cueros y partes de bestias, progresión 1-60 y recetas avanzadas 60-100.",
     "note": "Instructor: Talmar en Ciudad de Lunargenta (/way #2393 43.2 55.9). Hilo de hojaplata se compra al vendedor de suministros de peletería al lado del instructor.",
+    "trainer": {
+      "name": "Talmar",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 43.2 55.9",
+      "notes": "Compra Hilo de hojaplata en el vendedor de suministros junto al instructor para no pagar sobreprecio en subasta."
+    },
+    "tips": [
+      "Activa el filtro 'Bonus de primera fabricación' desde nivel 7: agotar las recetas del instructor te deja alrededor de nivel 61 ahorrando mucho material.",
+      "Equipa cuanto antes el Cubreobjeto de curtidor de pieles para mejorar tu eficiencia al fabricar.",
+      "En el tramo 60–91 compara en subasta el coste de Mota de magia salvaje (Talismán de pangolín bendito) frente a Mota de energía primigenia (Atado de esporas primigenias) antes de comprar.",
+      "Empareja Peletería con Desuello para conseguir tu propio Cuero templado en el vacío y Escamas templadas en el vacío."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Peletería en WoW Midnight?",
+        "answer": "El instructor Talmar se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 43.2 55.9."
+      },
+      {
+        "question": "¿Cómo se sube Peletería del 60 al 91 en Midnight?",
+        "answer": "Con ~35 unidades de Talismán de pangolín bendito (receta de la misión 'El santuario del loa de la medicina' en Zul'Aman), Atado de esporas primigenias (botín de Ziekket en El Valle Cegador) o los Kits de armadura de Flawless Fortes / Magovu."
+      },
+      {
+        "question": "¿Cuál es la mejor forma de llegar de 91 a 100 en Peletería?",
+        "answer": "Completa 3 piezas de armadura épica de cuero o malla (como Envolturas raigales) mediante Pedidos Públicos o de Patronos: otorgan 3 puntos cada una y permanecen naranjas hasta nivel 100."
+      },
+      {
+        "question": "¿Dónde se compra el Hilo de hojaplata en Midnight?",
+        "answer": "Lo vende el vendedor de suministros de peletería situado justo al lado del instructor Talmar en Ciudad de Lunargenta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
