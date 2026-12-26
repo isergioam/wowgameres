@@ -319,23 +319,62 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Sastrería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Sastrería (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Sastrería TBC Terrallende (1-75) | Tejido Abisal",
+    "seoDescription": "Sube Sastrería 1-75 (300-375 Classic) en Terrallende (TBC): Paño de tejido abisal, Madejas de tejido abisal, especializaciones de tela y ruta paso a paso.",
+    "description": "Guía completa de nivelación de Sastrería (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Vendas y madejas de tejido abisal, especializaciones de tela y sinergia con Encantamiento.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath (Bajo Arrabal)",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. En Retail moderno las vendas pasaron a Sastrería, facilitando una subida muy económica con Paño de tejido abisal."
+    },
+    "tips": [
+      "El Paño de tejido abisal cae en abundancia en todas las mazmorras y zonas de Terrallende, por lo que puedes subir Sastrería casi gratis.",
+      "Si juegas en Retail, aprovechar las vendas de tejido abisal te permite alcanzar 75 con muy pocos materiales.",
+      "En TBC Classic existen especializaciones de tela (Paño lunar, Tejido de sombra y Tejido de hechizo) en Ciudad de Shattrath para duplicar telas.",
+      "Combina Sastrería con Encantamiento para desencantar las piezas de tela que fabriques y recuperar Polvo arcano."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Sastrería de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza), Thrallmar (Horda) y en el Bajo Arrabal de Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Cuánto Paño de tejido abisal hace falta para subir Sastrería en TBC?",
+        "answer": "Con esta ruta económica de vendas (en Retail) necesitas alrededor de 245 Paños de tejido abisal en total."
+      },
+      {
+        "question": "¿Qué especializaciones de tela existen en TBC Classic?",
+        "answer": "Sastrería en TBC Classic permite especializarse en Tela lunar, Tejido de sombra o Tejido de hechizo para obtener el doble de paño al fabricar."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Sastrería en TBC?",
+        "answer": "Encantamiento, ya que te permite desencantar las piezas de tejido abisal para conseguir Polvo arcano y Esencias bidimensionales."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 40,
+        "max": 35,
         "mats": {
           "Paño de tejido abisal": 45
         },
-        "description": "<strong>Sastrería 1 – 40</strong><br><span class=\"recipe-name\">Venda de tejido abisal &rarr;</span> 45 Paño de tejido abisal."
+        "description": "<strong>Sastrería 1 – 35: Vendas y madejas iniciales</strong><br><span class=\"recipe-name\">Venda de tejido abisal &rarr;</span> 45 Paño de tejido abisal. En TBC Classic transforma también el paño en Madejas de tejido abisal."
       },
       {
-        "min": 40,
+        "min": 35,
+        "max": 55,
+        "mats": {
+          "Paño de tejido abisal": 100
+        },
+        "description": "<strong>Sastrería 35 – 55: Vendas gruesas y armaduras de tejido abisal</strong><br><span class=\"recipe-name\">Venda de tejido abisal gruesa &rarr;</span> 100 Paño de tejido abisal. En TBC Classic aprovecha túnicas y cinturones de tejido abisal para desencantar con Encantamiento."
+      },
+      {
+        "min": 55,
         "max": 75,
         "mats": {
-          "Paño de tejido abisal": 200
+          "Paño de tejido abisal": 100
         },
-        "description": "<strong>Sastrería 40 – 75</strong><br><span class=\"recipe-name\">Venda de tejido abisal gruesa &rarr;</span> 200 Paño de tejido abisal."
+        "description": "<strong>Sastrería 55 – 75: Remate y especializaciones de tela</strong><br>Continúa fabricando <strong>Venda de tejido abisal gruesa</strong> (o telas especializadas en TBC Classic: Tela lunar, Tejido de sombra o Tejido de hechizo) hasta alcanzar 75 (375 en Classic)."
       }
     ]
   },

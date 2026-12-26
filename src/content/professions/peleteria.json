@@ -482,7 +482,38 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Peletería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Peletería (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Peletería TBC Terrallende (1-75) | Cuero y Ruta",
+    "seoDescription": "Sube Peletería 1-75 (300-375 Classic) en Terrallende (TBC): lista de Cuero de pellejo nudoso, Cuero de uñagrieta, Tambores de batalla y Tambores de pánico.",
+    "description": "Guía completa de nivelación de Peletería (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Cuero de pellejo nudoso, uñagrieta grueso, Tambores de batalla y Tambores de pánico.",
+    "trainer": {
+      "name": "Instructores de Peletería de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. Compra el Hilo rúnico al vendedor de suministros junto al instructor."
+    },
+    "tips": [
+      "Reúne el Cuero de pellejo nudoso grueso que necesites antes de empezar el tramo 35–75: te servirá para casi todas las recetas restantes.",
+      "Los Tambores de batalla (65–70) son muy demandados en TBC Classic; podrás venderlos o usarlos en banda.",
+      "Compra siempre el Hilo rúnico al vendedor de suministros de peletería y nunca en la casa de subastas.",
+      "Empareja Peletería con Desuello para farmear cuero en Península del Fuego Infernal y Nagrand."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Peletería de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza), Thrallmar (Horda) en Península del Fuego Infernal y en Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué cuero es el más necesario en Peletería de TBC?",
+        "answer": "El Cuero de pellejo nudoso (convertido en Cuero de pellejo nudoso grueso), junto con Cuero de uñagrieta grueso y Pelaje vil en los últimos 10 puntos."
+      },
+      {
+        "question": "¿Cómo se sube Peletería del 65 al 75 en Terrallende?",
+        "answer": "Fabricando Tambores de batalla (65–70) con Cuero de uñagrieta grueso y Tambores de pánico (70–75) con Pelaje vil."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Peletería en TBC?",
+        "answer": "Desuello, especialmente aprovechando las manadas de uñagrietas y talbuks de Nagrand."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -490,7 +521,7 @@
         "mats": {
           "Cuero de pellejo nudoso": 10
         },
-        "description": "<strong>Peletería 1 – 5</strong><br>Plantillas cómodas."
+        "description": "<strong>Peletería 1 – 5: Plantillas cómodas</strong><br>Fabrica <strong>Plantillas cómodas</strong> con 10 de Cuero de pellejo nudoso para arrancar la profesión de Terrallende."
       },
       {
         "min": 5,
@@ -498,7 +529,7 @@
         "mats": {
           "Cuero de pellejo nudoso": 100
         },
-        "description": "<strong>Peletería 5 – 25</strong><br>Refuerzo para armadura de pellejo nudoso."
+        "description": "<strong>Peletería 5 – 25: Refuerzo de pellejo nudoso</strong><br>Elabora <strong>Refuerzos para armadura de pellejo nudoso</strong> usando 100 de Cuero de pellejo nudoso."
       },
       {
         "min": 25,
@@ -506,7 +537,7 @@
         "mats": {
           "Cuero de pellejo nudoso": 1230
         },
-        "description": "<strong>Peletería 25 – 35</strong><br>Cuero de pellejo nudoso grueso."
+        "description": "<strong>Peletería 25 – 35: Cuero de pellejo nudoso grueso</strong><br>Transforma tu cuero acumulado en <strong>Cuero de pellejo nudoso grueso</strong>; lo guardarás todo para los tramos siguientes."
       },
       {
         "min": 35,
@@ -515,7 +546,7 @@
           "Cuero de pellejo nudoso grueso": 60,
           "Hilo rúnico": 60
         },
-        "description": "<strong>Peletería 35 – 50</strong><br>Jubón draénico grueso."
+        "description": "<strong>Peletería 35 – 50: Jubón draénico grueso</strong><br>Compra el <strong>Hilo rúnico</strong> en el vendedor de suministros y fabrica <strong>Jubones draénicos gruesos</strong>."
       },
       {
         "min": 50,
@@ -523,7 +554,7 @@
         "mats": {
           "Cuero de pellejo nudoso grueso": 90
         },
-        "description": "<strong>Peletería 50 – 65</strong><br>Refuerzo para armadura de pellejo nudoso grueso."
+        "description": "<strong>Peletería 50 – 65: Refuerzo de pellejo nudoso grueso</strong><br>Elabora <strong>Refuerzos para armadura de pellejo nudoso grueso</strong> hasta alcanzar nivel 65."
       },
       {
         "min": 65,
@@ -532,7 +563,7 @@
           "Cuero de pellejo nudoso grueso": 48,
           "Cuero de uñagrieta grueso": 32
         },
-        "description": "<strong>Peletería 65 – 70</strong><br>Tambores de batalla."
+        "description": "<strong>Peletería 65 – 70: Tambores de batalla</strong><br>Fabrica <strong>Tambores de batalla</strong> con Cuero de uñagrieta grueso (muy útiles y rentables en subasta)."
       },
       {
         "min": 70,
@@ -541,7 +572,7 @@
           "Cuero de pellejo nudoso grueso": 48,
           "Pelaje vil": 32
         },
-        "description": "<strong>Peletería 70 – 75</strong><br>Tambores de pánico."
+        "description": "<strong>Peletería 70 – 75: Tambores de pánico</strong><br>Remata hasta nivel 75 (375 en Classic) elaborando <strong>Tambores de pánico</strong> con Pelaje vil."
       }
     ]
   },

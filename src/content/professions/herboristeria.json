@@ -110,14 +110,64 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Herboristería",
     "maxLevel": 75,
-    "description": "Herboristería en las tierras devastadas de Terrallende (Outland).",
+    "seoTitle": "Guía Herboristería TBC Terrallende (1-75) | Rutas y Zonas",
+    "seoDescription": "Sube Herboristería 1-75 (300-375 Classic) en Terrallende (TBC): rutas de Hierba vil, Gloria de ensueño, Teropiña y Vid pesadilla en Península, Zangar y Nagrand.",
+    "description": "Guía completa de Herboristería de Terrallende en The Burning Crusade (1-75 en Retail / 300-375 en TBC Classic). Rutas de Hierba vil, Gloria de ensueño, Velonoche, Teropiña, Flor abisal y Vid pesadilla.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail la barra va de 1 a 75 y en TBC Classic equivale a 300–375. Todas las hierbas de Terrallende se venden muy bien para Alquimia e Inscripción."
+    },
+    "tips": [
+      "Empieza en Península del Fuego Infernal con Hierba vil antes de pasar a Marisma de Zangar para aprovechar la densidad de Gloria de ensueño.",
+      "El Liquen antiguo aparece exclusivamente dentro de las mazmorras de Reserva Colmillo Torcido en Marisma de Zangar.",
+      "En niveles altos combina Tormenta Abisal (Flor abisal) y Valle Sombraluna (Vid pesadilla) para conseguir los materiales más valiosos.",
+      "Empareja Herboristería con Alquimia para preparar tus propios elixires, pociones y frascos de Terrallende."
+    ],
+    "faqs": [
+      {
+        "question": "¿A qué niveles equivale Herboristería de Terrallende en Retail y Classic?",
+        "answer": "En Retail abarca del nivel 1 al 75 de Herboristería de Terrallende; en TBC Classic corresponde al tramo 300–375."
+      },
+      {
+        "question": "¿Dónde se aprende Herboristería de TBC (Terrallende)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en Península del Fuego Infernal, además de los instructores en Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué hierbas se recolectan en Terrallende?",
+        "answer": "Las principales son Hierba vil, Gloria de ensueño, Velonoche, Teropiña, Flor abisal, Vid pesadilla y Liquen antiguo."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para farmear Hierba vil y Gloria de ensueño?",
+        "answer": "Península del Fuego Infernal es ideal para Hierba vil, mientras que Marisma de Zangar y Nagrand concentran mucha Gloria de ensueño."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Península del Fuego Infernal</div>Aprende Herboristería de Terrallende y recorre el perímetro de la <strong>Península del Fuego Infernal</strong> recolectando <strong>Hierba vil</strong> y <strong>Gloria de ensueño</strong>.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
+      },
+      {
+        "min": 25,
         "max": 45,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 45: Península</div>Recolecta <strong>Gloria de Honor</strong> en la Península del Fuego Infernal.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 25 – 45: Marisma de Zangar</div>Baja a <strong>Marisma de Zangar</strong> para farmear <strong>Gloria de ensueño</strong> y <strong>Velonoche</strong> (y <strong>Liquen antiguo</strong> si entras en las mazmorras de Reserva Colmillo Torcido)."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 45 – 60: Bosque de Terokkar y Nagrand</div>Recorre las arboledas de <strong>Bosque de Terokkar</strong> para recolectar <strong>Teropiña</strong> y completa el tramo en las praderas de <strong>Nagrand</strong> con <strong>Gloria de ensueño</strong>."
+      },
+      {
+        "min": 60,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 60 – 75: Tormenta Abisal y Valle Sombraluna</div>Remata hasta nivel 75 (375 en Classic) buscando <strong>Flor abisal</strong> en <strong>Tormenta Abisal</strong> y <strong>Vid pesadilla</strong> en <strong>Valle Sombraluna</strong>.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
       }
     ]
   },

@@ -140,15 +140,62 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Cocina",
     "maxLevel": 75,
-    "description": "Explora la cocina de Terrallende con ingredientes exóticos de otro mundo.",
+    "seoTitle": "Guía Cocina TBC Terrallende (1-75) | Recetas y Zonas",
+    "seoDescription": "Guía de Cocina 1-75 (300-375 Classic) en Terrallende (TBC): recetas desde Perritos de devastador y Costillas de buitre hasta Filetes de uñagrieta en Nagrand.",
+    "description": "Guía completa de Cocina de Terrallende en The Burning Crusade (1-75 en Retail / 300-375 en TBC Classic). Mejores recetas con carne y pescado de Terrallende hasta los Filetes de uñagrieta.",
+    "trainer": {
+      "name": "Instructores de Cocina de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. En Shattrath también tienes misiones diarias de cocina."
+    },
+    "tips": [
+      "Guarda la carne de devastador y la carne de buitre que obtengas en Península del Fuego Infernal para cubrir los primeros 25 puntos casi gratis.",
+      "Los peces de Marisma de Zangar y Terokkar permiten subir el tramo medio sin depender de los precios de la carne en subasta.",
+      "En Nagrand farmear Carne de uñagrieta es muy rentable porque los Filetes de uñagrieta son de las comidas más populares de TBC.",
+      "Haz las misiones diarias de cocina en Ciudad de Shattrath para conseguir recetas adicionales."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Cocina de TBC (Terrallende)?",
+        "answer": "En Bastión del Honor (Alianza), Thrallmar (Horda) en Península del Fuego Infernal y también con los instructores y misiones diarias de Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué carne es mejor para subir Cocina rápido en Terrallende?",
+        "answer": "Empieza con Carne de devastador en Península del Fuego Infernal y remata con Carne de uñagrieta en Nagrand."
+      },
+      {
+        "question": "¿A qué niveles equivale Cocina de Terrallende en Classic?",
+        "answer": "El tramo 1–75 de Retail equivale al rango 300–375 de Cocina Maestro en TBC Classic."
+      },
+      {
+        "question": "¿Conviene subir Cocina junto a Pesca en Terrallende?",
+        "answer": "Sí, los bancos de Pez espora y los lagos de Terokkar y Nagrand aportan muchos ingredientes útiles para subir Cocina gastando muy poco."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {
+          "Carne de devastador": 25
+        },
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Península del Fuego Infernal</div>Comienza preparando <strong>Perritos de devastador</strong> y <strong>Costillas de buitre</strong> con la carne de las criaturas iniciales de la zona."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Carne de uñagrieta": 25
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Marisma de Zangar y Bosque de Terokkar</div>Avanza con platos de pescado de Terrallende (como los obtenidos en Marisma de Zangar) y recetas de carne de basilisco o bestias de Terokkar."
+      },
+      {
+        "min": 50,
         "max": 75,
         "mats": {
-          "Carne de uñagrieta": 75
+          "Carne de uñagrieta": 50
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 75: Terrallende</div>Empieza con <b>Perros de Ravager</b> en Península y termina con <b>Filetes de Uñagrieta</b> en Nagrand."
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Nagrand y Filetes de uñagrieta</div>Completa hasta 75 (375 en Classic) cocinando <strong>Filetes de uñagrieta</strong> en Nagrand y revisando las misiones diarias de cocina de Ciudad de Shattrath."
       }
     ]
   },

@@ -140,23 +140,62 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 75,
-    "description": "Primeros Auxilios en Terrallende utilizando el tejido abisal.",
+    "seoTitle": "Guía Primeros Auxilios TBC Terrallende | Vendas Abisales",
+    "seoDescription": "Sube Primeros Auxilios en Terrallende (TBC): dónde comprar los manuales de Venda de tejido abisal y Venda de tejido abisal gruesa en Bastión del Honor y Thrallmar.",
+    "description": "Guía completa de Primeros Auxilios en Terrallende (TBC Classic 300-375). Dónde comprar los manuales de Venda de tejido abisal y Venda de tejido abisal gruesa en Península del Fuego Infernal.",
+    "trainer": {
+      "name": "Vendedores de manuales de Primeros Auxilios",
+      "location": "Templo de Telhamat (Alianza) y Avanzada del Halcón (Horda), Península del Fuego Infernal",
+      "notes": "En TBC Classic los manuales de Maestro en primeros auxilios se compran en Península del Fuego Infernal (y también en Bastión del Honor / Thrallmar). En Retail moderno las vendas pasaron a Sastrería."
+    },
+    "tips": [
+      "Guarda todo el Paño de tejido abisal que consigas subiendo nivel en Terrallende: cubre toda la subida sin necesidad de acudir a subasta.",
+      "El manual de Venda de tejido abisal gruesa se vende en los puestos de Templo de Telhamat (Alianza) y Avanzada del Halcón (Horda).",
+      "Si juegas en Retail moderno, recuerda que Primeros Auxilios se integró dentro de la profesión de Sastrería.",
+      "Las vendas gruesas siguen siendo muy útiles en TBC Classic para clases sin sanación propia entre combates."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se compran los manuales de Primeros Auxilios en TBC?",
+        "answer": "En Templo de Telhamat para la Alianza y en Avanzada del Halcón para la Horda, ambos en la Península del Fuego Infernal (además de Bastión del Honor y Thrallmar)."
+      },
+      {
+        "question": "¿Cuántos Paños de tejido abisal se necesitan en Terrallende?",
+        "answer": "Alrededor de 100 Paños de tejido abisal en total entre las Vendas de tejido abisal y las Vendas de tejido abisal gruesas."
+      },
+      {
+        "question": "¿Sigue existiendo Primeros Auxilios en Retail?",
+        "answer": "No como profesión separada: en Retail moderno la fabricación de vendas se trasladó a Sastrería."
+      },
+      {
+        "question": "¿A qué rango equivale en TBC Classic?",
+        "answer": "Corresponde al tramo 300–375 de Maestro en primeros auxilios."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 40,
+        "max": 30,
         "mats": {
           "Paño de tejido abisal": 40
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 40</div><br>Fabrica <span class=\"recipe-name\">Vendas de tejido abisal</span> con los paños que caen en la Península del Fuego Infernal."
+        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 30: Manual y vendas iniciales</div>Compra el manual de Primeros Auxilios de Terrallende en <strong>Bastión del Honor</strong> / <strong>Templo de Telhamat</strong> (Alianza) o <strong>Thrallmar</strong> / <strong>Avanzada del Halcón</strong> (Horda) y fabrica <strong>Vendas de tejido abisal</strong>."
       },
       {
-        "min": 40,
+        "min": 30,
+        "max": 60,
+        "mats": {
+          "Paño de tejido abisal": 40
+        },
+        "description": "<div class=\"step-title\">Primeros Auxilios 30 – 60: Vendas de tejido abisal gruesas</div>Aprende la receta de <strong>Vendas de tejido abisal gruesas</strong> en <strong>Avanzada del Halcón</strong> (Horda) o <strong>Bastión del Honor / Templo de Telhamat</strong> (Alianza) usando el paño obtenido en mazmorras y misiones."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {
-          "Paño de tejido abisal": 60
+          "Paño de tejido abisal": 20
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 40 – 75</div><br>Aprende <span class=\"recipe-name\">Vendas de tejido abisal pesadas</span> en Falcon Watch o Honor Hold para llegar al máximo."
+        "description": "<div class=\"step-title\">Primeros Auxilios 60 – 75: Remate hasta 375</div>Continúa fabricando <strong>Vendas de tejido abisal gruesas</strong> hasta alcanzar el nivel máximo. <em>Nota: en Retail moderno las vendas forman parte de Sastrería.</em>"
       }
     ]
   },

@@ -341,7 +341,38 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Encantamiento",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Encantamiento (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Encantamiento TBC Terrallende (1-75) | Materiales",
+    "seoDescription": "Guía de Encantamiento 1-75 (300-375 Classic) en Terrallende (TBC): Polvo arcano, Esencias bidimensionales, Aceite de zahorí y Esfera de Vacío paso a paso.",
+    "description": "Guía completa de nivelación de Encantamiento (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Lista de materiales con Polvo arcano, Esencias bidimensionales y Cristal de vacío.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail va de 1 a 75 y en TBC Classic equivale a 300–375. Desencantar equipo verde de Terrallende te ahorrará mucho oro en Polvo arcano."
+    },
+    "tips": [
+      "Desencanta todo el equipo verde que consigas haciendo misiones y mazmorras de Terrallende para cubrir gran parte del Polvo arcano.",
+      "Guarda las Vitelas de encantamiento (si juegas en Retail) para encantar y vender pergaminos en subasta en lugar de sobreescribir tu propio equipo.",
+      "El Aceite de zahorí excelente (40–50) permite variar materiales si las esencias bidimensionales están caras.",
+      "La Esfera de Vacío en el tramo 69–75 convierte tus Cristales de vacío en un reactivo útil y fácil de colocar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Encantamiento de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en Península del Fuego Infernal, y también en Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Cuántos Polvos arcanos se necesitan aproximadamente?",
+        "answer": "La ruta completa utiliza alrededor de 638 unidades de Polvo arcano entre el nivel 1 y el 69."
+      },
+      {
+        "question": "¿Cómo conseguir Esfera de Vacío para el tramo final?",
+        "answer": "La receta se aprende en los niveles finales y transforma Cristales de vacío obtenidos al desencantar equipo épico de Terrallende."
+      },
+      {
+        "question": "¿Con qué profesión combina mejor Encantamiento en TBC?",
+        "answer": "Sastrería es la pareja ideal porque puedes desencantar todas las piezas verdes y azules creadas con Paño de tejido abisal."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -349,7 +380,7 @@
         "mats": {
           "Polvo arcano": 54
         },
-        "description": "<strong>Encantamiento 1 – 10</strong><br><span class=\"recipe-name\">Encantar brazales: asalto inferior &rarr;</span> 54 Polvo arcano."
+        "description": "<strong>Encantamiento 1 – 10: Brazales (asalto inferior)</strong><br><span class=\"recipe-name\">Encantar brazales: asalto inferior &rarr;</span> 54 Polvo arcano."
       },
       {
         "min": 10,
@@ -357,7 +388,7 @@
         "mats": {
           "Polvo arcano": 36
         },
-        "description": "<strong>Encantamiento 10 – 16</strong><br><span class=\"recipe-name\">Encantar brazales: lozanía &rarr;</span> 36 Polvo arcano."
+        "description": "<strong>Encantamiento 10 – 16: Brazales (lozanía)</strong><br><span class=\"recipe-name\">Encantar brazales: lozanía &rarr;</span> 36 Polvo arcano."
       },
       {
         "min": 16,
@@ -365,7 +396,7 @@
         "mats": {
           "Polvo arcano": 128
         },
-        "description": "<strong>Encantamiento 16 – 30</strong><br><span class=\"recipe-name\">Encantar capa: armadura sublime &rarr;</span> 128 Polvo arcano."
+        "description": "<strong>Encantamiento 16 – 30: Capa (armadura sublime)</strong><br><span class=\"recipe-name\">Encantar capa: armadura sublime &rarr;</span> 128 Polvo arcano."
       },
       {
         "min": 30,
@@ -373,7 +404,7 @@
         "mats": {
           "Polvo arcano": 75
         },
-        "description": "<strong>Encantamiento 30 – 35</strong><br><span class=\"recipe-name\">Encantar escudo: aguante sublime &rarr;</span> 75 Polvo arcano."
+        "description": "<strong>Encantamiento 30 – 35: Escudo (aguante sublime)</strong><br><span class=\"recipe-name\">Encantar escudo: aguante sublime &rarr;</span> 75 Polvo arcano."
       },
       {
         "min": 35,
@@ -382,7 +413,7 @@
           "Fragmento centelleante grande": 5,
           "Esencia bidimensional inferior": 20
         },
-        "description": "<strong>Encantamiento 35 – 40</strong><br><span class=\"recipe-name\">Encantar escudo: armadura &rarr;</span> 5 Fragmento centelleante grande, 20 Esencia bidimensional inferior."
+        "description": "<strong>Encantamiento 35 – 40: Escudo (armadura)</strong><br><span class=\"recipe-name\">Encantar escudo: armadura &rarr;</span> 5 Fragmento centelleante grande, 20 Esencia bidimensional inferior."
       },
       {
         "min": 40,
@@ -392,7 +423,7 @@
           "Vid pesadilla": 15,
           "Vial de cristal": 15
         },
-        "description": "<strong>Encantamiento 40 – 50</strong><br><span class=\"recipe-name\">Aceite de zahorí excelente &rarr;</span> 45 Polvo arcano, 15 Vid pesadilla, 15 Vial de cristal."
+        "description": "<strong>Encantamiento 40 – 50: Aceite de zahorí excelente</strong><br><span class=\"recipe-name\">Aceite de zahorí excelente &rarr;</span> 45 Polvo arcano, 15 Vid pesadilla, 15 Vial de cristal."
       },
       {
         "min": 50,
@@ -401,7 +432,7 @@
           "Polvo arcano": 300,
           "Esencia bidimensional superior": 25
         },
-        "description": "<strong>Encantamiento 50 – 69</strong><br><span class=\"recipe-name\">Encantar guantes: fuerza sublime &rarr;</span> 300 Polvo arcano, 25 Esencia bidimensional superior."
+        "description": "<strong>Encantamiento 50 – 69: Guantes (fuerza sublime)</strong><br><span class=\"recipe-name\">Encantar guantes: fuerza sublime &rarr;</span> 300 Polvo arcano, 25 Esencia bidimensional superior."
       },
       {
         "min": 69,
@@ -409,7 +440,7 @@
         "mats": {
           "Cristal de vacío": 12
         },
-        "description": "<strong>Encantamiento 69 – 75</strong><br><span class=\"recipe-name\">Esfera de Vacío &rarr;</span> 12 Cristal de vacío."
+        "description": "<strong>Encantamiento 69 – 75: Esfera de Vacío</strong><br><span class=\"recipe-name\">Esfera de Vacío &rarr;</span> 12 Cristal de vacío. Remata hasta 75 (375 en Classic)."
       }
     ]
   },

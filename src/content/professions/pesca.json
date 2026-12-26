@@ -74,25 +74,57 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Pesca",
     "maxLevel": 75,
-    "description": "Pesca en los lagos mágicos del fragmentado mundo de Terrallende.",
+    "seoTitle": "Guía Pesca TBC Terrallende (1-75) | Zonas y Mr. Pinchy",
+    "seoDescription": "Sube Pesca 1-75 (300-375 Classic) en Terrallende (TBC): bancos de Pez espora en Zangar, lagos de Nagrand y Terokkar, diarias del Viejo Barlo y Mr. Pinchy.",
+    "description": "Guía completa de Pesca de Terrallende en The Burning Crusade (1-75 en Retail / 300-375 en TBC Classic). Bancos de Pez espora en Marisma de Zangar, lagos de Nagrand y Terokkar, diarias del Viejo Barlo y Mr. Pinchy.",
+    "trainer": {
+      "name": "Viejo Barlo y Refugio Cenarion",
+      "location": "Marisma de Zangar (Refugio Cenarion) y afueras de Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. El Viejo Barlo entrega misiones diarias de pesca a las afueras de Shattrath."
+    },
+    "tips": [
+      "En Marisma de Zangar prioriza los bancos de Pez espora: además de subir rápido, son muy útiles para Cocina.",
+      "Los lagos altos de Bosque de Terokkar (accesibles volando) son donde aparecen los Bancos mixtos con opción a pescar a Mr. Pinchy.",
+      "Visita cada día al Viejo Barlo fuera de Ciudad de Shattrath para completar su misión diaria de pesca y ganar bolsas de recompensa.",
+      "Lleva señuelos si juegas en TBC Classic para evitar que se escapen capturas en zonas de nivel alto."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Pesca de Terrallende (TBC)?",
+        "answer": "En Marisma de Zangar (Refugio Cenarion) o con los instructores y el Viejo Barlo cerca de Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Dónde se pesca Mr. Pinchy en Terrallende?",
+        "answer": "En los bancos mixtos de los lagos de las Tierras Altas del Bosque de Terokkar (necesitas montura voladora para acceder)."
+      },
+      {
+        "question": "¿A qué niveles equivale Pesca de Terrallende en Classic?",
+        "answer": "El tramo 1–75 de Retail equivale al rango 300–375 de Pesca en TBC Classic."
+      },
+      {
+        "question": "¿Qué misiones diarias de pesca hay en TBC?",
+        "answer": "Las misiones diarias del Viejo Barlo, situado junto al lago a las afueras de Ciudad de Shattrath en Bosque de Terokkar."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 40,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 40: Península y Marisma</div>Pesca en los estanques de Marisma de Zangar. Busca los bancos de <b>Pez espora</b>; comerlo aumenta tu aguante y espíritu."
+        "description": "<div class=\"step-title\">Pesca 1 – 40: Península y Marisma de Zangar</div>Pesca en los estanques de <strong>Marisma de Zangar</strong> y busca los bancos de <strong>Pez espora</strong>; además de subir rápido, comerlo aumenta tu aguante y espíritu.",
+        "routeImage": "/images/routes/generic_fishing_route.webp"
       },
       {
         "min": 40,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 40 – 75: Nagrand y Terokkar</div>Los lagos de Nagrand son perfectos. Ve a los lagos de las Tierras Altas de Terokkar para pescar en los <b>Bancos mixtos</b>."
+        "description": "<div class=\"step-title\">Pesca 40 – 75: Nagrand y Bosque de Terokkar</div>Los lagos de <strong>Nagrand</strong> ofrecen aguas tranquilas y abundantes. Cuando puedas volar, sube a los lagos altos de <strong>Bosque de Terokkar</strong> para pescar en los <strong>Bancos mixtos</strong>."
       },
       {
         "min": 75,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Hitos de TBC:</div><ul><li><b>Mr. Pinchy:</b> Pesca en los bancos de Terokkar para intentar conseguir esta mascota rarísima.</li><li><b>Diarios de Shattrath:</b> Completa las misiones diarias del Viejo Barlo fuera de la ciudad.</li></ul>"
+        "description": "<div class=\"step-title\">Hitos y extras de TBC</div><ul><li><strong>Mr. Pinchy:</strong> Pesca en los bancos de las alturas de Terokkar para intentar conseguir esta mascota rarísima.</li><li><strong>Diarias de Shattrath:</strong> Completa las misiones diarias del <strong>Viejo Barlo</strong> a las afueras de la ciudad.</li></ul>"
       }
     ]
   },

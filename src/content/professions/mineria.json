@@ -97,20 +97,65 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Minería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Minería en Outland (TBC).",
+    "seoTitle": "Guía Minería TBC Terrallende (1-75) | Hierro Vil y Rutas",
+    "seoDescription": "Guía de Minería 1-75 (300-375 Classic) en Terrallende (TBC): mejores rutas de Hierro vil, Adamantita y Korio en Península del Fuego Infernal, Nagrand y Terokkar.",
+    "description": "Guía completa de Minería de Terrallende en The Burning Crusade (1-75 en Retail / 300-375 en TBC Classic). Mejores rutas de Hierro vil, Adamantita, Adamantita rica y Vetas de korio.",
+    "trainer": {
+      "name": "Instructores de Minería de Terrallende",
+      "location": "Bastión del Honor (Alianza) y Thrallmar (Horda), Península del Fuego Infernal",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. Fundir menas en la forja también ayuda a acelerar los primeros tramos."
+    },
+    "tips": [
+      "En Península del Fuego Infernal rodea las montañas y bordes del mapa: es donde más Depósitos de hierro vil aparecen seguidos.",
+      "Nagrand es la mejor zona de todo Terrallende para farmear Adamantita y Depósitos ricos de adamantita (incluyendo cuevas).",
+      "Las Vetas de korio son poco frecuentes y muy valiosas: búscalas mientras farmeas Adamantita en Nagrand, Valle Sombraluna o Tormenta Abisal.",
+      "Empareja Minería con Herrería, Ingeniería o Joyería para abastecerte de barras y ahorrar mucho oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Minería de TBC (Terrallende)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en la Península del Fuego Infernal."
+      },
+      {
+        "question": "¿Dónde farmear Hierro vil más rápido en Terrallende?",
+        "answer": "La Península del Fuego Infernal tiene la ruta más densa de Depósitos de hierro vil, especialmente si sigues el perímetro montañoso."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para Adamantita en TBC?",
+        "answer": "Nagrand destaca por su alta cantidad de nodos y Depósitos ricos de adamantita, seguido de Bosque de Terokkar y Valle Sombraluna."
+      },
+      {
+        "question": "¿Dónde aparecen las Vetas de korio?",
+        "answer": "Comparten puntos de aparición raros con Adamantita y Hierro vil en zonas de nivel alto como Nagrand, Valle Sombraluna y Tormenta Abisal."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 1 – 25: Península del Fuego Infernal (Hierro vil)</div>Empieza recorriendo los bordes y montañas de la <strong>Península del Fuego Infernal</strong> picando <strong>Depósitos de hierro vil</strong>. Fundir tus propias barras te ahorrará tiempo.",
+        "routeImage": "/images/routes/tbc_fel_iron.webp"
+      },
+      {
+        "min": 25,
         "max": 45,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 45: Hierro vil</div>Mina <strong>Hierro vil</strong> en la Península del Fuego Infernal.",
+        "description": "<div class=\"step-title\">Minería 25 – 45: Marisma de Zangar y Bosque de Terokkar</div>Continúa en <strong>Marisma de Zangar</strong> y <strong>Bosque de Terokkar</strong> combinando <strong>Hierro vil</strong> con tus primeros depósitos de <strong>Adamantita</strong>.",
         "routeImage": "/images/routes/tbc_fel_iron.webp"
       },
       {
         "min": 45,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 45 – 65: Nagrand (Adamantita y nodos ricos)</div><strong>Nagrand</strong> es el mejor mapa para farmear <strong>Adamantita</strong> y <strong>Depósitos ricos de adamantita</strong>. Revisa también las cuevas y bordes del cráter.",
+        "routeImage": "/images/routes/tbc_adamantite.webp"
+      },
+      {
+        "min": 65,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 45 – 75: Adamantita</div>Busca <strong>Adamantita</strong> en Nagrand o Terokkar.",
+        "description": "<div class=\"step-title\">Minería 65 – 75: Valle Sombraluna y Tormenta Abisal (Korio)</div>Completa hasta nivel 75 (375 en Classic) en <strong>Valle Sombraluna</strong> y <strong>Tormenta Abisal</strong> recogiendo Adamantita rica y cualquier <strong>Veta de korio</strong> rara que encuentres.",
         "routeImage": "/images/routes/tbc_adamantite.webp"
       }
     ]

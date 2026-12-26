@@ -167,7 +167,38 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Joyería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Joyería (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Joyería TBC Terrallende (1-75) | Gemas y Materiales",
+    "seoDescription": "Guía de Joyería 1-75 (300-375 Classic) en Terrallende (TBC): prospección, Granate de sangre, Adamantita mercúrica, Estrella de Elune y diamantes a nivel 75.",
+    "description": "Guía completa de nivelación de Joyería (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Lista de gemas y materiales, Adamantita mercúrica y diamantes de meta.",
+    "trainer": {
+      "name": "Instructores de Joyería de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. Prospectar Hierro vil y Adamantita suele salir más barato que comprar cada gema suelta."
+    },
+    "tips": [
+      "Prospecta lotes de Mena de hierro vil y Adamantita si están baratas en subasta: te dará Granate de sangre, Draenita y Partículas de adamantita.",
+      "Guarda las 10 unidades de Adamantita mercúrica creadas en el tramo 25–35: las reutilizarás en el Anillo de adamantita pesado (40–50).",
+      "Si en tu servidor los Rubíes vivos están caros, consulta tallas alternativas de gemas azules/moradas de Terrallende.",
+      "Combina Joyería con Minería para extraer tu propio Hierro vil y Adamantita en Península y Nagrand."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Joyería de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en Península del Fuego Infernal, además de Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué gemas se utilizan en Joyería de TBC?",
+        "answer": "Granate de sangre, Draenita de Sombras, Estrella de Elune, Rubí vivo y Diamante de tormenta de tierra para el tramo final."
+      },
+      {
+        "question": "¿Para qué se guarda la Adamantita mercúrica?",
+        "answer": "Las 10 unidades elaboradas entre nivel 25 y 35 se reutilizan directamente en el tramo 40–50 para fabricar Anillos de adamantita pesados."
+      },
+      {
+        "question": "¿Conviene prospectar menas para subir Joyería en Terrallende?",
+        "answer": "Sí, prospectar Hierro vil y Adamantita suele ahorrar oro frente a comprar las gemas una por una en subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -175,7 +206,7 @@
         "mats": {
           "Granate de sangre": 40
         },
-        "description": "<strong>Joyería 1 – 25</strong><br><span class=\"recipe-name\">Granate de sangre llamativo &rarr;</span> 40 Granate de sangre."
+        "description": "<strong>Joyería 1 – 25: Granate de sangre llamativo</strong><br><span class=\"recipe-name\">Granate de sangre llamativo &rarr;</span> 40 Granate de sangre (o cualquier gema común de Terrallende que tengas más barata)."
       },
       {
         "min": 25,
@@ -184,7 +215,7 @@
           "Partículas de adamantita": 40,
           "Tierra primigenia": 10
         },
-        "description": "<strong>Joyería 25 – 35</strong><br>Adamantita mercúrica."
+        "description": "<strong>Joyería 25 – 35: Adamantita mercúrica</strong><br>Elabora 10 unidades de <strong>Adamantita mercúrica</strong> y guárdalas para el tramo 40–50."
       },
       {
         "min": 35,
@@ -192,7 +223,7 @@
         "mats": {
           "Draenita de Sombras": 10
         },
-        "description": "<strong>Joyería 35 – 40</strong><br>Draenita de sombras soberana."
+        "description": "<strong>Joyería 35 – 40: Draenita de sombras soberana</strong><br>Talla 10 unidades de <strong>Draenita de sombras soberana</strong> para llegar a nivel 40."
       },
       {
         "min": 40,
@@ -201,7 +232,7 @@
           "Barra de adamantita": 10,
           "Adamantita mercúrica": 10
         },
-        "description": "<strong>Joyería 40 – 50</strong><br>Anillo de adamantita pesado."
+        "description": "<strong>Joyería 40 – 50: Anillo de adamantita pesado</strong><br>Reutiliza tus 10 unidades de <strong>Adamantita mercúrica</strong> junto con 10 Barras de adamantita para fabricar <strong>Anillos de adamantita pesados</strong>."
       },
       {
         "min": 50,
@@ -209,7 +240,7 @@
         "mats": {
           "Estrella de Elune": 10
         },
-        "description": "<strong>Joyería 50 – 60</strong><br>Estrella de Elune rígida."
+        "description": "<strong>Joyería 50 – 60: Estrella de Elune rígida</strong><br>Talla gemas de <strong>Estrella de Elune rígida</strong> hasta alcanzar nivel 60."
       },
       {
         "min": 60,
@@ -217,7 +248,7 @@
         "mats": {
           "Rubí vivo": 12
         },
-        "description": "<strong>Joyería 60 – 70</strong><br>Rosa de Kailee."
+        "description": "<strong>Joyería 60 – 70: Rosa de Kailee</strong><br>Elabora <strong>Rosa de Kailee</strong> con Rubí vivo (o una talla rara equivalente según los precios de tu servidor)."
       },
       {
         "min": 70,
@@ -225,7 +256,7 @@
         "mats": {
           "Diamante de tormenta de tierra": 5
         },
-        "description": "<strong>Joyería 70 – 75</strong><br>Diamante de tormenta de tierra perspicaz."
+        "description": "<strong>Joyería 70 – 75: Diamante de tormenta de tierra perspicaz</strong><br>Remata hasta nivel 75 (375 en Classic) tallando 5 <strong>Diamantes de tormenta de tierra perspicaces</strong>."
       }
     ]
   },

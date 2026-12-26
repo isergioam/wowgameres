@@ -416,7 +416,38 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Ingeniería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Ingeniería (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Ingeniería TBC Terrallende (1-75) | Korio y Ruta",
+    "seoDescription": "Sube Ingeniería 1-75 (300-375 Classic) en Terrallende (TBC): materiales de Hierro vil, Marco de adamantita, Batería de korio y Robot de reparación paso a paso.",
+    "description": "Guía completa de nivelación de Ingeniería (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Tornillos y envolturas de hierro vil, Marco de adamantita, Batería de korio y Robot de reparación.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en TBC Classic equivale a 300–375. Conserva todos los tornillos, envolturas, marcos y Baterías de korio que fabriques: se reutilizan en el tramo final."
+    },
+    "tips": [
+      "NO vendas los Tornillos, Envolturas de hierro vil, Marcos de adamantita ni las Baterías de korio: los necesitarás en el tramo 60–75.",
+      "La Batería de korio (nivel 55–60 / 355–360 Classic) usa 1 Barra de korio y 1 Fuego primigenio por unidad; prepara 6 para completar el tramo final.",
+      "Puedes elegir entre especialización Gnómica o Goblin para desbloquear artilugios, teletransportadores y gafas clásicas de TBC.",
+      "Empareja Ingeniería con Minería para extraer tu propio Hierro vil, Adamantita y Vetas de korio raras."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se fabrica la Batería de korio en WoW 3.3.5 / TBC?",
+        "answer": "En Ingeniería de Terrallende (55–60 en Retail / 355–360 en Classic) cada Batería de korio requiere 1 Barra de korio y 1 Fuego primigenio. Para esta ruta necesitas fabricar 6 Baterías de korio."
+      },
+      {
+        "question": "¿Dónde se aprende Ingeniería de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en Península del Fuego Infernal, y también en Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué se hace con las Envolturas, Marcos de adamantita y Baterías de korio?",
+        "answer": "Se reutilizan directamente en el tramo 60–75 para fabricar Rifles de adamantita y Robots de reparación hasta alcanzar nivel máximo."
+      },
+      {
+        "question": "¿Qué profesión es mejor para acompañar Ingeniería en TBC?",
+        "answer": "Minería es imprescindible si quieres farmear tu propio Hierro vil, Adamantita y las raras Vetas de korio sin gastar oro en subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -426,7 +457,7 @@
           "Mota de tierra": 20,
           "Mota de fuego": 10
         },
-        "description": "<strong>Ingeniería 1 – 20</strong><br>Fabricación de materiales base: Tornillos, Pólvora y Envolturas de hierro vil."
+        "description": "<strong>Ingeniería 1 – 20: Tornillos, pólvora y envolturas</strong><br>Fabrica los materiales base que reutilizarás durante toda la guía: <strong>Puñados de tornillos de hierro vil</strong>, <strong>Pólvora elemental</strong> y <strong>Envolturas de hierro vil</strong>. ¡Guárdalos todos!"
       },
       {
         "min": 20,
@@ -436,7 +467,7 @@
           "Puñado de tornillos de hierro vil": 10,
           "Pólvora elemental": 5
         },
-        "description": "<strong>Ingeniería 20 – 25</strong><br><span class=\"recipe-name\">Bomba de hierro vil &rarr;</span> 5+5+10 mats."
+        "description": "<strong>Ingeniería 20 – 25: Bomba de hierro vil</strong><br><span class=\"recipe-name\">Bomba de hierro vil &rarr;</span> 5 Envoltura de hierro vil, 10 Puñado de tornillos de hierro vil, 5 Pólvora elemental."
       },
       {
         "min": 25,
@@ -445,7 +476,7 @@
           "Barra de adamantita": 136,
           "Tierra primigenia": 34
         },
-        "description": "<strong>Ingeniería 25 – 35</strong><br><span class=\"recipe-name\">Marco de adamantita &rarr;</span> 136 Barra de adamantita, 34 Tierra primigenia."
+        "description": "<strong>Ingeniería 25 – 35: Marco de adamantita</strong><br><span class=\"recipe-name\">Marco de adamantita &rarr;</span> 136 Barra de adamantita, 34 Tierra primigenia. Conserva los 34 marcos para el tramo 60–75."
       },
       {
         "min": 35,
@@ -454,7 +485,7 @@
           "Paño de tejido abisal": 35,
           "Pólvora elemental": 35
         },
-        "description": "<strong>Ingeniería 35 – 55</strong><br><span class=\"recipe-name\">Bengala de humo blanco &rarr;</span> 35 Paño de tejido abisal, 35 Pólvora elemental."
+        "description": "<strong>Ingeniería 35 – 55: Bengala de humo blanco</strong><br><span class=\"recipe-name\">Bengala de humo blanco &rarr;</span> 35 Paño de tejido abisal, 35 Pólvora elemental. Una de las recetas más económicas de este rango."
       },
       {
         "min": 55,
@@ -463,7 +494,7 @@
           "Barra de korio": 6,
           "Fuego primigenio": 6
         },
-        "description": "<strong>Ingeniería 55 – 60</strong><br><span class=\"recipe-name\">Batería de korio &rarr;</span> 6 Barra de korio, 6 Fuego primigenio."
+        "description": "<strong>Ingeniería 55 – 60: Batería de korio</strong><br><span class=\"recipe-name\">6x Batería de korio &rarr;</span> 6 Barra de korio, 6 Fuego primigenio. Imprescindibles para rematar la guía con Rifles de adamantita o Robots de reparación."
       },
       {
         "min": 60,
@@ -474,7 +505,7 @@
           "Barra de adamantita": 48,
           "Batería de korio": 6
         },
-        "description": "<strong>Ingeniería 60 – 75</strong><br><span class=\"recipe-name\">Rifle de adamantita y Robot de reparación &rarr;</span> Uso de los marcos y baterías fabricados anteriormente."
+        "description": "<strong>Ingeniería 60 – 75: Rifle de adamantita y Robot de reparación</strong><br><span class=\"recipe-name\">Rifle de adamantita y Robot de reparación &rarr;</span> Reutiliza todos los marcos, envolturas y las 6 Baterías de korio fabricadas anteriormente para llegar a 75 (375 en Classic)."
       }
     ]
   },

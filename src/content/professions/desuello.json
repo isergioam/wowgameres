@@ -85,14 +85,64 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Desuello",
     "maxLevel": 75,
-    "description": "Desuella en Terrallende.",
+    "seoTitle": "Guía Desuello TBC Terrallende (1-75) | Rutas y Cuero",
+    "seoDescription": "Sube Desuello 1-75 (300-375 Classic) en Terrallende (TBC): rutas de Cuero de pellejo nudoso, Cuero de uñagrieta y Escamas viles en Fuego Infernal y Nagrand.",
+    "description": "Guía completa de Desuello de Terrallende en The Burning Crusade (1-75 en Retail / 300-375 en TBC Classic). Mejores zonas para farmear Cuero de pellejo nudoso, Cuero de uñagrieta grueso y Pelaje vil.",
+    "trainer": {
+      "name": "Instructores de Desuello de Terrallende",
+      "location": "Bastión del Honor (Alianza) y Thrallmar (Horda), Península del Fuego Infernal",
+      "notes": "En Retail va de 1 a 75 y en TBC Classic equivale a 300–375. Lleva siempre un cuchillo de desuello en la bolsa."
+    },
+    "tips": [
+      "En Península del Fuego Infernal los jabalíes infernales y devastadores reaparecen rápido y son ideales para empezar.",
+      "Nagrand es el mejor punto de farmeo de todo TBC gracias a las manadas de uñagrietas y talbuks.",
+      "El Cuero de uñagrieta grueso y el Pelaje vil suelen mantener buena demanda para Peletería (Tambores de batalla y de pánico).",
+      "Empareja Desuello con Peletería para aprovechar cada cuero y escama sin depender de subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Desuello de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza) o Thrallmar (Horda) en la Península del Fuego Infernal."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para subir Desuello en TBC?",
+        "answer": "Península del Fuego Infernal para los primeros 25 puntos y Nagrand para subir rápido hasta nivel alto con uñagrietas y talbuks."
+      },
+      {
+        "question": "¿Dónde se consigue Cuero de uñagrieta grueso?",
+        "answer": "Desollando las manadas de uñagrietas repartidas por las llanuras de Nagrand."
+      },
+      {
+        "question": "¿Qué cuero principal se obtiene en Terrallende?",
+        "answer": "Principalmente Cuero de pellejo nudoso (y sus restos), acompañado de Cuero de uñagrieta grueso y Pelaje vil en zonas avanzadas."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Península del Fuego Infernal</div>Desuella jabalíes infernales y devastadores cerca de tu base inicial para conseguir <strong>Cuero de pellejo nudoso</strong> rápidamente.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 45: Marisma de Zangar y Bosque de Terokkar</div>Sigue con bestias de pantano en <strong>Marisma de Zangar</strong> y basiliscos o lobos en <strong>Bosque de Terokkar</strong> para seguir acumulando cuero y escamas."
+      },
+      {
+        "min": 45,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 45 – 65: Nagrand (Uñagrietas y Talbuks)</div>En <strong>Nagrand</strong> encontrarás enormes manadas de uñagrietas y talbuks que sueltan <strong>Cuero de pellejo nudoso</strong> y <strong>Cuero de uñagrieta grueso</strong> muy demandados.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
+      },
+      {
+        "min": 65,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 75: Terrallende</div>Desuella en la Península del Fuego Infernal y progresa hacia Nagrand.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 65 – 75: Valle Sombraluna y Montañas Filospada</div>Remata hasta 75 (375 en Classic) desollando bestias y dragones de nivel alto en <strong>Valle Sombraluna</strong> y <strong>Montañas Filospada</strong> para conseguir <strong>Pelaje vil</strong> y escamas."
       }
     ]
   },

@@ -182,7 +182,38 @@
     "expansionName": "The Burning Crusade (TBC)",
     "professionName": "Inscripción",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Inscripción (1-75) en The Burning Crusade (TBC) de World of Warcraft.",
+    "seoTitle": "Guía Inscripción TBC Terrallende (1-75) | Tintas y Ruta",
+    "seoDescription": "Sube Inscripción 1-75 (300-375 Classic) en Terrallende (TBC): molienda de Hierba vil y Gloria de ensueño, Tinta etérea, glifos y ruta completa paso a paso.",
+    "description": "Guía completa de nivelación de Inscripción (1-75 en Retail / 300-375 en TBC Classic) en Terrallende. Molienda de hierbas, tintas de Terrallende e investigación hasta nivel máximo.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Terrallende",
+      "location": "Bastión del Honor (Alianza), Thrallmar (Horda) y Ciudad de Shattrath",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK/Cataclysm equivale al tramo 300–375. Muele hierbas de Terrallende (Hierba vil, Gloria de ensueño, Teropiña) para preparar tus pigmentos."
+    },
+    "tips": [
+      "Compra las hierbas más baratas de Terrallende (Hierba vil, Gloria de ensueño o Teropiña) en subasta antes de moler en lote.",
+      "Guarda el Pigmento de ébano raro que obtengas al moler para fabricar Tinta de Flama Oscura.",
+      "La investigación diaria con Tinta etérea desbloquea glifos y permite subir el tramo final gastando poco.",
+      "Empareja Inscripción con Herboristería para farmear tus propias plantas en Marisma de Zangar y Nagrand."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Inscripción de Terrallende (TBC)?",
+        "answer": "En Bastión del Honor (Alianza), Thrallmar (Horda) o en Ciudad de Shattrath."
+      },
+      {
+        "question": "¿Qué hierbas se muelen para Inscripción de Terrallende?",
+        "answer": "Las hierbas habituales de Outland: Hierba vil, Gloria de ensueño, Velonoche, Teropiña, Flor abisal y Vid pesadilla."
+      },
+      {
+        "question": "¿Para qué sirve el Pigmento de ébano en este tramo?",
+        "answer": "Se utiliza para fabricar Tinta de Flama Oscura y completar el tramo intermedio junto al Libro de trucos ingeniosos."
+      },
+      {
+        "question": "¿Cómo se sube del 33 al 75 en Inscripción de TBC?",
+        "answer": "Con Investigación de Terrallende utilizando Tinta etérea y fabricando glifos o pergaminos con las tintas sobrantes."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -190,7 +221,7 @@
         "mats": {
           "Planta de Terrallende": 500
         },
-        "description": "<strong>Inscripción 1 – 25</strong><br><span class=\"recipe-name\">Moler plantas de Terrallende &rarr;</span> 500 Planta de Terrallende."
+        "description": "<strong>Inscripción 1 – 25: Moler plantas de Terrallende</strong><br><span class=\"recipe-name\">Moler plantas de Terrallende &rarr;</span> 500 Planta de Terrallende (Hierba vil, Gloria de ensueño o Teropiña son las más económicas)."
       },
       {
         "min": 25,
@@ -198,7 +229,7 @@
         "mats": {
           "Pigmento de ébano": 10
         },
-        "description": "<strong>Inscripción 25 – 33</strong><br>Tinta de Flama Oscura y Libro de trucos ingeniosos."
+        "description": "<strong>Inscripción 25 – 33: Tinta de Flama Oscura y Libro de trucos</strong><br>Convierte tus pigmentos raros en <strong>Tinta de Flama Oscura</strong> y elabora <strong>Libro de trucos ingeniosos</strong> para avanzar al tramo de Tinta etérea."
       },
       {
         "min": 33,
@@ -206,7 +237,7 @@
         "mats": {
           "Tinta etérea": 126
         },
-        "description": "<strong>Inscripción 33 – 75</strong><br>Investigación: Tinta etérea."
+        "description": "<strong>Inscripción 33 – 75: Investigación con Tinta etérea</strong><br>Completa hasta 75 (375 en Classic) con <strong>Investigación: Tinta etérea</strong> y elaborando glifos o pergaminos útiles con las tintas sobrantes."
       }
     ]
   },
