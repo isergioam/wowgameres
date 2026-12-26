@@ -4,7 +4,38 @@
     "professionName": "Pesca",
     "maxLevel": 300,
     "description": "Guía completa de Pesca (1-300) en World of Warcraft: Forever. Requisitos de habilidad por zona, cebos y cañas mejoradas, nuevo sistema de torneos de Bahía del Botín (¡50 ganadores!) y mejoras de campamento.",
+    "seoTitle": "Guía Pesca WoW Forever (1-300): Torneo y Rutas | WOWGamerES",
+    "seoDescription": "Guía de Pesca en WoW Forever (1-300): Gran Torneo de Tuercespina con 50 ganadores, Caña de arcanita (+35), Cuenco (+8% stats) y Cabaña de pesca.",
     "note": "Novedades de Forever: El Gran Torneo de Pesca de Tuercespina ahora premia a los primeros 50 jugadores con la Caña de pescar de arcanita (+35 a pesca) y Monedas de espectáculo extravagante. Los pescadores pueden fabricar útiles de campamento para hogueras: Cuenco con pescado (habilidad 20), Expositor de pesca (habilidad 140) y Cabaña de pesca (habilidad 300). Además, comer pescados cocinados otorga un 5% extra de experiencia por bajas y bonos directos de habilidad de pesca.",
+    "trainer": {
+      "name": "Instructores de capitales y Nat Pagle (Artesano)",
+      "location": "Capitales de facción y Marjal Revolcafango",
+      "notes": "Oficial y Experto se aprenden en las capitales o zonas de costa. Para superar 225 necesitas completar la misión de Artesano «Nat Pagle, pescador extremo»."
+    },
+    "tips": [
+      "Participa en el Gran Torneo de Pesca de Tuercespina: en WoW Forever premia a los primeros 50 jugadores con la Caña de pescar de arcanita (+35) y Monedas de espectáculo extravagante.",
+      "Combina Pesca con Cocina para aprovechar el +5% de experiencia por muertes y los bonos directos de habilidad de pesca al comer pescados cocinados.",
+      "Lleva siempre cebos actualizados para pescar sin escapes en aguas de nivel alto (como Tanaris, Azshara o Tierras de la Peste del Este).",
+      "En campamentos colocas el Cuenco con pescado (20, +8% a todas las estadísticas, exclusivo con Bendición de Reyes), el Expositor de pesca (140) y la Cabaña de pesca (300)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuántos ganadores tiene el Gran Torneo de Pesca de Tuercespina en WoW Forever?",
+        "answer": "Premia a los primeros 50 jugadores con la Caña de pescar de arcanita (+35 a pesca) y Monedas de espectáculo extravagante."
+      },
+      {
+        "question": "¿Se acumula el Cuenco con pescado con Bendición de Reyes?",
+        "answer": "No: el Cuenco con pescado (habilidad 20) otorga un +8% a todas las estadísticas al descansar en el campamento, pero es exclusivo con Bendición de Reyes."
+      },
+      {
+        "question": "¿Dónde pescar para llegar a 300 de habilidad?",
+        "answer": "Las costas de Tanaris (Puerto Bonvapor) son la mejor zona para subir de 225 a 300 con Lubina cruda, Calamar de invierno crudo y Pez coraza de placas."
+      },
+      {
+        "question": "¿Qué más desbloquea Pesca en los campamentos?",
+        "answer": "El Expositor de pesca (140, permite capturar peces poco comunes durante 1 h y da cebos) y la Cabaña de pesca (300, peces raros durante 1 h más cebos)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

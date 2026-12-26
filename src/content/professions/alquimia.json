@@ -4,7 +4,38 @@
     "professionName": "Alquimia",
     "maxLevel": 300,
     "description": "Guía optimizada de Alquimia (1-300) en World of Warcraft: Forever. Incluye la ruta económica con Lágrimas de Arthas y la receta exclusiva de Poción de sanación descolorida sublime con sus misiones de facción.",
+    "seoTitle": "Guía Alquimia WoW Forever (1-300): Campamento | WOWGamerES",
+    "seoDescription": "Sube Alquimia en WoW Forever del 1 al 300 gastando menos oro: Lágrimas de Arthas, Poción descolorida sublime, Pozo de maná y Laboratorio portátil.",
     "note": "Ruta actualizada para WoW: Forever. Los costes se han minimizado evitando recetas caras de botín. Para evitar arruinarte comprando plantas en subasta durante el lanzamiento, te recomendamos subir Alquimia a la par con Herboristería siguiendo nuestra guía. Además, recuerda desbloquear la cadena de misiones de la Poción de sanación descolorida sublime (Niña extraña en Páramos de Poniente para la Alianza / Rane Yorick en Argénteos para la Horda) antes de llegar a nivel 270.",
+    "trainer": {
+      "name": "Kylanna Vientosol (Alianza) / Rogvar (Horda)",
+      "location": "Bastión Plumaluna (Feralas) / Rocal (Pantano de las Penas)",
+      "notes": "Instructores de Alquimista Artesano (200-300, nivel 35 de personaje). Aprendiz, Oficial (50) y Experto (125) se aprenden en las capitales."
+    },
+    "tips": [
+      "Combina Alquimia con Herboristería desde nivel 1 para no depender de la Casa de Subastas en pleno lanzamiento.",
+      "Aprovecha el tramo 240-260 con Jarabe de detección de no-muertos usando Lágrimas de Arthas, mucho más baratas que otras recetas.",
+      "Desbloquea la cadena de la Poción de sanación descolorida sublime (Niña extraña en Páramos de Poniente / Rane Yorick en Bosque de Argénteos) antes de llegar a 270.",
+      "En campamentos aportas el Pozo de maná (20), el Fermentador de reactivos (140) y el Laboratorio de alquimia portátil (300)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se aprende la Poción de sanación descolorida sublime en WoW Forever?",
+        "answer": "Es una receta exclusiva de WoW Forever que se desbloquea con una cadena de misiones por facción: habla con Niña extraña al sur de Páramos de Poniente (Alianza) o con Rane Yorick en Bosque de Argénteos (Horda) antes de llegar a habilidad 270."
+      },
+      {
+        "question": "¿Dónde están los instructores de Alquimista Artesano (200-300)?",
+        "answer": "Al alcanzar nivel 200/225 de Alquimia y nivel 35 de personaje debes visitar a Kylanna Vientosol en Bastión Plumaluna (Feralas) si eres Alianza, o a Rogvar en Rocal (Pantano de las Penas) si eres Horda."
+      },
+      {
+        "question": "¿Qué aporta Alquimia al sistema de campamentos de WoW Forever?",
+        "answer": "Desbloquea tres mejoras de hoguera: Pozo de maná (habilidad 20, regeneración de maná), Fermentador (140, elaboración de reactivos especiales) y Laboratorio de alquimia portátil (300, permite crear recetas de laboratorio en mundo abierto)."
+      },
+      {
+        "question": "¿Qué receta ahorra más oro entre 240 y 260?",
+        "answer": "El Jarabe de detección de no-muertos requiere Lágrimas de Arthas y Viales de cristal, siendo una opción mucho más económica y abundante que las recetas de botín."
+      }
+    ],
     "steps": [
       {
         "min": 1,

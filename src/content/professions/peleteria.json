@@ -4,71 +4,36 @@
     "professionName": "Peletería",
     "maxLevel": 300,
     "description": "Guía optimizada de nivelación de Peletería (1-300) en World of Warcraft: Forever. Rutas más económicas con opciones con y sin Pellejos pesados, instructores por facción, preparación para Especializaciones (Dragontina, Elemental y Tribal) y ventajas de acampada.",
+    "seoTitle": "Guía Peletería WoW Forever (1-300): Campamento | WOWGamerES",
+    "seoDescription": "Sube Peletería en WoW Forever del 1 al 300: doble ruta con o sin Pellejos pesados, Tienda de campaña (+5% XP descansada) e instructores por facción.",
     "note": "Novedades de WoW: Forever en Peletería: Aprendiz no requiere nivel de personaje (puedes aprenderla a nivel 1). ¡Atención con los instructores iniciales!: Durotar y Dun Morogh NO tienen instructores de peletería (acude a Orgrimmar o Forjaz). Suministros: Los instructores de Bosque de Elwynn y Claros de Tirisfal no tienen vendedores de hilos ni sal a su lado (debes comprarlos en Villadorada o Rémol). A partir de 130 se ofrece una doble ruta: si los Pellejos pesados están caros, puedes subir con Guantes de montaraz y Pantalones barbáricos. Para el rango 210-225 (Pantalones de noctámbulo) los instructores de capitales no la enseñan; debes acudir obligatoriamente a Hahrana en Campamento Mojache (Horda) o Drakk en Pico Nidal (Alianza).",
-    "materials": [
+    "trainer": {
+      "name": "Una / Telonis (Experto) y Hahrana / Drakk (Artesano)",
+      "location": "Cima del Trueno / Darnassus y Campamento Mojache / Pico Nidal",
+      "notes": "Aprendiz a nivel 1 sin requisito de personaje, pero no hay instructores en Durotar ni Dun Morogh (ve a Orgrimmar o Forjaz). En Elwynn y Tirisfal compra hilos y sal en Villadorada o Rémol. Artesano: Hahrana Pellejoférreo (Campamento Mojache, Horda) y Drakk Manopétrea (Pico Nidal, Alianza)."
+    },
+    "tips": [
+      "A partir de habilidad 130 elige ruta según los precios de tu servidor: si los Pellejos pesados están caros, sube con Guantes de montaraz y Pantalones barbáricos.",
+      "Conserva los 24 Pellejos ligeros curados y los 20 Pellejos pesados curados que elaboras: los necesitarás en los pasos siguientes.",
+      "Para el tramo 210-225 (Pantalones de noctámbulo) y Artesano debes acudir sí o sí a Hahrana (Feralas) o Drakk (Tierras del Interior).",
+      "En campamentos aportas la Tienda de campamento (20, hasta +5% de XP descansada), el Bastidor para pieles (140) y la Máquina de costura (300)."
+    ],
+    "faqs": [
       {
-        "name": "Restos de cuero estropeado",
-        "amount": 100
+        "question": "¿Dónde están los instructores de Peletería Artesano (200-300)?",
+        "answer": "Son únicos por facción: Hahrana Pellejoférreo en Campamento Mojache (Feralas) para la Horda y Drakk Manopétrea en Pico Nidal (Tierras del Interior) para la Alianza. Además enseñan Pantalones de noctámbulo (210-225)."
       },
       {
-        "name": "Pellejo ligero",
-        "amount": 27
+        "question": "¿Qué hago si los Pellejos pesados están demasiado caros en subasta?",
+        "answer": "La guía incluye una doble ruta desde nivel 130 que permite evitar los Pellejos pesados fabricando Guantes de montaraz y Pantalones barbáricos."
       },
       {
-        "name": "Cuero ligero",
-        "amount": 415
+        "question": "¿Qué zonas de inicio no tienen instructor de Peletería?",
+        "answer": "Durotar y Dun Morogh no tienen instructor, así que debes acudir a Orgrimmar o Forjaz. En Elwynn y Tirisfal los instructores no tienen vendedores cerca: compra hilos y sal en Villadorada o Rémol."
       },
       {
-        "name": "Cuero medio",
-        "amount": 310
-      },
-      {
-        "name": "Pellejo medio",
-        "amount": 10
-      },
-      {
-        "name": "Pellejo pesado",
-        "amount": 46
-      },
-      {
-        "name": "Cuero pesado",
-        "amount": 224
-      },
-      {
-        "name": "Cuero grueso",
-        "amount": 390
-      },
-      {
-        "name": "Cuero basto",
-        "amount": 400
-      },
-      {
-        "name": "Sal",
-        "amount": 97
-      },
-      {
-        "name": "Hilo burdo",
-        "amount": 80
-      },
-      {
-        "name": "Hilo fino",
-        "amount": 124
-      },
-      {
-        "name": "Hilo de seda",
-        "amount": 152
-      },
-      {
-        "name": "Tinte gris",
-        "amount": 10
-      },
-      {
-        "name": "Tinte negro",
-        "amount": 50
-      },
-      {
-        "name": "Hilo rúnico",
-        "amount": 50
+        "question": "¿Qué aporta Peletería a las hogueras de campamento?",
+        "answer": "Desbloquea la Tienda de campamento (20, experiencia descansada hasta el 5% de un nivel), el Bastidor para pieles (140, reactivos en el campamento) y la Máquina de costura (300, recetas avanzadas)."
       }
     ],
     "steps": [

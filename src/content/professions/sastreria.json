@@ -3,56 +3,37 @@
     "expansionName": "Forever",
     "professionName": "Sastrería",
     "maxLevel": 300,
-    "description": "Guía optimizada de nivelación de Sastrería (1-300) en World of Warcraft: Forever. Rutas más económicas con telas, ubicación de instructores por facción, preparación para especializaciones, fabricación de bolsas y ventajas de acampada (Espíritu y Telar portatil).",
-    "note": "Novedades de WoW: Forever en Sastrería: Aprendiz no requiere nivel de personaje (puedes aprenderla a nivel 1). ¡Atención con los instructores iniciales!: Durotar, Mulgore, Dun Morogh y Teldrassil NO tienen instructores de sastrería en sus zonas de inicio; deberás acudir a sus respectivas capitales (Orgrimmar, Cima del Trueno, Forjaz o Darnassus). Suministros: El instructor de Claros de Tirisfal (Bowen Brisboise) no tiene vendedores de hilo cerca (cómpralos en Rémol). Acampada: Los sastres aportan el Estandarte de Facción (buff de Espíritu) y el Telar portatil (Loom, Tier 3) en los campamentos. Se recomienda guardar siempre las madejas elaboradas, ya que se reutilizan íntegramente en los siguientes tramos de equipo y bolsas.",
-    "materials": [
+    "description": "Guía optimizada de nivelación de Sastrería (1-300) en World of Warcraft: Forever. Rutas más económicas con telas, ubicación de instructores por facción, preparación para especializaciones, fabricación de bolsas y ventajas de acampada (Espíritu y Telar portátil).",
+    "seoTitle": "Guía Sastrería WoW Forever (1-300): Bolsas y Telar | WOWGamerES",
+    "seoDescription": "Sube Sastrería en WoW Forever del 1 al 300: rutas económicas de tela, bolsas, instructores por facción, Estandarte (+Espíritu) y Telar portátil.",
+    "note": "Novedades de WoW: Forever en Sastrería: Aprendiz no requiere nivel de personaje (puedes aprenderla a nivel 1). ¡Atención con los instructores iniciales!: Durotar, Mulgore, Dun Morogh y Teldrassil NO tienen instructores de sastrería en sus zonas de inicio; deberás acudir a sus respectivas capitales (Orgrimmar, Cima del Trueno, Forjaz o Darnassus). Suministros: El instructor de Claros de Tirisfal (Bowen Brisboise) no tiene vendedores de hilo cerca (cómpralos en Rémol). Acampada: Los sastres aportan el Estandarte de Facción (buff de Espíritu) y el Telar portátil (Loom, Tier 3) en los campamentos. Se recomienda guardar siempre las madejas elaboradas, ya que se reutilizan íntegramente en los siguientes tramos de equipo y bolsas.",
+    "trainer": {
+      "name": "Josef Gregorian (Horda) / Georgio Bolero (Alianza)",
+      "location": "Entrañas / Ventormenta (y capitales para Aprendiz)",
+      "notes": "Aprendiz a nivel 1 sin requisito de personaje, pero Durotar, Mulgore, Dun Morogh y Teldrassil no tienen instructor (ve a Orgrimmar, Cima del Trueno, Forjaz o Darnassus). En Tirisfal (Bowen Brisboise) compra hilos en Rémol. Artesano en Molino Tarren o Theramore."
+    },
+    "tips": [
+      "Guarda todas las madejas que fabricas (lino, lana, seda, tejido mágico y paño rúnico): se reutilizan al completo en los tramos siguientes de equipo y bolsas.",
+      "Aprende Sastre Oficial antes de fabricar Madejas de paño de lana si quieres aprovechar puntos por encima de habilidad 75.",
+      "Saca rentabilidad en subasta con las Bolsas de tejido mágico (12 casillas, tramo 215-225) y las Bolsas de paño rúnico al final de la guía.",
+      "En campamentos desbloqueas el Estandarte de facción (20, +Espíritu), la Rueca (140, reactivos textiles) y el Telar portátil (300)."
+    ],
+    "faqs": [
       {
-        "name": "Paño de lino",
-        "amount": 60
+        "question": "¿Qué zonas de inicio no tienen instructor de Sastrería en WoW Forever?",
+        "answer": "Durotar, Mulgore, Dun Morogh y Teldrassil carecen de instructor inicial; debes acudir a Orgrimmar (Snang), Cima del Trueno, Forjaz o Darnassus. En Tirisfal, Bowen Brisboise no tiene vendedor de hilo cerca, así que cómpralos en Rémol."
       },
       {
-        "name": "Paño de lana",
-        "amount": 459
+        "question": "¿Dónde se aprende Sastre Experto y Artesano?",
+        "answer": "Experto (125) con Josef Gregorian en Entrañas (Horda) o Georgio Bolero en Ventormenta (Alianza). Artesano (200) y las recetas de 225+ se enseñan en Molino Tarren (Horda) o Theramore (Alianza)."
       },
       {
-        "name": "Paño de seda",
-        "amount": 736
+        "question": "¿Conviene vender las madejas que sobran al subir?",
+        "answer": "No: conserva las madejas de lino, lana, seda, tejido mágico y paño rúnico porque se reutilizan íntegramente en las recetas de equipo y bolsas de los siguientes pasos."
       },
       {
-        "name": "Elixir de sabiduría",
-        "amount": 29
-      },
-      {
-        "name": "Paño de tejido mágico",
-        "amount": 900
-      },
-      {
-        "name": "Paño rúnico",
-        "amount": 600
-      },
-      {
-        "name": "Hilo burdo",
-        "amount": 28
-      },
-      {
-        "name": "Hilo fino",
-        "amount": 149
-      },
-      {
-        "name": "Tinte rojo",
-        "amount": 92
-      },
-      {
-        "name": "Hilo de seda",
-        "amount": 104
-      },
-      {
-        "name": "Hilo de seda grueso",
-        "amount": 126
-      },
-      {
-        "name": "Hilo rúnico",
-        "amount": 60
+        "question": "¿Qué mejoras de campamento añade Sastrería?",
+        "answer": "Estandarte de facción (habilidad 20, +Espíritu para todo el grupo), Rueca (140, elaboración de reactivos textiles) y Telar portátil (300, recetas avanzadas en mundo abierto)."
       }
     ],
     "steps": [
@@ -223,7 +204,7 @@
           "Madeja de paño rúnico": 80,
           "Hilo rúnico": 40
         },
-        "description": "<span class=\"recipe-name\">Guantes de paño rúnico &rarr;</span> 80 Madeja de paño rúnico, 40 Hilo rúnico (20 creaciones, o Pantalones de paño rúnico / Bolsa de paño rúnico).<br><br>🎉 <strong>¡Felicidades, has alcanzado 300 de Sastrería en WoW: Forever!</strong><br>A nivel 300 puedes fabricar el <strong>Telar portatil (Loom, Acampada Tier 3)</strong> para procesar telas avanzadas y Paño lunar en cualquier hoguera, y obtener el título <em>el Sastre</em> con la Autoridad Comercial de Azeroth."
+        "description": "<span class=\"recipe-name\">Guantes de paño rúnico &rarr;</span> 80 Madeja de paño rúnico, 40 Hilo rúnico (20 creaciones, o Pantalones de paño rúnico / Bolsa de paño rúnico).<br><br>🎉 <strong>¡Felicidades, has alcanzado 300 de Sastrería en WoW: Forever!</strong><br>A nivel 300 puedes fabricar el <strong>Telar portátil (Loom, Acampada Tier 3)</strong> para procesar telas avanzadas y Paño lunar en cualquier hoguera, y obtener el título <em>el Sastre</em> con la Autoridad Comercial de Azeroth."
       }
     ]
   },

@@ -4,7 +4,38 @@
     "professionName": "Encantamiento",
     "maxLevel": 300,
     "description": "Guía optimizada de Encantamiento (1-300) en World of Warcraft: Forever. Rutas económicas con aceites de maná, motas de magia de vendedor para los primeros niveles, localización de instructores de inicio y la expedición a Annora en Uldaman.",
+    "seoTitle": "Guía Encantamiento WoW Forever (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Sube Encantamiento en WoW Forever del 1 al 300: Motas de magia (1-20), aceites de maná, Annora en Uldaman, Laúd encantado y Forja Arcana portátil.",
     "note": "Novedades de WoW: Forever: En Encantamiento Aprendiz no hay requisito de nivel de personaje (puedes aprenderla a nivel 1). ¡Atención con los suministros!: Los instructores de zonas de inicio NO tienen vendedores de componentes a su lado (salvo en Isla Zephras para Skyborne); deberás comprar tu Vara de cobre y Motas de magia en tu capital. El botón Desencantar ya no está en el libro de hechizos, sino en la pestaña de Profesiones. Además, la subida de 1 a 20 se puede hacer íntegramente con Motas de magia compradas al vendedor sin gastar componentes caros. Para superar el nivel 225, la única instructora artesana del mundo es Annora, dentro de la mazmorra de Uldaman (¡lleva oro y componentes para subir a 250 del tirón antes de salir!).",
+    "trainer": {
+      "name": "Annora (Artesano 225-300)",
+      "location": "Mazmorra de Uldaman (Tierras Inhóspitas)",
+      "notes": "Aprendiz no tiene nivel mínimo (puedes aprenderla a nivel 1). Los instructores de zonas de inicio no tienen vendedor cerca salvo en Isla Zephras (Skyborne). Lleva oro y materiales suficientes para subir a 250 antes de salir de Uldaman."
+    },
+    "tips": [
+      "Aprende Aprendiz a nivel 1, pero compra tu Vara de cobre y Motas de magia en la capital: las zonas de inicio (salvo Isla Zephras) carecen de vendedores de componentes.",
+      "El botón Desencantar está ahora en la pestaña de Profesiones en lugar del libro de hechizos.",
+      "Sube del 1 al 20 exclusivamente con Motas de magia compradas al vendedor por monedas de cobre para ahorrar polvos y esencias caras.",
+      "Prepara el viaje a Annora en Uldaman con oro y Polvo de visión suficiente para llegar a 250 del tirón y aprender allí Cuero y Torio encantado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el botón Desencantar en WoW Forever?",
+        "answer": "Ya no aparece en el libro de hechizos: debes utilizarlo directamente desde la pestaña de Profesiones."
+      },
+      {
+        "question": "¿Cómo ahorrar oro en los primeros 20 niveles de Encantamiento?",
+        "answer": "Usa Motas de magia vendidas por los intendentes de suministros de encantamiento por monedas de cobre para fabricar Encantar brazales: aguante inferior hasta habilidad 20 sin gastar componentes caros."
+      },
+      {
+        "question": "¿Quién enseña Encantamiento por encima de 225?",
+        "answer": "Annora, dentro de la mazmorra de Uldaman, es la única instructora artesana del mundo. Conviene llevar oro y componentes para subir de 225 a 250 antes de salir y aprender todas sus recetas."
+      },
+      {
+        "question": "¿Qué beneficios de campamento ofrece Encantamiento?",
+        "answer": "El Laúd encantado (habilidad 20) otorga armadura, todas las estadísticas y resistencias al descansar; el Recuperador Arcano (140) mejora el desencantamiento; y la Forja Arcana (300) habilita recetas avanzadas de forja portátil."
+      }
+    ],
     "steps": [
       {
         "min": 1,

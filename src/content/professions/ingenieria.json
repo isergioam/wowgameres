@@ -4,83 +4,36 @@
     "professionName": "Ingeniería",
     "maxLevel": 300,
     "description": "Guía optimizada de nivelación de Ingeniería (1-300) en World of Warcraft: Forever. Rutas más económicas, instructores en capitales y zonas de inicio, cambio en la racial gnómica, preparación para especializaciones Goblin y Gnómica, y novedades de acampada.",
+    "seoTitle": "Guía Ingeniería WoW Forever (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería en WoW Forever (1-300): nueva racial gnómica (-20% fallos), instructores, Robot de reparaciones y Banco de anarquista.",
     "note": "Novedades de WoW: Forever en Ingeniería: Aprendiz no requiere nivel de personaje (puedes aprenderla a nivel 1). ¡Atención Gnomos!: La habilidad racial ya NO otorga +15 puntos de habilidad; ahora reduce un 20% la probabilidad de que los artilugios fallen o exploten (subes con los mismos materiales y rangos que las demás razas). ¡Sin instructores en Cima del Trueno ni Darnassus/Teldrassil!: Los Tauren deben acudir a Orgrimmar y los Elfos de la Noche a Auberdine (Costa Oscura). Necesitas un Martillo de herrero para casi todas las recetas (comprarlo en tu capital o en Kharanos/Shen'dar). No tires las herramientas (Llave inglesa y Microajustador) ni los componentes intermedios que reutilizarás para las bombas y especializaciones.",
-    "materials": [
+    "trainer": {
+      "name": "Buzzek Giracorchete (Artesano 200-300)",
+      "location": "Gadgetzan (Tanaris) / Orgrimmar / Auberdine",
+      "notes": "Aprendiz a nivel 1 sin requisito de personaje. No hay instructores en Cima del Trueno, Darnassus ni Teldrassil: los Tauren deben ir a Orgrimmar y los Elfos de la Noche a Auberdine (Costa Oscura)."
+    },
+    "tips": [
+      "Gnomos en WoW Forever: la racial ya no da +15 puntos de habilidad, sino un 20% menos de probabilidad de que los artilugios fallen o exploten, así que necesitas los mismos materiales que el resto de razas.",
+      "Compra un Martillo de herrero en tu capital o en Kharanos/Shen'dar y no vendas nunca tu Llave inglesa ni tu Microajustador.",
+      "Guarda los componentes intermedios (Pólvora pesada, Cacharros zumbones de bronce y los 6 Tubos de mitril) para las bombas y la misión de especialización.",
+      "Tu aportación al campamento es enorme: Robot de componentes (20), Robot de reparaciones (140) y Banco de trabajo de anarquista (300)."
+    ],
+    "faqs": [
       {
-        "name": "Piedra férrea",
-        "amount": 60
+        "question": "¿Cómo funciona la racial gnómica de Ingeniería en WoW Forever?",
+        "answer": "Ya no otorga +15 de habilidad; ahora reduce un 20% la probabilidad de que los artilugios fallen o exploten, por lo que los gnomos suben con los mismos materiales y rangos que las demás razas."
       },
       {
-        "name": "Barra de cobre",
-        "amount": 66
+        "question": "¿Dónde aprenden Ingeniería los Tauren y los Elfos de la Noche?",
+        "answer": "No hay instructores en Cima del Trueno, Darnassus ni Teldrassil. Los Tauren deben acudir a Orgrimmar y los Elfos de la Noche a Auberdine (Costa Oscura)."
       },
       {
-        "name": "Paño de lino",
-        "amount": 50
+        "question": "¿Para qué sirven los 6 Tubos de mitril del nivel 195-200?",
+        "answer": "Guárdalos en el banco porque son requisito directo de la misión para desbloquear la especialización en Ingeniería Gnómica al llegar a nivel 200."
       },
       {
-        "name": "Piedra burda",
-        "amount": 60
-      },
-      {
-        "name": "Barra de plata",
-        "amount": 5
-      },
-      {
-        "name": "Barra de bronce",
-        "amount": 110
-      },
-      {
-        "name": "Fundente débil",
-        "amount": 25
-      },
-      {
-        "name": "Ágata musgosa",
-        "amount": 10
-      },
-      {
-        "name": "Piedra pesada",
-        "amount": 30
-      },
-      {
-        "name": "Paño de lana",
-        "amount": 60
-      },
-      {
-        "name": "Cuero medio",
-        "amount": 15
-      },
-      {
-        "name": "Barra de acero",
-        "amount": 4
-      },
-      {
-        "name": "Piedra sólida",
-        "amount": 120
-      },
-      {
-        "name": "Barra de mitril",
-        "amount": 158
-      },
-      {
-        "name": "Paño de tejido mágico",
-        "amount": 20
-      },
-      {
-        "name": "Piedra densa",
-        "amount": 60
-      },
-      {
-        "name": "Barra de torio",
-        "amount": 225
-      },
-      {
-        "name": "Paño rúnico",
-        "amount": 35
-      },
-      {
-        "name": "Martillo de herrero",
-        "amount": 1
+        "question": "¿Qué robots y mejoras de campamento añade Ingeniería?",
+        "answer": "Desbloquea el Robot de componentes (20, vendedor mecánico), el Robot de reparaciones (140, permite reparar a todo el grupo) y el Banco de trabajo de anarquista (300, recetas avanzadas en el campamento)."
       }
     ],
     "steps": [

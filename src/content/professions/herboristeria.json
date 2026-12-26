@@ -4,7 +4,38 @@
     "professionName": "Herboristería",
     "maxLevel": 300,
     "description": "Guía completa de Herboristería (1-300) en World of Warcraft: Forever. Rutas de recolección optimizadas, niveles de habilidad por planta, novedades exclusivas de Forever y mecánicas de campamento.",
+    "seoTitle": "Guía Herboristería WoW Forever (1-300): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería en WoW Forever (1-300): niveles por planta, racial Cultivo Tauren mejorada, Vela de incienso (+Intelecto) e Invernadero.",
     "note": "Novedades de Forever: Los Tauren cuentan con la racial Cultivo mejorada (duplica un nodo de hierba cercano). Además, los herboristas pueden fabricar objetos de campamento (Vela de incienso a nivel 20, Invernadero a nivel 140, Hibridador de semillas a nivel 300) que conceden un beneficio similar a Intelecto Arcano junto a las hogueras. Para maximizar tus ganancias, combina esta profesión con Alquimia.",
+    "trainer": {
+      "name": "Instructores de capitales de facción",
+      "location": "Ventormenta, Forjaz, Darnassus, Orgrimmar, Entrañas y Cima del Trueno",
+      "notes": "Herborista Oficial, Experto y Artesano se aprenden directamente en las capitales de tu facción."
+    },
+    "tips": [
+      "Si juegas Tauren, aprovecha la racial Cultivo mejorada de WoW Forever, capaz de duplicar un nodo de hierba cercano.",
+      "Combina Herboristería con Alquimia para suministrarte tus propias plantas desde Hojaplata hasta Sansam dorado y Hojasueño.",
+      "Activa siempre Buscar hierbas en el minimapa y planifica rutas por nivel de planta para no perder puntos en zonas demasiado bajas.",
+      "En campamentos desbloqueas la Vela de incienso (20, +Intelecto), el Invernadero (140, cultivo de semillas) y el Hibridador de semillas (300, hierbas raras)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué cambio tiene la racial Cultivo de los Tauren en WoW Forever?",
+        "answer": "La racial Cultivo está mejorada en Forever y permite duplicar un nodo de hierba cercano al recolectar."
+      },
+      {
+        "question": "¿Qué aporta Herboristería al sistema de campamentos?",
+        "answer": "Permite colocar la Vela de incienso (habilidad 20, +Intelecto), el Invernadero (140, cultivo de plantas a partir de semillas) y el Hibridador de semillas (300, combina semillas para obtener hierbas raras)."
+      },
+      {
+        "question": "¿Con qué profesión conviene combinar Herboristería?",
+        "answer": "Alquimia es la pareja natural para maximizar el ahorro y los beneficios, ya que casi toda la ruta de subida y las pociones de raid consumen plantas recolectadas."
+      },
+      {
+        "question": "¿Qué zonas destacan para el tramo final (225-300)?",
+        "answer": "Tierras de la Peste del Oeste y Frondavil cubren el tramo 225-270 (Lágrimas de Arthas y Solea), mientras que Tierras de la Peste del Este y Cuna del Invierno son clave de 270 a 300 (Sansam dorado y Hojasueño)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

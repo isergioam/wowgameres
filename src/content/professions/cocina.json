@@ -4,7 +4,38 @@
     "professionName": "Cocina",
     "maxLevel": 300,
     "description": "Guía completa de Cocina (1-300) en World of Warcraft: Forever. Ruta optimizada mediante pesca y carnes, bufo de 5% PE de bien alimentado, recetas por facción y novedades de hogueras y hornos de campamento.",
+    "seoTitle": "Guía Cocina WoW Forever (1-300): +5% XP y Hogueras | WOWGamerES",
+    "seoDescription": "Guía de Cocina en WoW Forever (1-300): bufo +5% XP por muertes, Vara para remover galletas (+25% vel.), Hogueras de 3/5/10 huecos y Horno de hierro.",
     "note": "Novedades de Forever: En WoW Forever, todas las comidas cocinadas otorgan el beneficio Bonificación de PE de bien alimentado (+5% de experiencia por muertes durante 15 minutos). La Vara para remover galletas ahora acelera la velocidad de cocinado un +25%. Además, los cocineros pueden fabricar mejoras de campamento: Hoguera básica (nivel 20), Hoguera de oficial (nivel 90), Festín de Cocinitas (nivel 140), Hoguera de experto (nivel 200) y Horno de hierro (nivel 300), aumentando la capacidad y potencia de los beneficios de campamento.",
+    "trainer": {
+      "name": "Shandrina (Alianza) / Wulan (Horda) / Dirge Hojágil (Tanaris)",
+      "location": "Vallefresno / Aldea Cazasombras / Gadgetzan",
+      "notes": "Compra el Libro de cocina para expertos a nivel 125 (Shandrina en Vallefresno o Wulan en Aldea Cazasombras). A nivel 225 y 35 de personaje completa la misión de Artesano con Dirge Hojágil en Gadgetzan."
+    },
+    "tips": [
+      "Mantén siempre activa una comida cocinada: en WoW Forever todas otorgan el beneficio de bien alimentado (+5% de experiencia por muertes durante 15 minutos).",
+      "Consigue la Vara para remover galletas: en Forever acelera la velocidad de cocinado un +25%, ahorrando muchísimo tiempo en tiradas largas.",
+      "Sube Cocina junto a Pesca para alimentarte de Pececito brillante, Pargo de lodo boquilargo, Siluro mostacherizo y Trucha cabeza de mitril casi a coste cero.",
+      "Las hogueras de Cocina sostienen el sistema de campamentos ampliando su capacidad de 3 a 5 y hasta 10 mejoras simultáneas, además de servir el Festín de Cocinitas y el Horno de hierro (300)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué beneficio extra da comer comida cocinada en WoW Forever?",
+        "answer": "Todas las comidas cocinadas otorgan Bonificación de PE de bien alimentado: +5% de experiencia por muertes durante 15 minutos, ideal para subir de nivel."
+      },
+      {
+        "question": "¿Cuántos huecos tienen las hogueras de campamento de Cocina?",
+        "answer": "La Hoguera básica permite 3 objetos de profesión, la Hoguera de oficial amplía el campamento a 5 mejoras y la Hoguera de experto permite hasta 10 mejoras simultáneas (además del Festín de Cocinitas y el Horno de hierro al 300)."
+      },
+      {
+        "question": "¿Cómo se desbloquean Cocina Experto y Artesano?",
+        "answer": "Al 125 compra el Libro de cocina para expertos (Shandrina en Vallefresno o Wulan en Aldea Cazasombras). Al 225 y nivel 35 de personaje completa la misión «Almejas sorpresa» con Dirge Hojágil en Gadgetzan (Tanaris)."
+      },
+      {
+        "question": "¿Qué hace la Vara para remover galletas en WoW Forever?",
+        "answer": "Acelera un +25% la velocidad de cocinado, reduciendo notablemente el tiempo necesario para preparar tandas de comida o subir rangos."
+      }
+    ],
     "steps": [
       {
         "min": 1,

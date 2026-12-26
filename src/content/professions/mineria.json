@@ -4,7 +4,38 @@
     "professionName": "Minería",
     "maxLevel": 300,
     "description": "Guía completa de Minería (1-300) en World of Warcraft: Forever. Rutas de recolección optimizadas, niveles de habilidad por nodo, atajos de fundición en forja, materiales escasos y novedades de acampada.",
+    "seoTitle": "Guía Minería WoW Forever (1-300): Rutas y Pirita | WOWGamerES",
+    "seoDescription": "Rutas de Minería en WoW Forever (1-300): atajos de fundición, materiales escasos (Pirita, Bauxita, Uraninita), Magnetita (+PA) y Fundición de magma.",
     "note": "Novedades de Forever: La minería introduce materiales escasos que pueden aparecer al picar cualquier veta: Pirita (nodos 1-150), Bauxita (nodos 150-225) y Uraninita (nodos 225+). Además, los mineros pueden forjar objetos de campamento junto a las hogueras: Magnetita (habilidad 20), Jardín de piedra (habilidad 140) y Fundición de magma (habilidad 300), concediendo un beneficio de poder de ataque similar a Bendición del poderío a todo el grupo. ¡Recuerda que con equipo de bonificación de minería (+5) puedes empezar a picar hierro a nivel 120 en lugar de 125!",
+    "trainer": {
+      "name": "Instructores de capitales de facción",
+      "location": "Capitales de la Alianza y la Horda",
+      "notes": "Minero Oficial, Experto y Artesano se aprenden en las capitales junto a los mercaderes de suministros (recuerda comprar un Pico de minero)."
+    },
+    "tips": [
+      "Activa siempre Buscar minerales en el minimapa y aprovecha el fundido en forja (especialmente bronce, acero y mitril) para rascar puntos fáciles.",
+      "Equipar objetos con bonificación de minería (+5) te permite empezar a picar Depósito de hierro a nivel 120 en lugar de 125.",
+      "Guarda los nuevos materiales escasos de Forever: Pirita (nodos 1-150), Bauxita (150-225) y Uraninita (225+).",
+      "En campamentos colocas la Magnetita (20, +Poder de ataque cuerpo a cuerpo), el Jardín de piedra (140, genera vetas comunes) y la Fundición de magma (300)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué materiales escasos exclusivos caen al picar en WoW Forever?",
+        "answer": "Cualquier veta puede soltar Pirita (nodos 1-150), Bauxita (nodos 150-225) o Uraninita (nodos 225+) dependiendo del nivel del yacimiento."
+      },
+      {
+        "question": "¿Se puede picar hierro antes de llegar a 125?",
+        "answer": "Sí: con equipo que otorgue +5 de bonificación a Minería puedes picar Depósitos de hierro desde nivel 120."
+      },
+      {
+        "question": "¿Qué beneficios de campamento desbloquea Minería?",
+        "answer": "Magnetita (habilidad 20, +Poder de ataque cuerpo a cuerpo), Jardín de piedra (140, hace aparecer una veta común periódicamente en el campamento) y Fundición de magma (300, fundición de minerales especiales)."
+      },
+      {
+        "question": "¿Cuál es el nivel máximo de vetas en WoW Forever?",
+        "answer": "Además del Filón de torio enriquecido (275) y los Depósitos de los Hierro Negro (230), en el contenido final aparece la Mena de torio pesado a habilidad 300."
+      }
+    ],
     "steps": [
       {
         "min": 1,

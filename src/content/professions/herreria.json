@@ -4,7 +4,38 @@
     "professionName": "Herrería",
     "maxLevel": 300,
     "description": "Guía optimizada de Herrería (1-300) en World of Warcraft: Forever. Rutas paso a paso ajustadas a los nuevos rangos de recetas, ubicaciones de instructores de inicio por facción, consejos para ahorrar oro y alternativas de fabricación.",
+    "seoTitle": "Guía Herrería WoW Forever (1-300): Rutas y Forja | WOWGamerES",
+    "seoDescription": "Sube Herrería en WoW Forever del 1 al 300: ruta adaptada a nuevos rangos, instructores de inicio, Rueda de afilar (+Fuerza), Yunque y Forja portátil.",
     "note": "Novedades de WoW: Forever: En Herrería Aprendiz no hay requisito de nivel de personaje (puedes aprenderla a nivel 1 en tu zona de inicio). Instructores de inicio clave: Durotar (Dwukk en Cerro del Filo), Dun Morogh (Tognus Fuegosílex en Kharanos), Bosque de Elwynn (Herrero Argus en Villadorada), Isla Zephras (Daeann Viento de Acero y Aedi Tresvecesforjado). ¡Atención No-Muertos!: Angus Manomartillo está en Torreón Bandarion, pero nadie cerca vende Martillo de herrero; cómpralo en Camposanto o Rémol antes de viajar. En Mulgore y Teldrassil no hay instructor (debes ir a Cima del Trueno o Costa Oscura). Además, en Forever muchas recetas se vuelven amarillas y grises ~25 puntos antes que en Classic Era, por lo que esta guía usa una ruta adaptada para optimizar tus barras de metal y piedras.",
+    "trainer": {
+      "name": "Dwukk / Tognus / Herrero Argus / Saru Furiaacero / Bengus Forjafunda",
+      "location": "Zonas de inicio (sin Mulgore/Teldrassil) y capitales",
+      "notes": "Aprendiz a nivel 1 en Durotar (Dwukk), Dun Morogh (Tognus), Elwynn (Argus) o Isla Zephras (Daeann y Aedi). Mulgore y Teldrassil no tienen instructor. No-muertos: compra el Martillo de herrero en Camposanto o Rémol antes de ir con Angus Manomartillo. Experto en Orgrimmar (Saru) o Forjaz (Bengus)."
+    },
+    "tips": [
+      "Recuerda que en WoW Forever muchas recetas pasan a amarillo y gris ~25 puntos antes que en Classic Era: sigue el orden de la guía para no desperdiciar barras.",
+      "Guarda las piedras de pulir férreas, burdas y pesadas que fabricas al subir, ya que se reutilizan en tramos posteriores de brazales y guanteletes.",
+      "Si juegas No-Muerto, compra tu Martillo de herrero en Camposanto o Rémol antes de viajar a ver a Angus Manomartillo en Torreón Bandarion.",
+      "En campamentos desbloqueas la Rueda de afilar (20, +Fuerza), el Yunque portátil (140) y la Forja de maestro (300) para fundir y forjar en cualquier lugar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué cambia en los rangos de recetas de Herrería en WoW Forever?",
+        "answer": "Muchas recetas se vuelven amarillas y grises aproximadamente 25 puntos antes que en Classic Era original, por lo que esta ruta ajusta las cantidades de barras de bronce, mitril y torio."
+      },
+      {
+        "question": "¿Qué zonas de inicio no tienen instructor de Herrería?",
+        "answer": "Mulgore y Teldrassil no tienen instructor de Herrería; los Tauren deben ir a Cima del Trueno y los Elfos de la Noche a Costa Oscura. En Durotar, Dun Morogh, Elwynn e Isla Zephras sí hay instructor desde nivel 1."
+      },
+      {
+        "question": "¿Cómo se aprenden los Brazales y Botas de torio imperiales?",
+        "answer": "Acude a Derotain Barralodo en Gadgetzan (Tanaris) para completar las misiones entregando Barras de torio y obtener ambos diseños de cara al tramo 275-300."
+      },
+      {
+        "question": "¿Qué mejoras de campamento aporta Herrería?",
+        "answer": "Rueda de afilar (habilidad 20, +Fuerza al descansar), Yunque portátil (140, utilizable por todo el grupo) y Forja de maestro (300, habilita fundición y recetas que piden forja en mundo abierto)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

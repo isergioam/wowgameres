@@ -4,7 +4,38 @@
     "professionName": "Primeros auxilios",
     "maxLevel": 300,
     "description": "Guía completa de Primeros auxilios (1-300) en World of Warcraft: Forever. Fabricación de vendas paso a paso, nuevas pociones de sanación elaboradas con Primeros auxilios, remedios para sangrados y enfermedades, libros y novedades de acampada.",
+    "seoTitle": "Guía Primeros Auxilios WoW Forever (1-300) | WOWGamerES",
+    "seoDescription": "Guía de Primeros Auxilios en WoW Forever (1-300): vendas, nuevas Pociones de sanación, Cataplasmas, Torniquetes y Laboratorio de doctor de peste.",
     "note": "Novedades de Forever: En WoW Forever, las Pociones de sanación ahora se elaboran mediante la profesión de Primeros auxilios (desde la Poción de sanación menor a nivel 1 hasta la Poción de sanación sublime a nivel 275). También se han añadido Cataplasmas para curar enfermedades y Torniquetes para detener sangrados. Además, los médicos pueden forjar objetos de campamento junto a las hogueras: Equipo de primeros auxilios (nivel 20), Estudio sobre toxinas (nivel 140) y Laboratorio de doctor de peste (nivel 300).",
+    "trainer": {
+      "name": "Instructores de capitales y vendedores de libros",
+      "location": "Capitales de facción / Stromgarde (Alianza) y Murohelecho (Horda)",
+      "notes": "Oficial se aprende en cualquier capital al 50. Al 125 compra el libro «Primeros auxilios para expertos: Entre vendas» para desbloquear hasta 225."
+    },
+    "tips": [
+      "Gran novedad de Forever: todas las Pociones de sanación (desde menor a nivel 1 hasta sublime a nivel 275) se fabrican con Primeros auxilios.",
+      "Aprovecha también las Cataplasmas (para disipar enfermedades) y los Torniquetes (para frenar efectos de sangrado desde habilidad 120).",
+      "Guarda siempre la tela que obtienes al subir de nivel: una sola pasada de lino, lana y seda te permite completar los primeros tramos sin comprar en subasta.",
+      "En campamentos colocas el Equipo de primeros auxilios (20, +Aguante), el Estudio sobre toxinas (140) y el Laboratorio de doctor de peste (300)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué profesión fabrica las Pociones de sanación en WoW Forever?",
+        "answer": "Primeros auxilios: desde la Poción de sanación menor (nivel 1) y la inferior (55) hasta la Poción de sanación sublime (nivel 275)."
+      },
+      {
+        "question": "¿Qué otros remedios exclusivos se añaden a Primeros auxilios?",
+        "answer": "Cataplasmas (como la Cataplasma sencilla) para disipar enfermedades y Torniquetes (como el Torniquete de lana a nivel 120) para detener efectos de sangrado."
+      },
+      {
+        "question": "¿Cómo se desbloquea el rango Experto (125-225)?",
+        "answer": "Al alcanzar habilidad 125 debes comprar el libro «Primeros auxilios para expertos: Entre vendas» en los vendedores de facción (como Deneb Camino en Castillo de Stromgarde para la Alianza)."
+      },
+      {
+        "question": "¿Qué mejoras de campamento aporta Primeros auxilios?",
+        "answer": "Equipo de primeros auxilios (20, +Aguante), Estudio sobre toxinas (140, estación médica con antídotos) y Laboratorio de doctor de peste (300, elaboración avanzada de pociones y remedios)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

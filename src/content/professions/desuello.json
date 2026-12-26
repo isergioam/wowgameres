@@ -4,7 +4,38 @@
     "professionName": "Desuello",
     "maxLevel": 300,
     "description": "Guía completa de Desuello (1-300) en World of Warcraft: Forever. Rutas de despellejado optimizadas, niveles requeridos por monstruo, enclaves de alta densidad (cuevas de yetis y rapaces), materiales escasos y novedades de acampada de Forever.",
+    "seoTitle": "Guía Desuello WoW Forever (1-300): Rutas y Prístino | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en WoW Forever (1-300): Cuero, Pellejo y Escama prístina, Cuero vil, Silla de campamento (+2% crítico) y niveles por monstruo.",
     "note": "Novedades de Forever: Desuello introduce tres materiales escasos que pueden aparecer al despellejar cualquier bestia: Cuero prístino (niveles 1-150), Pellejo prístino (150-225) y Escama prístina (225+). Además, en el contenido de nivel alto se desbloquean el Cuero vil y el Pellejo vil. Los desolladores pueden fabricar útiles de campamento para hogueras: Silla de campamento (habilidad 20), Guía de campo (habilidad 140) y Banco de trabajo de trampero (habilidad 300), otorgando al grupo un beneficio de regeneración y velocidad similar al Aura de lechúcico lunar. ¡Recuerda llevar siempre en las bolsas un Cuchillo para desollar y aprovechar bonificadores como el Cuchillo para desollar cortante (+3) o Encantar guantes: desuello avanzado (+10) para alcanzar hasta 315-320 de habilidad en bandas!",
+    "trainer": {
+      "name": "Instructores de capitales y Campamento Taurajo",
+      "location": "Capitales de facción (Alianza y Horda) / Campamento Taurajo",
+      "notes": "Oficial y Artesano se aprenden en las capitales. Experto puede aprenderse en Campamento Taurajo (Horda) o en Forjaz y Ventormenta (Alianza)."
+    },
+    "tips": [
+      "Lleva siempre un Cuchillo para desollar en las bolsas y aprovecha el Cuchillo para desollar cortante (+3) y Encantar guantes: desuello avanzado (+10) para llegar a 315-320 en bandas.",
+      "Recuerda la fórmula de requisito: de nivel 11 a 20 es (Nivel - 10) × 10; desde nivel 21 es Nivel × 5 (y mobs de banda 60+ piden 305-315).",
+      "Guarda los nuevos materiales escasos de Forever: Cuero prístino (1-150), Pellejo prístino (150-225) y Escama prístina (225+), además de Cuero y Pellejo vil en endgame.",
+      "Tu Silla de campamento (habilidad 20) otorga un +2% de Golpe crítico al descansar, la Guía de campo (140) permite Rastrear bestias y el Banco de trabajo de trampero (300) da una trampa de caza."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué materiales exclusivos introduce Desuello en WoW Forever?",
+        "answer": "Añade tres materiales escasos que pueden caer de cualquier bestia: Cuero prístino (niveles 1-150), Pellejo prístino (150-225) y Escama prístina (225+), además de Cuero vil y Pellejo vil en contenido de nivel alto."
+      },
+      {
+        "question": "¿Cómo se calcula la habilidad necesaria para desollar un monstruo?",
+        "answer": "Las bestias de nivel 1 a 10 solo piden 1 de habilidad. De nivel 11 a 20 la fórmula es (Nivel - 10) × 10, y a partir de nivel 21 es Nivel × 5. Los jefes y bestias de banda de nivel 60+ requieren entre 305 y 315."
+      },
+      {
+        "question": "¿Cómo alcanzar más de 300 de Desuello para bandas?",
+        "answer": "Combina el Cuchillo para desollar cortante (+3) con Encantar guantes: desuello avanzado (+10) para llegar hasta 313-320 de habilidad efectiva."
+      },
+      {
+        "question": "¿Qué mejoras de campamento desbloquea Desuello?",
+        "answer": "Silla de campamento (20, +2% de Golpe crítico al descansar), Guía de campo (140, facultad de Rastrear bestias) y Banco de trabajo de trampero (300, proporciona 1 trampa de caza utilizable)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
