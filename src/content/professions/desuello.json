@@ -630,14 +630,63 @@
     "expansionName": "Dragonflight",
     "professionName": "Desuello",
     "maxLevel": 100,
-    "description": "Desuello en las Islas Dragón.",
+    "description": "Rutas completas de Desuello en las Islas Dragón (Dragonflight) del 1 al 100. Recorre Orillas del Despertar, Llanuras de Ohn’ahra, Tierras Azures y Caverna Zaralek para obtener Cuero resistente, Escama resistente, Pellejo denso y Escama de draco de tormenta usando Cebos de criatura.",
+    "seoTitle": "Guía Desuello Dragonflight (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Dragonflight (1-100): Cuero resistente, Escama de draco de tormenta, cebos de criatura en Llanuras de Ohn'ahra y Zaralek.",
+    "trainer": {
+      "name": "Instructores de Desuello de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina (Orillas del Despertar)",
+      "notes": "Al llegar a nivel 25 desbloqueas las especializaciones de Desuello (como Cebos de criatura para invocar bestias raras diarias)."
+    },
+    "tips": [
+      "Equipa las 3 casillas de equipo de profesión de Desuello (cuchillo + 2 accesorios) para aumentar tu Habilidad, Finura y Percepción.",
+      "La especialización de Cebos de criatura te permite invocar bestias raras cada día con pieles raras y puntos de conocimiento extra.",
+      "Las Llanuras de Ohn’ahra y las cuevas de la Caverna Zaralek destacan por su altísima densidad de bestias y escamas.",
+      "Completa las misiones semanales de Desuello en Valdrakken y usa Tratados dracónicos de Inscripción para escalar tus especializaciones."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo funcionan los Cebos de criatura en Desuello de DF?",
+        "answer": "Al desbloquear su especialización a nivel 25 aprendes a fabricar cebos (como Cebo de bestia elusiva) que invocan criaturas raras en puntos concretos de las Islas Dragón."
+      },
+      {
+        "question": "¿Dónde se farmea Escama de draco de tormenta?",
+        "answer": "Desollando dragonantes y reptiles en Tierras Azures, Thaldraszus y zonas avanzadas como Caverna Zaralek."
+      },
+      {
+        "question": "¿Qué equipo de profesión debo priorizar en Desuello?",
+        "answer": "Un buen cuchillo de desollar (Herrería) junto a los 2 accesorios de cuero/tela (Peletería) enfocados en Finura o Percepción."
+      },
+      {
+        "question": "¿Sirve el vuelo con dragón para farmear pieles?",
+        "answer": "Sí, te permite saltar rápidamente entre manadas de bestias y buscar los tesoros de conocimiento de Desuello en las Islas Dragón."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Orillas del Despertar</div>Desuella proto-dragones, bestias y reptiles para conseguir <b>Cuero resistente</b> y <b>Escama resistente</b> hasta desbloquear tu primera especialización."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 50: Llanuras de Ohn'ahra</div>Farmea grandes manadas de bestias y utiliza <b>Cebos de criatura</b> para obtener pieles de mayor calidad y puntos de conocimiento."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 50 – 75: Tierras Azures y Thaldraszus</div>Caza bestias y dragonantes de nivel alto para acumular <b>Pellejo denso</b> y <b>Escama de draco de tormenta</b>."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 100: Dragon Isles</div>Desuella en las Llanuras de Ohn'ahra.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 75 – 100: Caverna Zaralek y Sueño Esmeralda</div>Cierra hasta 100 desollando bestias avanzadas (como cobras de obsidiana en <b>Zaralek</b>) y completando las misiones semanales de conocimiento."
       }
     ]
   },

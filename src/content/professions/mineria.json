@@ -635,14 +635,63 @@
     "expansionName": "Dragonflight",
     "professionName": "Minería",
     "maxLevel": 100,
-    "description": "Minería en las Islas Dragón con especializaciones.",
+    "description": "Rutas completas de Minería en las Islas Dragón (Dragonflight) del 1 al 100 con mapa de recolección. Aprende dónde picar Mena de serevita, Mena de draconio y la rara Mena de khaz’gorita, cómo sobrecargar depósitos elementales y cómo desbloquear la minería sin desmontar de tu dragón.",
+    "seoTitle": "Guía Minería Dragonflight (1-100): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Dragonflight (1-100) con mapa: Mena de serevita, Draconio, Khaz'gorita, depósitos sobrecargados y minar sin desmontar tu dragón.",
+    "trainer": {
+      "name": "Instructores de Minería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "A nivel 25 desbloquea Proceso minero (35 puntos) para poder picar filones sin desmontar de tu dragón en las Islas Dragón."
+    },
+    "tips": [
+      "Invierte primero en la especialización Proceso minero (35 puntos) para poder picar filones sin bajar de tu dragón.",
+      "Utiliza «Sobrecargar depósito elemental» sobre depósitos de Infusión titánica para obtener Orden reanimador extra.",
+      "Equipa las 3 casillas de equipo de Minería (pico + casco + mochila) para mejorar Habilidad, Finura y Percepción (clave para Khaz’gorita).",
+      "Empareja Minería con Herrería, Ingeniería o Joyería para abastecer tus propias recetas y pedidos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se puede minar sin desmontar en Dragonflight?",
+        "answer": "Subiendo la especialización Proceso minero a 35 puntos tras alcanzar el nivel 25 de Minería de las Islas Dragón."
+      },
+      {
+        "question": "¿Dónde se consigue Mena de khaz’gorita?",
+        "answer": "Cae en baja proporción de cualquier depósito de Serevita o Draconio en las Islas Dragón (la estadística Percepción aumenta su aparición)."
+      },
+      {
+        "question": "¿Para qué sirve Sobrecargar depósito elemental?",
+        "answer": "Permite extraer esencias reanimadoras adicionales (Tierra, Fuego, Orden, etc.) al interactuar con depósitos elementales."
+      },
+      {
+        "question": "¿Qué mineral especial aparece en la Caverna Zaralek?",
+        "answer": "El Draconio metamórfico, que ofrece buena experiencia de subida para el tramo 75–100 junto a los depósitos ricos."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/df_mining.png",
+        "description": "<div class=\"step-title\">Minería 1 – 25: Orillas del Despertar</div>Mina <strong>Mena de serevita</strong> y las primeras vetas de <strong>Mena de draconio</strong> en cañones y montañas hasta desbloquear tus especializaciones."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 25 – 50: Llanuras de Ohn'ahra y Tierras Azures</div>Desbloquea la rama para minar sin desmontar y sobrecarga depósitos elementales (<b>Fundido</b>, <b>Endurecido</b>, <b>Infusión titánica</b>)."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 75: Thaldraszus</div>Busca filones de <strong>Mena de draconio</strong> y nodos raros de <strong>Mena de khaz'gorita</strong> en las cordilleras y acantilados."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 100: Dragon Isles</div>Mina Serevita y Draconita.",
-        "routeImage": "/images/routes/df_mining.png"
+        "description": "<div class=\"step-title\">Minería 75 – 100: Caverna Zaralek y Sueño Esmeralda</div>Cierra hasta 100 picando vetas ricas, <strong>Draconio metamórfico</strong> y completando las misiones semanales de conocimiento."
       }
     ]
   },

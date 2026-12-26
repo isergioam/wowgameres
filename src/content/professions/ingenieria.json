@@ -1063,7 +1063,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Ingeniería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Ingeniería (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía completa para subir Ingeniería de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Pasa de las piezas básicas de serevita y equipo de profesión a los pedidos con Chispa de ingenio y desbloquea el Generador de agujeros de gusano: Islas Dragón.",
+    "seoTitle": "Guía Ingeniería Dragonflight (1-100): Valdrakken | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Dragonflight (1-100): Serevita, Draconio, Chispas de ingenio, Generador de agujeros de gusano a Islas Dragón y pedidos.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "A nivel 25 elige tu especialización; el Generador de agujeros de gusano: Islas Dragón se desbloquea en la rama de Novedades."
+    },
+    "tips": [
+      "Desbloquea el Generador de agujeros de gusano: Islas Dragón (rama de Novedades) y visita las balizas de señal por los mapas para ampliar tus destinos.",
+      "Aprovecha el Bonus de primera fabricación en cada pieza, mira y accesorio de profesión nuevo para subir barato hasta nivel 50.",
+      "Utiliza Pedidos de fabricación personales enviados desde alters con Chispas de ingenio para cerrar del 50 al 100 sin depender de pedidos públicos.",
+      "Ingeniería de DF también incluye dispositivos útiles como los brazales con ranura de cacharro y la resurrección de combate."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquea el Generador de agujeros de gusano: Islas Dragón?",
+        "answer": "Invirtiendo puntos en la especialización Novedades a partir de nivel 25; después puedes activar balizas por cada mapa para elegir destino."
+      },
+      {
+        "question": "¿Qué es una Chispa de ingenio?",
+        "answer": "Es el reactivo ligado de temporada de Dragonflight necesario para fabricar equipo épico de nivel máximo mediante Pedidos de fabricación."
+      },
+      {
+        "question": "¿Dónde comprar piezas básicas baratas para el tramo 1–20?",
+        "answer": "Recoge tus propios minerales con Minería o compara el precio de los Puñados de piezas de serevita frente a la mena en bruto."
+      },
+      {
+        "question": "¿Qué herramientas fabrica Ingeniería de DF?",
+        "answer": "Equipos de profesión muy útiles para Minería, Pesca y la propia Ingeniería, además de miras y brazales."
+      }
+    ],
     "steps": [
       {
         "min": 1,

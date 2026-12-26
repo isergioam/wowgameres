@@ -1277,7 +1277,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Herrería (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía paso a paso de Herrería de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha el bonus de primera fabricación en equipo de explorador, Mena de draconio y Khaz’gorita, y remata el tramo final con Pedidos de fabricación personales.",
+    "seoTitle": "Guía Herrería Dragonflight (1-100): Draconio | WOWGamerES",
+    "seoDescription": "Sube Herrería de Dragonflight del 1 al 100: Mena de draconio, Khaz'gorita, equipo de explorador, Pedidos de fabricación y Valdrakken.",
+    "trainer": {
+      "name": "Instructores de Herrería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Compra Flujo primigenio al vendedor junto al yunque y aprovecha los Pedidos de fabricación personales desde tus propios alters para subir del 65 al 100."
+    },
+    "tips": [
+      "Activa siempre el filtro de Bonus de primera fabricación para conseguir puntos de habilidad y conocimiento extra en cada pieza nueva.",
+      "El tramo 75–100 sale mucho más barato usando Pedidos de fabricación personales enviados desde tus propios alters con Chispas de ingenio.",
+      "La Mena de khaz’gorita es el mineral raro de Dragonflight y cae en baja proporción de cualquier veta en las Islas Dragón.",
+      "La especialización Forja de herramientas te permite fabricar equipo de profesión para casi todas las profesiones de DF."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo subir rápido de 75 a 100 en Herrería de DF?",
+        "answer": "Completando Pedidos de fabricación (públicos o personales desde alters) con Chispas de ingenio, o fabricando armas/piezas de forja abisal que permanezcan en naranja."
+      },
+      {
+        "question": "¿Dónde se consigue Mena de khaz’gorita?",
+        "answer": "Tiene probabilidad baja de aparecer al picar cualquier filón de Serevita o Draconio en las Islas Dragón; también se compra en la casa de subastas."
+      },
+      {
+        "question": "¿Dónde compro el Flujo primigenio?",
+        "answer": "Directamente en el vendedor de suministros situado junto a la forja y el instructor en Valdrakken."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Herrería de DF?",
+        "answer": "Minería de las Islas Dragón, ya que te proporciona Serevita, Draconio, Khaz’gorita y esencias reanimadoras."
+      }
+    ],
     "steps": [
       {
         "min": 1,

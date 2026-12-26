@@ -783,7 +783,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Inscripción (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha las tintas fulgurante y floreciente, Runas Vantus, Naipes de la Luna Negra y los Tratados dracónicos semanales que potencian cualquier otra profesión.",
+    "seoTitle": "Guía Inscripción Dragonflight (1-100): Tratados | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Dragonflight del 1 al 100: tintas fulgurante y floreciente, Tratados dracónicos semanales, Naipes de la Luna Negra y pedidos.",
+    "trainer": {
+      "name": "Instructores de Inscripción de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Compra Pergamino relumbrante al vendedor junto al instructor y aprovecha los Tratados dracónicos semanales para ayudar a subir tus especializaciones."
+    },
+    "tips": [
+      "Los Tratados dracónicos otorgan +1 punto de conocimiento semanal a cualquier profesión de Dragonflight y pueden encargarse mediante Pedidos de fabricación.",
+      "Compra los Pergaminos relumbrantes únicamente al vendedor de suministros de Inscripción en Valdrakken.",
+      "Activa siempre el filtro de Bonus de primera fabricación al aprender nuevas tintas, contratos, notas de investigación o Runas Vantus.",
+      "Para completar el tramo 75–100 con menos gasto, utiliza Pedidos personales de alters con Chispas de ingenio (bastones o manos izquierdas)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué son los Tratados dracónicos de Inscripción?",
+        "answer": "Objetos semanales ligados que dan +1 punto de conocimiento a una profesión concreta de Dragonflight. Puedes enviarlos por Pedido personal desde tus alters."
+      },
+      {
+        "question": "¿Dónde compro Pergamino relumbrante?",
+        "answer": "En el vendedor de suministros situado junto al instructor de Inscripción en el Mercado de los Artesanos de Valdrakken."
+      },
+      {
+        "question": "¿Cómo se obtienen Pigmento fulgurante, floreciente y sereno?",
+        "answer": "Moliendo hierbas de las Islas Dragón (Lumbreflor, Pino retorcido, Saxífraga y Amapola burbuja) con la habilidad Moler de Dragonflight."
+      },
+      {
+        "question": "¿Cómo subir de 75 a 100 sin arruinarse?",
+        "answer": "Mediante Pedidos de fabricación de bastones, manos izquierdas o Runas Vantus con Chispas de ingenio."
+      }
+    ],
     "steps": [
       {
         "min": 1,

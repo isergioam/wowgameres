@@ -1147,8 +1147,39 @@
     "expansionName": "Dragonflight",
     "professionName": "Alquimia",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Alquimia (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha el bonus de primera fabricación, las transmutaciones elementales, Omnium Draconis y las experimentaciones de ampollas y pociones a partir de nivel 45.",
+    "seoTitle": "Guía Alquimia Dragonflight (1-100): Ampollas | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Dragonflight del 1 al 100: Lumbreflor, Omnium Draconis, ampollas, experimentaciones en Valdrakken y consejos de ahorro.",
     "note": "Nota: Los materiales para el tramo 56-100 varían debido a la naturaleza de las experimentaciones.",
+    "trainer": {
+      "name": "Instructores de Alquimia de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina (Orillas del Despertar)",
+      "notes": "Desbloquea tu primera especialización al nivel 25 y aprovecha las experimentaciones de ampollas/pociones para descubrir recetas y subir del 56 al 100."
+    },
+    "tips": [
+      "Activa siempre el filtro de Bonus de primera fabricación en la ventana de Alquimia: te aporta habilidad y +1 punto de conocimiento extra por receta nueva.",
+      "En las experimentaciones de ampollas y pociones pueden ocurrir explosiones con enfriamiento; utiliza Brebaje de reclamación o el talento de experimentación para recuperarte antes.",
+      "Compra la Solución alquímica del dragón y revisa tu Entereza de artesano antes de planificar el tramo 45–100.",
+      "En Dragonflight las ampollas cumplen el papel de los frascos clásicos y su duración mejora notablemente con la rama de Maestría en ampollas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde están los instructores de Alquimia de Dragonflight?",
+        "answer": "En el Mercado de los Artesanos de Valdrakken (Thaldraszus) y en el Campamento Dragontina en las Orillas del Despertar."
+      },
+      {
+        "question": "¿Cómo se sube del 56 al 100 en Alquimia de DF?",
+        "answer": "Mediante experimentaciones con ampollas o pociones (que además descubren nuevas recetas) y fabricando Poción elemental de poder o ampollas descubiertas."
+      },
+      {
+        "question": "¿Qué diferencia hay entre ampollas y frascos en Dragonflight?",
+        "answer": "Las ampollas son el equivalente directo a los frascos de otras expansiones: duran 30 minutos (ampliables con especialización) y pueden acumularse con el efecto de una poción."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Alquimia en DF?",
+        "answer": "Herboristería de las Islas Dragón, ya que te proporciona Lumbreflor, Pino retorcido, Saxífraga, Amapola burbuja y esencias elementales."
+      }
+    ],
     "steps": [
       {
         "min": 1,

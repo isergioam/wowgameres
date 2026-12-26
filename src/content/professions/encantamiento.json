@@ -1211,7 +1211,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Encantamiento",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Encantamiento (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía completa para subir Encantamiento de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha el bonus de primera fabricación con Polvo cromático, Fragmento vibrante y Cristal resonante hasta las ilusiones primigenias y encantamientos de arma finales.",
+    "seoTitle": "Guía Encantamiento Dragonflight (1-100) | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento Dragonflight (1-100): Polvo cromático, Fragmento vibrante, Cristal resonante, Ilusión Adorno primigenio y Valdrakken.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Recuerda equipar una Vara rúnica de profesión de Dragonflight y activar el filtro de Primera fabricación para ahorrar Polvo cromático y Cristales resonantes."
+    },
+    "tips": [
+      "Aplica cada encantamiento sobre Vitela de encantamiento (comprada al vendedor de Valdrakken) para poder venderlos en subasta.",
+      "Activa el filtro de Bonus de primera fabricación en cada fórmula nueva de tus especializaciones: te da habilidad y +1 punto de conocimiento.",
+      "Desencanta el botín épico de bandas antiguas de Dragonflight para conseguir Cristales resonantes gratis para el tramo 65–100.",
+      "Las especializaciones de Ilusiones y Desencantamiento son grandes opciones si buscas cosméticos o mejorar materiales al desencantar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo ahorrar Polvo cromático y Cristales resonantes?",
+        "answer": "Activando el Bonus de primera fabricación en cada encantamiento nuevo y desencantando equipo verde, azul y épico de las Islas Dragón."
+      },
+      {
+        "question": "¿Dónde compro la Vara rúnica de selyuna?",
+        "answer": "La primera vara de profesión de Dragonflight se aprende en el instructor; puedes fabricar versiones de calidad superior con tus especializaciones."
+      },
+      {
+        "question": "¿Qué es la Ilusión: Adorno primigenio (50–65)?",
+        "answer": "Una ilusión de arma primigenia que además resulta muy económica para avanzar puntos antes de pasar a los encantamientos con Cristal resonante."
+      },
+      {
+        "question": "¿Puedo usar Pedidos de fabricación para subir Encantamiento?",
+        "answer": "Sí, aunque Encantamiento depende principalmente de fórmulas de vitela, varas rúnicas y crestas encantadas mediante pedidos."
+      }
+    ],
     "steps": [
       {
         "min": 1,

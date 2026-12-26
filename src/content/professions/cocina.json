@@ -702,15 +702,68 @@
     "expansionName": "Dragonflight",
     "professionName": "Cocina",
     "maxLevel": 100,
-    "description": "Aprende los secretos culinarios de los dragones y los Colmillarr.",
+    "description": "Guía práctica para subir Cocina de las Islas Dragón (Dragonflight) del 1 al 100. Participa en el evento comunitario del Gran Banquete en Iskaara (Colmillarr), cocina recetas de estadísticas en Valdrakken y desbloquea el Gran banquete de los Kalu’ak.",
+    "seoTitle": "Guía Cocina Dragonflight (1-100): Banquetes | WOWGamerES",
+    "seoDescription": "Sube Cocina de Dragonflight del 1 al 100: evento del Gran Banquete en Iskaara (Colmillarr), recetas de Islas Dragón, festines e instructores.",
+    "trainer": {
+      "name": "Instructores de Cocina de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Iskaara (Tierras Azures)",
+      "notes": "Sube Renombre con los Colmillarr de Iskaara y participa en el Gran Banquete comunitario para desbloquear recetas avanzadas como el Gran banquete de los Kalu'ak."
+    },
+    "tips": [
+      "Participa en el evento comunitario del Gran Banquete junto a Iskaara (Tierras Azures) para ganar Renombre con los Colmillarr y progresar rápido.",
+      "Compra ingredientes básicos de vendedor (harina, sal, especias y leche) directamente junto al instructor de Valdrakken.",
+      "Aprovecha el Bonus de primera fabricación en cada receta nueva y persigue platos clave como el Huevo revuelto de fortuna y el Gran banquete de los Kalu’ak.",
+      "Combina Cocina con Pesca de Dragonflight para obtener pescado y usar las redes pasivas de Iskaara."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo funciona el evento del Gran Banquete en Iskaara?",
+        "answer": "Es un evento comunitario periódico frente a Iskaara (Tierras Azures) donde todos los jugadores siguen órdenes de cocina para mejorar una olla gigante y conseguir reputación y recompensas."
+      },
+      {
+        "question": "¿Dónde se consigue la receta del Gran banquete de los Kalu’ak?",
+        "answer": "Se desbloquea al subir Renombre con los Colmillarr de Iskaara en las Tierras Azures."
+      },
+      {
+        "question": "¿Por qué es tan famoso el Huevo revuelto de fortuna?",
+        "answer": "Porque al comerlo otorga tu estadística principal, siendo una opción muy flexible y popular durante toda la expansión."
+      },
+      {
+        "question": "¿Se puede subir Cocina de DF sin participar en eventos?",
+        "answer": "Sí, aprendiendo recetas del instructor en Valdrakken y usando ingredientes de la casa de subastas o de Pesca."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 25,
         "mats": {
-          "Carne": 100
+          "Carne": 30
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 100: Dragon Isles</div>Participa en el evento del <b>Gran Banquete</b> cerca de Iskaara para subir niveles."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Recetas básicas de las Islas Dragón</div>Empieza en las <b>Orillas del Despertar</b> o <b>Valdrakken</b> cocinando platos iniciales con carne local y suministros de vendedor."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Evento del Gran Banquete en Iskaara</div>Participa en el <b>Gran Banquete</b> comunitario de los Colmillarr en las <b>Tierras Azures</b> y combina carnes con pescado de Dragonflight."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Platos de estadísticas secundarias</div>Cocina recetas de estadísticas y el <b>Huevo revuelto de fortuna</b> aprovechando el bonus de primera fabricación."
+      },
+      {
+        "min": 75,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 75 – 100: Gran banquete de los Kalu'ak</div>Cierra los últimos puntos con banquetes avanzados y recetas desbloqueadas con el Renombre de los <b>Colmillarr de Iskaara</b>."
       }
     ]
   },

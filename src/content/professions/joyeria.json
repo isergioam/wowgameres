@@ -819,7 +819,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Joyería (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía completa para subir Joyería de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Combina prospección de menas, tallado de gemas comunes y raras, accesorios de profesión y joyas épicas con Chispa de ingenio como el emblemático Lazo elemental.",
+    "seoTitle": "Guía Joyería Dragonflight (1-100): Gemas | WOWGamerES",
+    "seoDescription": "Guía de Joyería Dragonflight (1-100): prospección de Serevita y Draconio, Nozdorita, anillos y collares con Chispa de ingenio y Valdrakken.",
+    "trainer": {
+      "name": "Instructores de Joyería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Aprovecha el Bonus de primera fabricación en cada corte de gema nueva para sumar habilidad y puntos de conocimiento fácilmente hasta nivel 65."
+    },
+    "tips": [
+      "Talla al menos una gema de cada corte nuevo para aprovechar el Bonus de primera fabricación (+1 habilidad y +1 conocimiento).",
+      "Prospectar Mena de serevita y Mena de draconio rinde mucho mejor si inviertes puntos en la especialización de Prospección.",
+      "Utiliza Pedidos de fabricación personales con Chispas de ingenio desde alters para cerrar con facilidad el tramo 65–100.",
+      "El Lazo elemental fue el collar insignia de Dragonflight, y su receta sigue siendo una gran meta para coleccionistas de recetas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué mena conviene prospectar en Dragonflight?",
+        "answer": "Mena de serevita para gemas base y volumen económico; Mena de draconio para obtener con mayor frecuencia gemas raras."
+      },
+      {
+        "question": "¿Qué es el Lazo elemental?",
+        "answer": "Un collar épico de Joyería de Dragonflight muy emblemático cuya receta cae en las Tormentas primigenias de las Islas Dragón."
+      },
+      {
+        "question": "¿Cómo subir de 65 a 100 en Joyería de DF?",
+        "answer": "Completando Pedidos de fabricación personales o públicos de anillos y collares épicos con Chispa de ingenio, o tallando gemas épicas que estén en naranja."
+      },
+      {
+        "question": "¿Qué accesorios de profesión fabrica Joyería?",
+        "answer": "Accesorios muy útiles para Joyería, Encantamiento y Escribanía (lentes y cristales de enfoque)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

@@ -581,13 +581,62 @@
     "expansionName": "Dragonflight",
     "professionName": "Pesca",
     "maxLevel": 100,
-    "description": "Colabora con los Colmillarr Iskaara y domina la pesca con redes y arpones.",
+    "description": "Guía completa para subir Pesca de las Islas Dragón (Dragonflight) del 1 al 100. Colabora con los Colmillarr de Iskaara para desbloquear redes pasivas, arpones y pesca en lava, canjea Monedas de las islas con la rana Swog y consigue la montura Otto.",
+    "seoTitle": "Guía Pesca Dragonflight (1-100): Iskaara | WOWGamerES",
+    "seoDescription": "Sube Pesca de Dragonflight del 1 al 100: Renombre con los Colmillarr de Iskaara, redes pasivas, arpones, hoyos de pesca, pesca en lava y Monedas Swog.",
+    "trainer": {
+      "name": "Instructores de Pesca y Colmillarr de Iskaara",
+      "location": "Iskaara (Tierras Azures) · Valdrakken · Orillas del Despertar",
+      "notes": "Subir Renombre con los Colmillarr de Iskaara desbloquea redes de pesca pasivas, el arpón de Colmillarr, pesca en lava y los hoyos de pesca semanales."
+    },
+    "tips": [
+      "Sube Renombre con los Colmillarr de Iskaara para desbloquear las Redes de pesca pasivas (generan pescado mientras juegas), el Arpón y los hoyos de pesca.",
+      "Una vez desbloqueado el equipo correspondiente en Iskaara, puedes pescar Cabezalava directamente en las pozas de lava de la Ciudadela Obsidiana.",
+      "Canjea las Monedas de las islas que encuentres pescando con la gran rana Swog (Llanuras de Ohn’ahra) para obtener bolsas con recetas, mascotas y juguetes.",
+      "No te pierdas la montura secreta Otto (la nutria con gafas de sol), ligada a la pesca de Dragonflight en la Ciudadela Obsidiana e Iskaara."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se desbloquean las Redes de pesca pasivas de Iskaara?",
+        "answer": "Alcanzando los rangos correspondientes de Renombre con los Colmillarr de Iskaara y completando la breve misión de introducción en las Tierras Azures."
+      },
+      {
+        "question": "¿Dónde se canjean las Monedas de las islas?",
+        "answer": "Con la gran rana Swog (Gran Swog) en el sur de las Llanuras de Ohn’ahra, que vende bolsas de tesoros a cambio de Monedas de cobre, plata y oro de las islas."
+      },
+      {
+        "question": "¿Cómo funciona la pesca en lava en Dragonflight?",
+        "answer": "Necesitas avanzar con los Colmillarr para desbloquear el equipo de pesca en lava; después podrás lanzar el anzuelo en la lava de la Ciudadela Obsidiana (Orillas del Despertar)."
+      },
+      {
+        "question": "¿Se puede conseguir una montura pescando en DF?",
+        "answer": "Sí, la popular montura Otto, siguiendo su cadena de secretos con las Monedas de las islas y la pesca en lava de Dragonflight."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 1 – 25: Orillas del Despertar y Llanuras de Ohn'ahra</div>Pesca en bancos costeros y ríos (<b>Serraniabisa</b>, <b>Cabezaespinosa</b>) para iniciar tu subida hacia 100."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 25 – 50: Tierras Azures e Iskaara</div>Colabora con los <b>Colmillarr de Iskaara</b> para desbloquear <b>Redes de pesca pasivas</b>, el <b>Arpón de Colmillarr</b> y los hoyos de pesca semanales."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 50 – 75: Thaldraszus y pesca en lava</div>Captura <b>Aletadorada de las islas</b>, <b>Pez dragón temporal</b> y <b>Cabezalava</b> (en la lava de la Ciudadela Obsidiana al desbloquear el Renombre)."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 100: Dragon Isles</div>Mejora tu Renombre con los Iskaara para desbloquear redes pasivas."
+        "description": "<div class=\"step-title\">Pesca 75 – 100: Caverna Zaralek y recompensas</div>Cierra hasta 100 pescando en <b>Zaralek</b> y <b>Sueño Esmeralda</b>, y canjea tus <b>Monedas de las islas</b> con la rana Swog."
       }
     ]
   },

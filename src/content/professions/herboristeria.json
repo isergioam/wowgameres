@@ -655,14 +655,63 @@
     "expansionName": "Dragonflight",
     "professionName": "Herboristería",
     "maxLevel": 100,
-    "description": "Herboristería en las Islas Dragón.",
+    "description": "Rutas completas de Herboristería en las Islas Dragón (Dragonflight) del 1 al 100. Aprende dónde crece cada planta (Lumbreflor, Amapola burbuja, Pino retorcido y Saxífraga), cómo usar Sobrecargar hierba elemental y cómo desbloquear la recolección sin desmontar de tu dragón.",
+    "seoTitle": "Guía Herboristería Dragonflight (1-100) | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Dragonflight (1-100): Lumbreflor, Amapola burbuja, Saxífraga, Pino retorcido, hierbas sobrecargadas y recoger sin desmontar.",
+    "trainer": {
+      "name": "Instructores de Herboristería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "A nivel 25 desbloquea Botánica para poder recolectar hierbas sin desmontar de tu dragón, lo que acelera enormemente el farmeo."
+    },
+    "tips": [
+      "Invierte tus primeros 40 puntos de especialización en Botánica para poder recoger hierbas sin desmontar de tu dragón en las Islas Dragón.",
+      "Utiliza «Sobrecargar hierba elemental» sobre hierbas Titánicas o de Escarcha/Viento para obtener esencias reanimadoras extra.",
+      "Equipa las 3 piezas de equipo de profesión de Herboristería (hoz + mochila + sombrero) para mejorar Finura y Percepción.",
+      "Aprenderás la mayoría de puntos iniciales de conocimiento simplemente recogiendo cada variante elemental (Viento, Escarcha, Decadencia, Titánica) por primera vez."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo puedo recolectar hierbas sin bajar de mi dragón en DF?",
+        "answer": "Desbloqueando la especialización Botánica a nivel 25 e invirtiendo 40 puntos en el nodo principal."
+      },
+      {
+        "question": "¿Dónde crece cada una de las 4 plantas principales?",
+        "answer": "Lumbreflor en todas las zonas; Amapola burbuja junto a ríos y lagos; Pino retorcido en bosques (Ohn’ahra y Tierras Azures); y Saxífraga en montañas (Thaldraszus)."
+      },
+      {
+        "question": "¿Para qué sirve la habilidad Sobrecargar hierba elemental?",
+        "answer": "Genera un efecto extra sobre el nodo que te otorga más hierbas o esencias reanimadoras (Orden, Escarcha, Fuego, Tierra o Viento)."
+      },
+      {
+        "question": "¿Qué planta especial se añadió en los parches finales de DF?",
+        "answer": "Corderilla (en Caverna Zaralek), muy útil para el tramo 75–100 y recetas avanzadas de Alquimia."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Orillas del Despertar</div>Recolecta <strong>Lumbreflor</strong> (en todas las zonas) y <strong>Amapola burbuja</strong> junto a ríos y lagos hasta desbloquear especializaciones a nivel 25."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 25 – 50: Llanuras de Ohn'ahra y Tierras Azures</div>Recoge <strong>Pino retorcido</strong> en los bosques y empieza a sobrecargar hierbas elementales (<b>Viento</b>, <b>Escarcha</b>, <b>Titánica</b>)."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 50 – 75: Thaldraszus</div>Farmea <strong>Saxífraga</strong> en las montañas y acantilados mientras recoges tesoros de conocimiento por las Islas Dragón."
+      },
+      {
+        "min": 75,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 100: Dragon Isles</div>Recolecta <strong>Flor de burbuja y Amapola de corteza</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 75 – 100: Caverna Zaralek y Sueño Esmeralda</div>Cierra hasta 100 aprovechando nodos elementales sobrecargados y plantas avanzadas como <strong>Corderilla</strong>."
       }
     ]
   },

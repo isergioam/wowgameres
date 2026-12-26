@@ -1251,7 +1251,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Peletería (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía de nivelación de Peletería de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha el bonus de primera fabricación en refuerzos y equipo de profesión, y completa del 50 al 100 con pedidos épicos que utilicen Chispa de ingenio.",
+    "seoTitle": "Guía Peletería Dragonflight (1-100): Cuero | WOWGamerES",
+    "seoDescription": "Sube Peletería de Dragonflight del 1 al 100: Cuero resistente, Escama de draco de tormenta, Pellejo imbuido, equipo de profesión y Valdrakken.",
+    "trainer": {
+      "name": "Instructores de Peletería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Aprovecha el Bonus de primera fabricación en cada patrón nuevo y utiliza Pedidos personales desde alters para cerrar del 50 al 100."
+    },
+    "tips": [
+      "Fabrica al menos una unidad de cada pieza de armadura, refuerzo y accesorio nuevo para aprovechar el Bonus de primera fabricación.",
+      "Peletería de DF fabrica accesorios de profesión de cuero para casi todas las profesiones de la expansión: muy útil para equipar a tus alters.",
+      "El tramo 50–100 se completa mucho más barato enviándote Pedidos de fabricación personales con Chispas de ingenio.",
+      "Empareja Peletería con Desuello para abastecerte de Cuero resistente, Pellejo denso y Escama de draco de tormenta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo subir de 50 a 100 en Peletería de Dragonflight?",
+        "answer": "Completando Pedidos de fabricación (públicos o personales desde alters) con Chispas de ingenio y desbloqueando recetas de especialización que permanezcan en naranja."
+      },
+      {
+        "question": "¿Qué equipo de profesión fabrica Peletería de DF?",
+        "answer": "Delantales, mochilas, sombreros y accesorios de profesión para Desuello, Herboristería, Minería, Alquimia, Herrería y Joyería."
+      },
+      {
+        "question": "¿Dónde se consigue Escama de draco de tormenta?",
+        "answer": "Desollando dragonantes y reptiles en Tierras Azures, Thaldraszus y Caverna Zaralek, o directamente en subasta."
+      },
+      {
+        "question": "¿Sirve el Bono de primera fabricación para conseguir conocimiento?",
+        "answer": "Sí, cada receta nueva que fabricas por primera vez otorga +1 punto de conocimiento además de puntos de habilidad."
+      }
+    ],
     "steps": [
       {
         "min": 1,

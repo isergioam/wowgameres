@@ -905,7 +905,38 @@
     "expansionName": "Dragonflight",
     "professionName": "Sastrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Sastrería (1-100) en Dragonflight de World of Warcraft.",
+    "description": "Guía completa para subir Sastrería de las Islas Dragón (Dragonflight) del 1 al 100 en Valdrakken. Aprovecha Madejas de tela salvaje, el bonus de primera fabricación y los pedidos con Chispa de ingenio, destacando las Bolsas de tela salvaje/crono (32–34 casillas) y la Bolsa de componentes de 36 casillas.",
+    "seoTitle": "Guía Sastrería Dragonflight (1-100): Bolsas | WOWGamerES",
+    "seoDescription": "Sube Sastrería de Dragonflight del 1 al 100: Tela salvaje, tela crono y celeste, Bolsas de 32-34 casillas, Bolsa de componentes y Valdrakken.",
+    "trainer": {
+      "name": "Instructores de Sastrería de las Islas Dragón",
+      "location": "Valdrakken (Mercado de los Artesanos) · Campamento Dragontina",
+      "notes": "Compra Bobina de hilo salvaje al vendedor junto al instructor y elige especialización a nivel 25 para desbloquear tela crono o tela celeste."
+    },
+    "tips": [
+      "Fabrica al menos una unidad de cada pieza de armadura, bordado y accesorio de profesión para aprovechar el Bonus de primera fabricación.",
+      "Con Sastrería de DF puedes fabricar la Bolsa de componentes simplemente prodigiosa (36 casillas) y la Bolsa de tela crono (34 casillas), ideales para tus alters.",
+      "Utiliza Pedidos de fabricación personales con Chispas de ingenio desde alters para cerrar del 50 al 100.",
+      "Compra todas las Bobinas de hilo salvaje únicamente al vendedor de suministros de Sastrería en Valdrakken."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué bolsas destacadas fabrica Sastrería de Dragonflight?",
+        "answer": "La Bolsa de tela salvaje (32 casillas), la Bolsa de tela crono (34 casillas) y la Bolsa de componentes simplemente prodigiosa (36 casillas para materiales)."
+      },
+      {
+        "question": "¿Cómo se desbloquean la tela crono y la tela celeste?",
+        "answer": "Eligiendo la especialización de tejido correspondiente (Tejido de los vuelos) a partir de nivel 25 de Sastrería de DF."
+      },
+      {
+        "question": "¿Dónde compro Bobina de hilo salvaje?",
+        "answer": "Al vendedor de suministros situado junto al instructor de Sastrería en el Mercado de los Artesanos de Valdrakken."
+      },
+      {
+        "question": "¿Cómo subir de 50 a 100 en Sastrería de DF?",
+        "answer": "Mediante Pedidos de fabricación personales o públicos de equipo épico con Chispa de ingenio y desbloqueando nuevas recetas con puntos de conocimiento."
+      }
+    ],
     "steps": [
       {
         "min": 1,
