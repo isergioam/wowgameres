@@ -300,8 +300,40 @@
     "expansionName": "Midnight",
     "professionName": "Cocina",
     "maxLevel": 100,
+    "seoTitle": "Guía Cocina WoW Midnight 1-100 | Ruta Barata y Festines",
+    "seoDescription": "Sube Cocina 1-100 en WoW Midnight casi gratis: instructora Sylann en Lunargenta, método de Comida abundante con materiales de vendedor y los mejores festines.",
     "description": "Guía completa de Cocina de Midnight (1-100). Instructora Sylann en la taberna de Lunargenta, ruta ultra-económica 1-100 usando únicamente materiales de vendedor, y catálogo de los mejores festines y comidas de estadísticas.",
     "note": "Instructora: Sylann en la taberna de Ciudad de Lunargenta (/way #2393 56.3 69.9). Los ingredientes básicos (Trozote de mantequilla, Bolsa de especias, Proteína vegetal, Esencia de manáfago) se compran directamente a los vendedores de la taberna.",
+    "trainer": {
+      "name": "Sylann",
+      "location": "Taberna de Ciudad de Lunargenta",
+      "coords": "/way #2393 56.3 69.9",
+      "notes": "Los ingredientes básicos (Trozote de mantequilla, Bolsa de especias, Esencia de manáfago) se compran directamente a los vendedores de la taberna."
+    },
+    "tips": [
+      "NO compres Trozote de mantequilla ni Bolsa de especias en la casa de subastas: están mucho más baratos en los vendedores de la taberna junto a Sylann.",
+      "Al nivel 35 desbloqueas Comida abundante: alterna entre cocinar Galletas especiadas y usar Comida abundante sobre ellas para llegar a 100 casi gratis.",
+      "Solo necesitarás acudir a subasta (o farmear) para conseguir la Proteína vegetal del tramo 25–35.",
+      "Compara los 4 festines de banda antes de raid: elige estadística principal (+50) o secundaria máxima (+65) según tu especialización."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está la instructora de Cocina en WoW Midnight?",
+        "answer": "La instructora Sylann está en la taberna de Ciudad de Lunargenta, en las coordenadas /way #2393 56.3 69.9."
+      },
+      {
+        "question": "¿Cuál es la forma más barata de subir Cocina del 35 al 100 en Midnight?",
+        "answer": "Usando el hechizo Comida abundante sobre tus propias Galletas especiadas (comprando Trozote de mantequilla y Bolsa de especias al vendedor de la taberna). Aunque se pone verde en los últimos 25 puntos, sigue siendo el método más económico."
+      },
+      {
+        "question": "¿Qué festines dan estadística principal en Midnight?",
+        "answer": "Celebración de Harandar y Desfile de Lunargenta otorgan +50 de estadística principal y +98 de aguante."
+      },
+      {
+        "question": "¿Qué festines dan estadística secundaria en Midnight?",
+        "answer": "Festín floreciente y Medley Quel'dorei otorgan +65 de tu estadística secundaria máxima y +98 de aguante."
+      }
+    ],
     "steps": [
       {
         "min": 1,

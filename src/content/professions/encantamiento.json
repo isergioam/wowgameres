@@ -1089,8 +1089,40 @@
     "expansionName": "Midnight",
     "professionName": "Encantamiento",
     "maxLevel": 100,
+    "seoTitle": "Guía Encantamiento WoW Midnight 1-100 | Materiales y Glamures",
+    "seoDescription": "Guía de Encantamiento 1-100 en WoW Midnight: instructor Dolothos en Lunargenta, macro de desencantado, +24 Conocimiento con Glamures alegres y ruta hasta 100.",
     "description": "Guía completa de nivelación de Encantamiento de Midnight (1-100). Instructor Dolothos en Lunargenta, macro de desencantado, recetas de Glamures alegres (+24 Conocimiento) y encantamientos de equipo.",
     "note": "Instructor: Dolothos en Ciudad de Lunargenta (/way #2393 48.0 53.9). Vendedora Lyna al lado vende Vitualla de encantamiento y Varas de cobre refulgente. Instructora de Glamures alegres: Jennara Sunglow en la torre trasera (/way #2393 39.4 51.0). Razas con bonus: Elfos de sangre (+5), Kul Tiranos (+2).",
+    "trainer": {
+      "name": "Dolothos",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 48.0 53.9",
+      "notes": "La vendedora Lyna (al lado) vende Vitualla de encantamiento y Varas de cobre refulgente. Jennara Sunglow (/way #2393 39.4 51.0) enseña los Glamures alegres. Bonus raciales: Elfos de sangre (+5), Kul Tiranos (+2)."
+    },
+    "tips": [
+      "Desencanta las 30 Varas de cobre refulgente con runas creadas al principio usando la macro '/cast Desencantar /use Vara de cobre refulgente' para recuperar cerca de la mitad del Polvo cantoeterno.",
+      "No te pierdas a Jennara Sunglow en la torre trasera (/way #2393 39.4 51.0): fabricar los 24 Glamures alegres otorga +24 Puntos de Conocimiento.",
+      "Si quieres subir directo del 62 al 100, Encantar arma: Égida del alma-mundo se mantiene naranja todo el camino.",
+      "Empareja Encantamiento con Sastrería para desencantar tus propias piezas de tela y ahorrar gran parte del Polvo cantoeterno y Fragmentos radiantes."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Encantamiento en WoW Midnight?",
+        "answer": "Dolothos se encuentra en Ciudad de Lunargenta (/way #2393 48.0 53.9), junto a la vendedora Lyna que suministra Vitualla de encantamiento y Varas de cobre refulgente."
+      },
+      {
+        "question": "¿Dónde se aprenden los Glamures alegres en Midnight?",
+        "answer": "Con Jennara Sunglow en la torre situada detrás del instructor de Encantamiento (/way #2393 39.4 51.0). Fabricar los 24 Glamures alegres otorga +24 Puntos de Conocimiento."
+      },
+      {
+        "question": "¿Qué razas tienen bonus de Encantamiento en Midnight?",
+        "answer": "Los Elfos de sangre reciben +5 puntos y los Kul Tiranos +2 puntos de bonificación."
+      },
+      {
+        "question": "¿Qué receta se mantiene naranja hasta nivel 100 en Encantamiento?",
+        "answer": "Encantar arma: Égida del alma-mundo permanece naranja desde el tramo avanzado hasta alcanzar el nivel 100."
+      }
+    ],
     "steps": [
       {
         "min": 1,

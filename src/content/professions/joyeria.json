@@ -624,8 +624,40 @@
     "expansionName": "Midnight",
     "professionName": "Joyería",
     "maxLevel": 100,
+    "seoTitle": "Guía Joyería WoW Midnight 1-100 | Materiales y Prospección",
+    "seoDescription": "Guía de Joyería 1-100 en WoW Midnight: instructor Amin en Lunargenta, prospección de menas, primeras fabricaciones, Cáliz de monologuista y diamantes a 100.",
     "description": "Guía completa de nivelación de Joyería de Midnight (1-100). Instructor Amin en Lunargenta, prospección de menas, tallado de gemas, Lente sin'dorei, Cáliz de monologuista y joyería de alta calidad.",
     "note": "Instructor: Amin en Ciudad de Lunargenta (/way #2393 48.0 54.9). El vendedor de suministros al lado vende el Juego de herramientas de joyero.",
+    "trainer": {
+      "name": "Amin",
+      "location": "Ciudad de Lunargenta",
+      "coords": "/way #2393 48.0 54.9",
+      "notes": "El vendedor de suministros al lado de Amin vende el Juego de herramientas de joyero."
+    },
+    "tips": [
+      "Compra el Juego de herramientas de joyero directamente al vendedor de suministros situado junto a Amin antes de empezar.",
+      "En el tramo 50–65 desactiva el filtro de primera fabricación y aprovecha los 40x Cáliz de monologuista: solo piden Vidrio cristalino y resultan muy baratos.",
+      "Tallar Diamantes de Canción Eterna otorga 2 puntos de profesión por pieza (naranja hasta nivel 80 y amarillo hasta nivel 90).",
+      "Combina Joyería con Minería para prospectar tus propias menas y ahorrar oro en gemas y Polvo de gemas reluciente."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Joyería en WoW Midnight?",
+        "answer": "El instructor Amin se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 48.0 54.9, junto al vendedor de suministros."
+      },
+      {
+        "question": "¿Cuál es la receta más barata para subir Joyería del 50 al 65?",
+        "answer": "Cáliz de monologuista (~40 unidades): solo requiere 80 de Vidrio cristalino en total y sube hasta nivel 65 antes de volverse gris."
+      },
+      {
+        "question": "¿Cómo subir Joyería del 65 al 100 en Midnight?",
+        "answer": "Combinando reactivos opcionales (Iris de enfoque prismático, Canana de gemas estabilizadora), tallado de Diamantes de Canción Eterna (2 puntos cada uno), equipo de profesión raro/épico y Pedidos de anillos o collares épicos."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Joyería en Midnight?",
+        "answer": "Minería es la pareja ideal para extraer menas económicas y prospectarlas sin depender de los precios de subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,

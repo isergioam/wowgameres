@@ -855,8 +855,39 @@
     "expansionName": "Midnight",
     "professionName": "Ingeniería",
     "maxLevel": 100,
+    "seoTitle": "Guía Ingeniería WoW Midnight 1-100 | Materiales y Reciclaje",
+    "seoDescription": "Sube Ingeniería 1-100 en WoW Midnight: instructor Danwe en Lunargenta, especialización Reciclaje obligatoria, armaduras Quel'dorei y decoración de casa a 100.",
     "description": "Guía completa de nivelación de Ingeniería de Midnight (1-100). Instructor Danwe en Lunargenta, sistema de descubrimiento por Reciclaje, armaduras Quel'dorei y objetos de Decoración de Casa.",
     "note": "Instructor: Danwe en Ciudad de Lunargenta. El vendedor de suministros al lado vende Estructura de alambres maleable (21x), Montón de chatarra (35x), Llave arcoluz y Microajustador giromático.",
+    "trainer": {
+      "name": "Danwe",
+      "location": "Ciudad de Lunargenta",
+      "notes": "El vendedor de suministros al lado vende Estructura de alambres maleable, Montón de chatarra, Llave arcoluz y Microajustador giromático."
+    },
+    "tips": [
+      "Al llegar a nivel 25 elige obligatoriamente Reciclaje e invierte 10 puntos en ella: es necesario para descubrir las recetas Quel'dorei.",
+      "Compra Estructura de alambres maleable, Montón de chatarra, Llave arcoluz y Microajustador giromático directamente al vendedor junto a Danwe.",
+      "Las piezas de armadura Quel'dorei descubiertas son la vía más barata para subir de nivel 45 a 80.",
+      "Del 80 al 100 puedes elegir entre recetas de Decoración de Casa descubiertas mediante Reciclaje, herramientas de profesión raras o Pedidos Públicos/Patronos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está el instructor de Ingeniería en WoW Midnight?",
+        "answer": "El instructor Danwe se encuentra en Ciudad de Lunargenta, junto al vendedor de suministros básicos de ingeniería."
+      },
+      {
+        "question": "¿Qué especialización conviene elegir primero en Ingeniería de Midnight?",
+        "answer": "Elige Reciclaje a nivel 25 e invierte 10 puntos en ella para poder descubrir las recetas de armadura Quel'dorei, que son la forma más económica de subir del 45 al 80."
+      },
+      {
+        "question": "¿Cómo se sube Ingeniería de nivel 80 a 100?",
+        "answer": "Mediante las 7 recetas de Decoración de Casa descubiertas con Reciclaje (como Lámpara de Telogrus pequeña o Proyector de vacío Ren'dorei), herramientas de profesión raras o Pedidos Públicos/Patronos."
+      },
+      {
+        "question": "¿Qué materiales de ingeniería se compran en vendedor?",
+        "answer": "Estructura de alambres maleable, Montón de chatarra, Llave arcoluz y Microajustador giromático están disponibles en el vendedor de suministros junto a Danwe."
+      }
+    ],
     "steps": [
       {
         "min": 1,

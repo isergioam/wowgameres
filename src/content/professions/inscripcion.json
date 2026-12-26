@@ -620,8 +620,39 @@
     "expansionName": "Midnight",
     "professionName": "Inscripción",
     "maxLevel": 100,
+    "seoTitle": "Guía Inscripción WoW Midnight 1-100 | Materiales y Tratados",
+    "seoDescription": "Sube Inscripción 1-100 en WoW Midnight: instructora Zantasia en Lunargenta, molienda de plantas, tintas Munsell/Sienna, Manos calmas y Tratados hasta 100.",
     "description": "Guía completa de nivelación de Inscripción de Midnight (1-100). Ubicación de la instructora Zantasia en Lunargenta, moliendas, elaboración de tintas, recomendación de especialización (Manos calmas) y descubrimiento de Tratados.",
     "note": "Instructora: Zantasia en Ciudad de Lunargenta. Vendedora de suministros al lado vende Cantagua thalassiana y Vitela de lexicólogo.",
+    "trainer": {
+      "name": "Zantasia",
+      "location": "Ciudad de Lunargenta",
+      "notes": "La vendedora de suministros al lado vende Cantagua thalassiana y Vitela de lexicólogo."
+    },
+    "tips": [
+      "Al llegar a nivel 25 elige la especialización Manos calmas para desbloquear la receta del Tratado thalassiano de inscripción.",
+      "Guarda los Tratados iniciales hasta tener 10 puntos en Manos calmas para obtener el doble de conocimiento.",
+      "Los Tratados son Ligados a la Tropa: puedes guardarlos o enviarlos a tus personajes secundarios para aprovecharlos todos.",
+      "Compra siempre Cantagua thalassiana y Vitela de lexicólogo en la vendedora de suministros junto a Zantasia."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde está la instructora de Inscripción en WoW Midnight?",
+        "answer": "La instructora Zantasia se encuentra en Ciudad de Lunargenta, junto a la vendedora de Cantagua thalassiana y Vitela de lexicólogo."
+      },
+      {
+        "question": "¿Qué especialización es mejor para subir Inscripción en Midnight?",
+        "answer": "Manos calmas (a nivel 25) es la opción recomendada porque desbloquea el Tratado thalassiano de inscripción y permite descubrir los Tratados del resto de profesiones."
+      },
+      {
+        "question": "¿Cómo se sube Inscripción del 50 al 100?",
+        "answer": "Fabricando ~70 Tratados thalassianos para descubrir los Tratados de las otras 10 profesiones (cada descubrimiento da bonus de primera fabricación), o rematando del 90 al 100 con Pedidos de bastones y linternas épicas Aln'hara."
+      },
+      {
+        "question": "¿Los Tratados fabricados se pueden pasar a otros personajes?",
+        "answer": "Sí, los Tratados son Ligados a la Tropa, así que puedes enviarlos a tus alters."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -694,7 +725,7 @@
           "Tinta Sienna": 70,
           "Mota de magia salvaje": 70
         },
-        "description": "<strong>Inscripción 50 – 100: Descubrimiento de Tratados para otras profesiones</strong><br>A medida que fabricas el <em>Tratado thalassiano de inscripción</em>, descubrirás progresivamente los Tratados de las otras 10 profesiones.<br>Cada nuevo Tratado descubierto te otorgará bonus de primera fabricación. Elabora un total de ~70 Tratados (puedes guardarlos o enviarlos a tus personajes secundarios ya que son Ligados a la Tropas).<br>Ruta alternativa para los últimos puntos (90-100): Completa Pedidos de Fabricación de bastones/linternas épicas (Bordón Aln'hara, Pica Aln'hara, Linterna Aln'hara) que otorgan 3 puntos cada uno."
+        "description": "<strong>Inscripción 50 – 100: Descubrimiento de Tratados para otras profesiones</strong><br>A medida que fabricas el <em>Tratado thalassiano de inscripción</em>, descubrirás progresivamente los Tratados de las otras 10 profesiones.<br>Cada nuevo Tratado descubierto te otorgará bonus de primera fabricación. Elabora un total de ~70 Tratados (puedes guardarlos o enviarlos a tus personajes secundarios ya que son Ligados a la Tropa).<br>Ruta alternativa para los últimos puntos (90-100): Completa Pedidos de Fabricación de bastones/linternas épicas (Bordón Aln'hara, Pica Aln'hara, Linterna Aln'hara) que otorgan 3 puntos cada uno."
       }
     ]
   }
