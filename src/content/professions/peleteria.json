@@ -1150,7 +1150,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Peletería (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Peletería de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Convierte Cuero desolado y Pellejo calloso en sus versiones pesadas para completar los últimos tramos con equipo escamalóbrega gastando menos oro.",
+    "seoTitle": "Guía Peletería Shadowlands (1-100): Cuero | WOWGamerES",
+    "seoDescription": "Sube Peletería de Shadowlands del 1 al 100: Cuero desolado, Pellejo calloso, Marca del artesano, equipo escamalóbrega e instructores en Oribos.",
+    "trainer": {
+      "name": "Instructores de Peletería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Compra Sal de curtido e Hilo de lobreguez únicamente al vendedor de suministros de peletería junto al instructor en Oribos."
+    },
+    "tips": [
+      "No vendas el Cuero desolado pesado (70–85) ni el Pellejo calloso pesado (85–89): se reutilizan directamente en el paso final 89–100.",
+      "Compra la Sal de curtido y el Hilo de lobreguez siempre al vendedor de suministros junto al instructor en Oribos.",
+      "Empareja Peletería con Desuello en Bastión y Maldraxxus para conseguir Cuero desolado, Pellejo calloso y Hueso pálido sin depender de la subasta.",
+      "Con Peletería de SL también puedes fabricar Tambores de ferocidad (Celeridad de grupo tipo Heroísmo)."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Peletería de Shadowlands?",
+        "answer": "En el Salón de las Formas de Oribos, junto al vendedor de sal, tintes e hilo de lobreguez."
+      },
+      {
+        "question": "¿Debo conservar el Pellejo calloso pesado?",
+        "answer": "Sí, necesitas 4 unidades junto con 24 Cueros desolados pesados y 28 Huesos pálidos para rematar el tramo 89–100."
+      },
+      {
+        "question": "¿Qué utilidad práctica mantiene Peletería de SL?",
+        "answer": "Además de transfiguraciones de cuero y malla (incluyendo piezas base legendarias), permite fabricar Tambores de ferocidad y armaduras de montura."
+      },
+      {
+        "question": "¿Cómo ahorrar oro con el Cuero desolado?",
+        "answer": "Empareja con Desuello en Maldraxxus y Bastión o revisa el precio del cuero en bruto frente al cuero pesado en subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,

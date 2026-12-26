@@ -1051,7 +1051,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Encantamiento",
     "maxLevel": 115,
-    "description": "Guía de nivelación de Encantamiento (1-115) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Encantamiento de las Tierras Sombrías (Shadowlands) del 1 al 115 en Oribos. Incluye todos los encantamientos de Polvo de alma, Fragmento sagrado y Cristal eterno, además del útil encantamiento de guantes Recolección de las Tierras Sombrías.",
+    "seoTitle": "Guía Encantamiento Shadowlands (1-115) | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento Shadowlands (1-115): Polvo de alma, Fragmento sagrado, Cristal eterno, encantamiento de recolección e instructores en Oribos.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Todas las fórmulas base hasta 115 se aprenden en el Salón de las Formas de Oribos; las recetas de reputación adicionales se compran a los intendentes de cada curia."
+    },
+    "tips": [
+      "Aplica todos los encantamientos sobre Vitela de encantamiento (comprada al vendedor de Oribos) para ponerlos en subasta o usarlos en tus personajes secundarios.",
+      "Limpiar bandas antiguas de Shadowlands (Castillo de Nathria, Sagrario de Dominación y Sepulcro de los Primeros) te regala decenas de Cristales eternos al desencantar el botín épico.",
+      "El encantamiento «Encantar guantes: Recolección de las Tierras Sombrías» (paso 1–10) sigue teniendo mucha demanda entre quienes farmean hierbas, menas y pieles en SL.",
+      "Si tienes Sastrería de SL en un alter, desencantar las piezas de encaje sombrío recupera Polvo de alma y Fragmento sagrado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué el nivel máximo de Encantamiento en Shadowlands es 115?",
+        "answer": "Blizzard fijó el tope de Encantamiento de las Tierras Sombrías en 115 puntos (en lugar de 100 como otras artesanías) para acomodar los encantamientos de estadísticas eternos finales."
+      },
+      {
+        "question": "¿Dónde conseguir Cristal eterno y Fragmento sagrado baratos?",
+        "answer": "Desencantando botín épico (Cristal eterno) y azul (Fragmento sagrado) de mazmorras y bandas antiguas de Shadowlands en solitario."
+      },
+      {
+        "question": "¿Qué hace «Recolección de las Tierras Sombrías»?",
+        "answer": "Acelera a la vez Minería, Herboristería y Desuello en todas las zonas de Shadowlands con un solo encantamiento de guantes."
+      },
+      {
+        "question": "¿Dónde se compran las fórmulas adicionales de encantamiento?",
+        "answer": "En los intendentes de reputación de las cuatro curias (Ascendidos, Ejército Inmortal, Cacería Salvaje y Corte de los Cosechadores)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

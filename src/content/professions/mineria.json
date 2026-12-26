@@ -571,14 +571,63 @@
     "expansionName": "Shadowlands",
     "professionName": "Minería",
     "maxLevel": 175,
-    "description": "Guía de minería en las Tierras Sombrías.",
+    "description": "Rutas completas de Minería en las Tierras Sombrías (Shadowlands) del 1 al 175 con mapa de recolección. Descubre dónde aparece cada mena exclusiva (Solenio, Oxxeína, Faedro y Sinvyr), Laestrita, Eletio y Mena progenitora en Zereth Mortis.",
+    "seoTitle": "Guía Minería Shadowlands (1-175): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Minería Shadowlands (1-175) con mapa: Laestrita, Solenio, Oxxeína, Faedro, Sinvyr, Eletio y Mena progenitora en las Tierras Sombrías.",
+    "trainer": {
+      "name": "Instructores de Minería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Aprende Minería de las Tierras Sombrías en Oribos y encanta tus guantes con «Recolección de las Tierras Sombrías» para picar mucho más rápido."
+    },
+    "tips": [
+      "Cada zona de curia tiene su mena exclusiva: Solenio (Bastión), Oxxeína (Maldraxxus), Faedro (Ardenweald) y Sinvyr (Revendreth), además de Laestrita en todas.",
+      "Aplica el encantamiento de guantes «Recolección de las Tierras Sombrías» para acelerar muchísimo la extracción de cada veta.",
+      "Guarda la Piedra porosa que obtienes al picar menas: se usa en los primeros pasos de Ingeniería de SL.",
+      "Para encontrar Mena de eletio y Mena progenitora, dirígete a Las Fauces, Korthia y Zereth Mortis."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se encuentra cada mena exclusiva en Shadowlands?",
+        "answer": "Laestrita en las 4 zonas; Solenio en Bastión; Oxxeína en Maldraxxus; Faedro en Ardenweald; Sinvyr en Revendreth; Eletio en zonas avanzadas; y Mena progenitora solo en Zereth Mortis."
+      },
+      {
+        "question": "¿Dónde se farmea Mena de eletio?",
+        "answer": "Aunque puede aparecer raramente en las curias, las mejores rutas están en Las Fauces, Korthia y Zereth Mortis."
+      },
+      {
+        "question": "¿Hace falta fundir menas en Shadowlands?",
+        "answer": "No. Todas las profesiones de SL trabajan directamente con menas en bruto (y los Lingotes de terror sombrío se fabrican en Herrería)."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Minería en SL?",
+        "answer": "Herrería, Ingeniería o Joyería (prospectando menas en bruto)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/sl_mining.png",
+        "description": "<div class=\"step-title\">Minería 1 – 50: Bastión</div>Mina <strong>Mena de laestrita</strong> (presente en las 4 zonas principales) y <strong>Mena de solenio</strong> (exclusiva de <b>Bastión</b>)."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 100: Maldraxxus y Ardenweald</div>Recolecta <strong>Mena de oxxeína</strong> en <b>Maldraxxus</b> y <strong>Mena de faedro</strong> en <b>Ardenweald</b> junto a filones de Laestrita."
+      },
+      {
+        "min": 100,
+        "max": 145,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 100 – 145: Revendreth</div>Recorre las laderas y acantilados de <b>Revendreth</b> para minar <strong>Mena de sinvyr</strong>."
+      },
+      {
+        "min": 145,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 175: Shadowlands</div>Bastión y Ardenweald son las mejores zonas.",
-        "routeImage": "/images/routes/sl_mining.png"
+        "description": "<div class=\"step-title\">Minería 145 – 175: Las Fauces, Korthia y Zereth Mortis</div>Busca <strong>Mena de eletio</strong> (rara) y <strong>Mena progenitora</strong> en <b>Zereth Mortis</b> hasta llegar a 175."
       }
     ]
   },

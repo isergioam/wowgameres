@@ -691,7 +691,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Inscripción (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Utiliza molienda masiva para producir Tinta luminosa, Tinta umbría y Tinta tranquila, y avanza con Misivas y Naipes de la Luna Negra de Muerte.",
+    "seoTitle": "Guía Inscripción Shadowlands (1-100): Misivas | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Shadowlands del 1 al 100: molienda masiva, Tinta luminosa, umbría y tranquila, Misivas y Naipe de la Luna Negra de Muerte.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Compra pergaminos y agua directamente al vendedor de suministros de inscripción en el Salón de las Formas de Oribos."
+    },
+    "tips": [
+      "Compara qué hierba de SL está más barata antes de moler: Gloria creciente y Raizmédula rinden más Pigmento luminoso, mientras que Antorcha de vigilia y Flor de viuda dan más Pigmento umbrío.",
+      "La Belladona es la principal fuente de Pigmento tranquilo para fabricar la Tinta tranquila de los tramos 60–100.",
+      "Compra siempre los pergaminos y el agua destilada al vendedor junto al instructor en Oribos.",
+      "Utiliza la receta de Molienda masiva (20 hierbas de golpe) para ahorrar cientos de clics."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué hierba da más Pigmento luminoso y cuál más umbrío?",
+        "answer": "Gloria creciente y Raizmédula se inclinan hacia Pigmento luminoso; Antorcha de vigilia y Flor de viuda hacia Pigmento umbrío; Estrella mortal da ambos y Belladona produce Pigmento tranquilo."
+      },
+      {
+        "question": "¿Para qué servían las Misivas en Shadowlands?",
+        "answer": "Permitían elegir las dos estadísticas secundarias exactas al fabricar objetos legendarios y piezas de equipo de Shadowlands."
+      },
+      {
+        "question": "¿Dónde consigo Tinta tranquila para el tramo 60–100?",
+        "answer": "Moliendo Belladona (hierba rara de SL) o comprando directamente Pigmento tranquilo / Tinta tranquila en subasta."
+      },
+      {
+        "question": "¿Se pueden hacer Contratos y Runas Vantus en SL?",
+        "answer": "Sí, los contratos de curia y Runas Vantus de Shadowlands se aprenden con los intendentes de facción y en las bandas de SL."
+      }
+    ],
     "steps": [
       {
         "min": 1,

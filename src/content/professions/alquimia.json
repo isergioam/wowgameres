@@ -986,7 +986,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Alquimia",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Alquimia (1-175) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de las Tierras Sombrías (Shadowlands) del 1 al 175 en Oribos. Aprovecha la molienda de hierbas de cada curia (Estrella mortal, Gloria creciente, Raizmédula, Antorcha de vigilia y Flor de viuda) y las Marcas del artesano I y II para ahorrar Belladona.",
+    "seoTitle": "Guía Alquimia Shadowlands (1-175): Frascos | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Shadowlands del 1 al 175: Estrella mortal, Gloria creciente, Raizmédula, Antorcha de vigilia, Flor de viuda y Marca del artesano.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Todos los instructores y vendedores de viales con runas grabadas y Extracto de muerte destilada están en el Salón de las Formas de Oribos."
+    },
+    "tips": [
+      "Compra los Viales con runas grabadas y el Extracto de muerte destilada directamente al vendedor junto al instructor en Oribos.",
+      "Esta ruta utiliza Marca del artesano I y II entre 125 y 175 para evitar gastar la costosa Belladona en el tramo final.",
+      "Si quieres fabricar Marcas del artesano avanzadas en Shadowlands, desbloquea sus recetas mediante Ve’nari (Las Fauces), Korthia y Los Iluminados (Zereth Mortis).",
+      "Combina Alquimia con Herboristería para recoger Estrella mortal y las hierbas de cada zona sin pagar sobreprecios en subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Alquimia de Shadowlands?",
+        "answer": "En el Salón de las Formas de Oribos, donde también tienes al vendedor de suministros de alquimia con viales y extractos."
+      },
+      {
+        "question": "¿Por qué se usan Marca del artesano I y II de 125 a 175?",
+        "answer": "Porque únicamente consumen Estrella mortal y reactivos de vendedor, resultando muchísimo más baratas que depender de Belladona o frascos."
+      },
+      {
+        "question": "¿Dónde conseguir las recetas de Marca del artesano avanzadas?",
+        "answer": "En las reputaciones de contenido final de Shadowlands: Ve’nari en Las Fauces, los Archivistas en Korthia y Los Iluminados en Zereth Mortis."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Alquimia en Shadowlands?",
+        "answer": "Herboristería de las Tierras Sombrías, ya que te proporciona todas las plantas que pide esta guía (Estrella mortal, Gloria creciente, Raizmédula, Antorcha de vigilia y Flor de viuda)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

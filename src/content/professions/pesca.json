@@ -518,13 +518,62 @@
     "expansionName": "Shadowlands",
     "professionName": "Pesca",
     "maxLevel": 100,
-    "description": "Pesca en los reinos del más allá.",
+    "description": "Guía completa para subir Pesca de las Tierras Sombrías (Shadowlands) del 1 al 100 en las cuatro zonas de curia, Korthia y Zereth Mortis. Utiliza los cebos específicos vendidos en Oribos para atrapar el pez exacto de cada mapa y conseguir la montura Aurelid extraño.",
+    "seoTitle": "Guía Pesca Shadowlands (1-100): Cebos | WOWGamerES",
+    "seoDescription": "Sube Pesca de Shadowlands del 1 al 100: cebos específicos de Oribos, peces de Bastión, Maldraxxus, Ardenweald, Revendreth y Zereth Mortis.",
+    "trainer": {
+      "name": "Instructores de Pesca de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "El vendedor junto al instructor de Pesca en Oribos vende cebos específicos para cada zona de las Tierras Sombrías (Suela perdida, Pica branquiaplata, Pez huesudo, Piraña iridiscente y Pez espina)."
+    },
+    "tips": [
+      "Compra siempre los cebos específicos junto al instructor en Oribos: aumentan muchísimo la probabilidad de pescar el pez concreto de cada curia.",
+      "El Suela perdida se pesca en cualquier agua de las Tierras Sombrías, pero cada zona tiene además su pez único (útil para Cocina de SL).",
+      "En Zereth Mortis (parche 9.2) puedes pescar en aguas abiertas o bancos para conseguir el Aurelid extraño (requiere el cebo especial/proto-pesca de la zona).",
+      "Combina Pesca con Cocina de Shadowlands para preparar platos de estadísticas y el Banquete de hedonismo glotón."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué pez corresponde a cada zona de Shadowlands?",
+        "answer": "Suela perdida en todas las zonas; Pica branquiaplata en Bastión; Pez huesudo picado en Maldraxxus; Piraña iridiscente en Ardenweald; y Pez espina en Revendreth."
+      },
+      {
+        "question": "¿Dónde se compran los cebos de pesca de Shadowlands?",
+        "answer": "En el vendedor de suministros de Pesca situado justo al lado del instructor en el Salón de las Formas de Oribos."
+      },
+      {
+        "question": "¿Hay alguna montura de pesca en Shadowlands?",
+        "answer": "Sí: el Aurelid extraño en Zereth Mortis, invocado al pescar en aguas de la zona y derrotar a Hirukon."
+      },
+      {
+        "question": "¿Necesito bancos de peces para subir de 1 a 100?",
+        "answer": "No. Puedes pescar en cualquier agua abierta de Bastión, Maldraxxus, Ardenweald, Revendreth o Zereth Mortis."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 1 – 25: Bastión</div>Pesca <b>Suela perdida</b> (en todas las zonas) y <b>Pica branquiaplata</b> en los estanques y ríos de <b>Bastión</b> usando el cebo específico de Oribos."
+      },
+      {
+        "min": 25,
+        "max": 55,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 25 – 55: Maldraxxus y Ardenweald</div>Captura <b>Pez huesudo picado</b> en las pozas de <b>Maldraxxus</b> y <b>Piraña iridiscente</b> en las aguas de <b>Ardenweald</b>."
+      },
+      {
+        "min": 55,
+        "max": 80,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 55 – 80: Revendreth</div>Pesca <b>Pez espina</b> en los canales y ríos de <b>Revendreth</b> aprovechando su cebo de Oribos."
+      },
+      {
+        "min": 80,
         "max": 100,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 100: Shadowlands</div>Pesca en Bastión o Ardenweald. Usa los cebos específicos de Oribos."
+        "description": "<div class=\"step-title\">Pesca 80 – 100: Korthia y Zereth Mortis</div>Remata hasta 100 pescando en <b>Zereth Mortis</b>, donde además puedes perseguir la montura <b>Aurelid extraño</b>."
       }
     ]
   },

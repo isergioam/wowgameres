@@ -566,14 +566,63 @@
     "expansionName": "Shadowlands",
     "professionName": "Desuello",
     "maxLevel": 175,
-    "description": "Desuello en Shadowlands.",
+    "description": "Rutas completas de Desuello en las Tierras Sombrías (Shadowlands) del 1 al 175. Aprende las mejores zonas para farmear Cuero desolado, Pellejo calloso, Hueso pálido y Piel protogénica en Bastión, Maldraxxus, Ardenweald, Revendreth y Zereth Mortis.",
+    "seoTitle": "Guía Desuello Shadowlands (1-175): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en Shadowlands (1-175): Cuero desolado, Pellejo calloso, Hueso pálido y Piel protogénica en Bastión, Maldraxxus y Zereth Mortis.",
+    "trainer": {
+      "name": "Instructores de Desuello de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Aprende Desuello de las Tierras Sombrías en Oribos y encanta tus guantes con «Recolección de las Tierras Sombrías» para desollar mucho más rápido."
+    },
+    "tips": [
+      "Aplica el encantamiento de guantes «Recolección de las Tierras Sombrías»: acelera Desuello, Herboristería y Minería a la vez en todas las zonas de SL.",
+      "El Pellejo calloso cae como material más raro junto al Cuero desolado; ambos se utilizan en Peletería y mantienen buena salida en subasta.",
+      "En Zereth Mortis podrás desollar bestias para conseguir Piel protogénica además de los materiales habituales.",
+      "Recuerda saquear por completo cada cadáver antes de desollar y llevar un Cuchillo de desollar en tu inventario."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se farmea Cuero desolado y Hueso pálido más rápido?",
+        "answer": "Bastión (leones y bestias etéreas) y Maldraxxus (alrededores del Teatro del Dolor) tienen la mayor densidad y reaparición."
+      },
+      {
+        "question": "¿Dónde se consigue Piel protogénica?",
+        "answer": "Exclusivamente en Zereth Mortis (parche 9.2), desollando las bestias nativas de la zona."
+      },
+      {
+        "question": "¿Existe un encantamiento para desollar más rápido en Shadowlands?",
+        "answer": "Sí: Encantar guantes: Recolección de las Tierras Sombrías acelera la canalización de Desuello, Minería y Herboristería."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Desuello de SL?",
+        "answer": "Peletería de las Tierras Sombrías, que consume grandes cantidades de Cuero desolado, Pellejo calloso y Hueso pálido."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 50: Bastión</div>Desuella bestias etéreas y leones en las llanuras iniciales de <b>Bastión</b> para obtener tus primeros <b>Cueros desolados</b> y <b>Huesos pálidos</b>."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 50 – 100: Maldraxxus</div>Caza bestias y tauralus alrededor del <b>Teatro del Dolor</b> para acumular <b>Cuero desolado</b>, <b>Pellejo calloso</b> y <b>Hueso pálido</b>."
+      },
+      {
+        "min": 100,
+        "max": 145,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 100 – 145: Ardenweald y Revendreth</div>Farmea manadas de ciervos, polillas y bestias de bosque para ampliar tu reserva de <b>Pellejo calloso</b> y <b>Cuero desolado pesado</b>."
+      },
+      {
+        "min": 145,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 175: Shadowlands</div>Desuella en Bastión y Maldraxxus.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 145 – 175: Korthia y Zereth Mortis</div>Remata hasta 175 desollando bestias de nivel final y recolectando <b>Piel protogénica</b> en <b>Zereth Mortis</b>."
       }
     ]
   },

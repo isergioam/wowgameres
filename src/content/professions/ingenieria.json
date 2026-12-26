@@ -983,7 +983,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Ingeniería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Ingeniería (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Ingeniería de las Tierras Sombrías (Shadowlands) del 1 al 100 con Mena de laestrita, Piedra porosa y piezas reutilizables. Además, desbloquea uno de los mejores juguetes de teletransporte del juego: el Generador de agujeros de gusano: Tierras Sombrías.",
+    "seoTitle": "Guía Ingeniería Shadowlands (1-100): Agujero | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Shadowlands (1-100): Mena de laestrita, tornillos, engranajes y cómo conseguir el Generador de agujeros de gusano a Oribos.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Compra Piedra porosa barata o pica menas con Minería; el Generador de agujeros de gusano: Tierras Sombrías se aprende directamente en Oribos."
+    },
+    "tips": [
+      "No vendas los Puñados de tornillos de laestrita, Abrasivo de pulido ni Ensamblajes de tornillo de los primeros pasos: todos se reutilizan en los pasos siguientes.",
+      "El Generador de agujeros de gusano: Tierras Sombrías te teletransporta cada 15 minutos a Oribos, las 4 curias, Las Fauces, Korthia y Zereth Mortis.",
+      "Oriblasa y Umbryl (76–100) se obtienen de Joyería de SL (Prospección de laestrita) o directamente en la casa de subastas.",
+      "Los ingenieros de Shadowlands además tienen acceso a una Casa de Subastas propia dentro de Oribos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue el Generador de agujeros de gusano: Tierras Sombrías?",
+        "answer": "Se aprende directamente del instructor de Ingeniería en el Salón de las Formas de Oribos y requiere muy poca habilidad para fabricarlo."
+      },
+      {
+        "question": "¿A qué zonas teletransporta el agujero de gusano de SL?",
+        "answer": "A Oribos, Bastión, Maldraxxus, Ardenweald, Revendreth, Las Fauces y, con sus mejoras, Korthia y Zereth Mortis."
+      },
+      {
+        "question": "¿Tienen acceso a subasta en Oribos los ingenieros?",
+        "answer": "Sí, al lado de los instructores en el Salón de las Formas de Oribos hay un subastador exclusivo para ingenieros."
+      },
+      {
+        "question": "¿De dónde saco la Piedra porosa del primer paso?",
+        "answer": "Cae al picar cualquier mena de Shadowlands con Minería o se compra muy barata en la casa de subastas."
+      }
+    ],
     "steps": [
       {
         "min": 1,

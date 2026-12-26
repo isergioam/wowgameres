@@ -1159,7 +1159,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Herrería (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía paso a paso de Herrería de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Aprende a combinar Mena de laestrita, las cuatro menas de curia (Solenio, Sinvyr, Faedro y Oxxeína) en Lingotes de terror sombrío, y Mena de eletio en el tramo final.",
+    "seoTitle": "Guía Herrería Shadowlands (1-100): Laestrita | WOWGamerES",
+    "seoDescription": "Sube Herrería de Shadowlands del 1 al 100: Mena de laestrita, Lingote de terror sombrío, Eletio, piezas de acero sombrío e instructores en Oribos.",
+    "trainer": {
+      "name": "Instructores de Herrería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Compra todo el Flujo luminoso directamente al vendedor de suministros de herrería junto al instructor en Oribos."
+    },
+    "tips": [
+      "Guarda todos los Lingotes de terror sombrío que fabriques en el tramo 50–60: se consumen por completo en las piezas de acero sombrío de 60–100.",
+      "Compra siempre el Flujo luminoso directamente al vendedor de suministros junto al instructor en Oribos.",
+      "La Mena de eletio (60–100) se farmea principalmente en Las Fauces, Korthia y Zereth Mortis (además de nodos raros en las curias).",
+      "Al alcanzar 100 puedes desbloquear y fabricar las piezas base de legendarios (Grabado de runas) para coleccionar transfiguraciones."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se obtienen Solenio, Sinvyr, Faedro y Oxxeína?",
+        "answer": "Solenio en Bastión, Oxxeína en Maldraxxus, Faedro en Ardenweald y Sinvyr en Revendreth. Todas se necesitan en igual cantidad para los Lingotes de terror sombrío."
+      },
+      {
+        "question": "¿Dónde farmear Mena de eletio?",
+        "answer": "Principalmente en Las Fauces, Korthia y Zereth Mortis, donde aparece con mucha más frecuencia que en las cuatro zonas de curia."
+      },
+      {
+        "question": "¿Sirven las piezas base de legendarios en Retail actual?",
+        "answer": "Los poderes legendarios de Shadowlands están desactivados fuera de contenido clásico, pero las armaduras siguen siendo muy buscadas como transfiguración."
+      },
+      {
+        "question": "¿Dónde compro Flujo luminoso?",
+        "answer": "Al vendedor de suministros de Herrería en el Salón de las Formas de Oribos (nunca lo compres inflado en subasta)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

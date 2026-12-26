@@ -824,7 +824,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Sastrería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Sastrería (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Sastrería de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Aprovecha las vendas de tela velada (1–65) y remata con equipo de encaje sombrío, además de fabricar las económicas Bolsas de tela velada (30 casillas) y Bolsas de encaje sombrío (32 casillas).",
+    "seoTitle": "Guía Sastrería Shadowlands (1-100): Bolsas | WOWGamerES",
+    "seoDescription": "Sube Sastrería de Shadowlands del 1 al 100: Tela velada, Seda lóbrega, vendas, encaje sombrío y Bolsas de tela velada de 30 y 32 casillas.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Compra Hilo de lobreguez directamente al vendedor de suministros de Sastrería en el Salón de las Formas de Oribos."
+    },
+    "tips": [
+      "La Bolsa de tela velada (30 casillas) y la Bolsa de encaje sombrío (32 casillas) siguen siendo de las opciones más baratas y útiles para equipar alters.",
+      "Compra todo el Hilo de lobreguez directamente al vendedor de suministros junto al instructor en Oribos.",
+      "Farmea Tela velada y Seda lóbrega en grupos de humanoides de Revendreth/Ardenweald o limpiando bandas antiguas de Shadowlands.",
+      "Si tienes Encantamiento, desencanta las piezas verdes de tela velada y encaje sombrío para recuperar Polvo de alma y Fragmentos sagrados."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué bolsas se pueden fabricar con Sastrería de Shadowlands?",
+        "answer": "La Bolsa de tela velada (30 casillas) y la Bolsa de encaje sombrío (32 casillas), dos de las más populares y económicas de Retail."
+      },
+      {
+        "question": "¿Dónde se farmea Tela velada y Seda lóbrega rápido?",
+        "answer": "En los campamentos de enemigos de Revendreth, Maldraxxus y Ardenweald, así como en mazmorras y bandas antiguas de Shadowlands."
+      },
+      {
+        "question": "¿Dónde compro el Hilo de lobreguez?",
+        "answer": "En el vendedor de suministros situado junto al instructor de Sastrería en el Salón de las Formas de Oribos."
+      },
+      {
+        "question": "¿Por qué la guía usa vendas de tela velada en los primeros pasos?",
+        "answer": "Porque apenas requieren tela y no gastan Hilo de lobreguez, ofreciendo los puntos más baratos hasta nivel 65."
+      }
+    ],
     "steps": [
       {
         "min": 1,

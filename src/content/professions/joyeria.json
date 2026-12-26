@@ -729,7 +729,38 @@
     "expansionName": "Shadowlands",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "description": "Guía de nivelación de Joyería (1-100) en Shadowlands de World of Warcraft.",
+    "description": "Guía completa para subir Joyería de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Prospecta Mena de laestrita y minerales de curia para obtener Umbryl y Oriblasa, reutiliza tus Dobletes y Cúmulos de joyas, y desbloquea anillos y collares avanzados.",
+    "seoTitle": "Guía Joyería Shadowlands (1-100): Prospección | WOWGamerES",
+    "seoDescription": "Guía de Joyería Shadowlands (1-100): Prospección en masa de laestrita, Umbryl, Oriblasa, Dobletes, Cúmulos de joyas e instructores en Oribos.",
+    "trainer": {
+      "name": "Instructores de Joyería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Aprende todas las prospecciones masivas y recetas base en el Salón de las Formas de Oribos."
+    },
+    "tips": [
+      "Conserva todos los Dobletes de joyas (35–40) y Cúmulos de joyas (50–74): se reutilizan directamente en los siguientes pasos de la guía.",
+      "Prospectar Mena de laestrita te da gemas básicas; las menas de curia (Solenio, Sinvyr, Faedro y Oxxeína) aportan las gemas de color específicas.",
+      "Compra los engastes y alambres directamente al vendedor junto al instructor de Joyería en Oribos.",
+      "Empareja Joyería con Minería para prospectar menas en bruto sin depender de los precios de subasta."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué mena prospectar para obtener Oriblasa y Umbryl?",
+        "answer": "Principalmente Mena de laestrita (prospección en masa) y las cuatro menas de curia (Solenio, Sinvyr, Faedro y Oxxeína)."
+      },
+      {
+        "question": "¿Se reutilizan los Dobletes y Cúmulos de joyas?",
+        "answer": "Sí, ambos se usan directamente en las gargantillas de laestrita y las joyas de nivel superior de los pasos siguientes."
+      },
+      {
+        "question": "¿Dónde se aprende Joyería de Shadowlands?",
+        "answer": "En el Salón de las Formas de Oribos, junto al vendedor de suministros de joyería."
+      },
+      {
+        "question": "¿Qué objetos destacados desbloquea Joyería de SL?",
+        "answer": "Anillos y collares de transfiguración/base legendaria, además de gemas de estadísticas secundarias y el juguete prismático de Shadowlands."
+      }
+    ],
     "steps": [
       {
         "min": 1,

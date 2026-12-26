@@ -591,14 +591,63 @@
     "expansionName": "Shadowlands",
     "professionName": "Herboristería",
     "maxLevel": 175,
-    "description": "Hierbas de los reinos del más allá.",
+    "description": "Rutas completas de Herboristería en las Tierras Sombrías (Shadowlands) del 1 al 175. Aprende en qué zona crece cada planta (Estrella mortal, Gloria creciente, Raizmédula, Antorcha de vigilia, Flor de viuda, Belladona y Primera flor en Zereth Mortis).",
+    "seoTitle": "Guía Herboristería Shadowlands (1-175) | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería Shadowlands (1-175): Estrella mortal, Gloria creciente, Raizmédula, Antorcha de vigilia, Flor de viuda, Belladona y Primera flor.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "Aprende Herboristería de las Tierras Sombrías en Oribos; recuerda encantar tus guantes con «Recolección de las Tierras Sombrías» para acelerar cada nodo."
+    },
+    "tips": [
+      "Cada curia tiene su propia planta exclusiva: Gloria creciente (Bastión), Raizmédula (Maldraxxus), Antorcha de vigilia (Ardenweald) y Flor de viuda (Revendreth).",
+      "Usa un Gólem aéreo (o equipo de montura) junto a guantes encantados con Recolección de las Tierras Sombrías para recoger hierbas sin desmontar y mucho más rápido.",
+      "La Primera flor aparece únicamente en Zereth Mortis (parche 9.2) y Belladona brota como nodo raro en todas las zonas avanzadas.",
+      "Empareja Herboristería con Alquimia o Inscripción para moler y aprovechar tus propias plantas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde crece cada hierba de Shadowlands?",
+        "answer": "Estrella mortal crece en las 4 zonas principales; Gloria creciente en Bastión; Raizmédula en Maldraxxus; Antorcha de vigilia en Ardenweald; Flor de viuda en Revendreth; Belladona es rara en las zonas avanzadas y Primera flor solo en Zereth Mortis."
+      },
+      {
+        "question": "¿Qué encantamiento acelera Herboristería en SL?",
+        "answer": "Encantar guantes: Recolección de las Tierras Sombrías, que además sirve para Minería y Desuello."
+      },
+      {
+        "question": "¿Dónde se farmea Belladona?",
+        "answer": "De forma rara en las 4 zonas de curia, y con mucha mayor presencia en Las Fauces, Korthia y Zereth Mortis."
+      },
+      {
+        "question": "¿Qué profesión aprovecha mejor Herboristería de SL?",
+        "answer": "Alquimia (pociones y Marcas del artesano) e Inscripción (molienda masiva para tintas y Misivas)."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 50: Bastión y Maldraxxus</div>Recolecta <strong>Estrella mortal</strong> (presente en las 4 zonas principales), <strong>Gloria creciente</strong> en Bastión y <strong>Raizmédula</strong> en Maldraxxus."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 50 – 100: Ardenweald</div>Recorre los bosques luminosos y claros de <b>Ardenweald</b> para farmear <strong>Antorcha de vigilia</strong> en abundancia."
+      },
+      {
+        "min": 100,
+        "max": 145,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 100 – 145: Revendreth</div>Busca <strong>Flor de viuda</strong> en los caminos, terrazas y muros de <b>Revendreth</b>."
+      },
+      {
+        "min": 145,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 175: Shadowlands</div>Recolecta <strong>Belladona y Planta vigilante</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 145 – 175: Las Fauces, Korthia y Zereth Mortis</div>Recolecta <strong>Belladona</strong> (hierba rara) y <strong>Primera flor</strong> en <b>Zereth Mortis</b> hasta alcanzar el nivel 175."
       }
     ]
   },

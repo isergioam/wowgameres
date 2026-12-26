@@ -633,15 +633,68 @@
     "expansionName": "Shadowlands",
     "professionName": "Cocina",
     "maxLevel": 100,
-    "description": "Prepara manjares con ingredientes de las Tierras Sombrías.",
+    "description": "Guía práctica para subir Cocina de las Tierras Sombrías (Shadowlands) del 1 al 100 en Oribos. Utiliza carne y pescado de Bastión, Maldraxxus, Ardenweald y Revendreth hasta los platos de estadísticas secundarias y el Banquete de hedonismo glotón.",
+    "seoTitle": "Guía Cocina Shadowlands (1-100): Banquetes | WOWGamerES",
+    "seoDescription": "Sube Cocina de Shadowlands del 1 al 100: Chuletillas tenebrosas, carne y pescado de las 4 curias, Estofado de corona tenebrosa y Banquete glotón.",
+    "trainer": {
+      "name": "Instructores de Cocina de Shadowlands",
+      "location": "Oribos (Salón de las Formas)",
+      "notes": "En el mismo puesto del instructor tienes el vendedor de especias, harinas y suministros básicos de Cocina de las Tierras Sombrías."
+    },
+    "tips": [
+      "Compra todas las especias y harinas directamente al vendedor de suministros de cocina junto al instructor en Oribos.",
+      "Combina Cocina con Pesca usando los cebos específicos de Oribos para atrapar justo el pescado que necesitas en cada mapa.",
+      "Antes de comprar ingredientes en subasta para el tramo 25–80, compara qué receta de carne o pescado sale más económica en tu reino.",
+      "El Banquete de hedonismo glotón se aprende en el propio instructor de Oribos y es una de las mejores opciones para cerrar los últimos puntos."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende el Banquete de hedonismo glotón?",
+        "answer": "Directamente en el instructor de Cocina de Oribos (Salón de las Formas) al alcanzar nivel alto de Cocina de las Tierras Sombrías."
+      },
+      {
+        "question": "¿Cuál es el plato más barato para empezar de 1 a 25?",
+        "answer": "Las Chuletillas tenebrosas y los platos iniciales de Oribos, que usan carne común y especias económicas de vendedor."
+      },
+      {
+        "question": "¿Se puede subir Cocina de Shadowlands sin pescar?",
+        "answer": "Sí, comprando carne y pescado en subasta, aunque pescar en Bastión, Maldraxxus, Ardenweald y Revendreth con cebos de Oribos te ahorra bastante oro."
+      },
+      {
+        "question": "¿Qué comidas de estadísticas son las más conocidas de SL?",
+        "answer": "El Estofado de corona tenebrosa y los platos especiados de celeridad, crítico, maestría y versatilidad, además del Banquete de hedonismo glotón."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 100,
+        "max": 25,
         "mats": {
-          "Carne": 100
+          "Carne": 30
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 100: Shadowlands</div>Usa <b>Chuletillas tenebrosas</b> y los banquetes de hedonismo glotón en Oribos."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Recetas básicas de Oribos</div>Empieza en <b>Oribos</b> cocinando platos sencillos como <b>Chuletillas tenebrosas</b> con carne inicial y suministros de vendedor."
+      },
+      {
+        "min": 25,
+        "max": 55,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 55: Carne y pescado de las 4 zonas</div>Combina carnes de Bastión, Maldraxxus, Ardenweald y Revendreth con pescado local (<b>Suela perdida</b>, <b>Pica branquiaplata</b>, <b>Piraña iridiscente</b>)."
+      },
+      {
+        "min": 55,
+        "max": 80,
+        "mats": {
+          "Carne": 35
+        },
+        "description": "<div class=\"step-title\">Cocina 55 – 80: Platos de estadísticas secundarias</div>Prepara comidas de estadísticas secundarias como <b>Estofado de corona tenebrosa</b> y filetes especiados."
+      },
+      {
+        "min": 80,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 80 – 100: Banquete de hedonismo glotón</div>Completa los últimos 20 puntos cocinando <b>Banquete de hedonismo glotón</b> y recetas de nivel alto en <b>Oribos</b>."
       }
     ]
   },
