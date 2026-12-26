@@ -164,27 +164,58 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Minería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Minería en Northrend (WotLK).",
+    "seoTitle": "Guía Minería WotLK Rasganorte (1-75) | Cobalto y Saronita",
+    "seoDescription": "Guía de Minería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: mejores rutas de Cobalto en Tundra/Fiordo, Saronita en Cuenca de Sholazar y Titanio en Corona de Hielo.",
+    "description": "Guía completa de Minería de Rasganorte en Wrath of the Lich King (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5). Rutas de Cobalto, Saronita, Saronita rica y Vetas de titanio.",
+    "trainer": {
+      "name": "Instructores de Minería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Fundir Cobalto, Saronita y Titanio acelera la subida inicial."
+    },
+    "tips": [
+      "En Fiordo Aquilonal y Tundra Boreal pica Cobalto y funde las menas en cuanto llegues a una forja para rascar puntos fáciles.",
+      "La Cuenca de Sholazar tiene la mejor ruta circular de Saronita de todo Rasganorte.",
+      "Conquista del Invierno, Corona de Hielo y Las Cumbres Tormentosas son los mejores mapas para encontrar Vetas de titanio.",
+      "Empareja Minería con Herrería, Ingeniería o Joyería para ahorrar mucho oro en barras y gemas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Minería de Rasganorte (WotLK)?",
+        "answer": "En Dalaran, Tundra Boreal (Fortaleza Denuedo / Bastión Grito de Guerra) y Fiordo Aquilonal (Valgarde / Campo Venganza)."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para farmear Saronita en WotLK 3.3.5?",
+        "answer": "La Cuenca de Sholazar ofrece la ruta más rápida y densa de Depósitos de saronita."
+      },
+      {
+        "question": "¿Dónde aparecen las Vetas de titanio?",
+        "answer": "Principalmente en Corona de Hielo, Las Cumbres Tormentosas y Conquista del Invierno (compartiendo puntos con Saronita rica)."
+      },
+      {
+        "question": "¿A qué niveles equivale Minería de Rasganorte en WotLK Classic?",
+        "answer": "El tramo 1–75 de Retail equivale al rango 350–450 de Gran Maestro Minero en WotLK Classic y 3.3.5."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 25,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 25: Cobalto</div>Fiordo Aquilonal o Tundra Boreal.",
+        "description": "<div class=\"step-title\">Minería 1 – 25: Cobalto (Fiordo Aquilonal y Tundra Boreal)</div>Pica depósitos de <strong>Cobalto</strong> y <strong>Cobalto rico</strong> en las laderas y acantilados de <strong>Fiordo Aquilonal</strong> o <strong>Tundra Boreal</strong>.",
         "routeImage": "/images/routes/wotlk_cobalt.webp"
       },
       {
         "min": 25,
         "max": 50,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 25 – 50: Saronita</div>Recolecta en la Cuenca de Sholazar.",
+        "description": "<div class=\"step-title\">Minería 25 – 50: Saronita (Cuenca de Sholazar)</div>La <strong>Cuenca de Sholazar</strong> es el mejor lugar de Rasganorte para seguir una ruta circular picando <strong>Saronita</strong> y obteniendo tierras/sombras cristalizadas.",
         "routeImage": "/images/routes/wotlk_saronite.webp"
       },
       {
         "min": 50,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 50 – 75: Titanio</div>Corona de Hielo o Las Cumbres Tormentosas.",
+        "description": "<div class=\"step-title\">Minería 50 – 75: Saronita rica y Titanio</div>Remata hasta 75 (450 en 3.3.5) en <strong>Corona de Hielo</strong>, <strong>Conquista del Invierno</strong> o <strong>Las Cumbres Tormentosas</strong> combinando Saronita rica y <strong>Vetas de titanio</strong>.",
         "routeImage": "/images/routes/wotlk_titanium.webp"
       }
     ]

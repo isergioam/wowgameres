@@ -448,7 +448,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Encantamiento",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Encantamiento (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Encantamiento WotLK Rasganorte (1-75) | Materiales",
+    "seoDescription": "Guía de Encantamiento 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Polvo infinito, Esencias cósmicas, Cristal abisal y encantamientos de capa y guantes.",
+    "description": "Guía completa de nivelación de Encantamiento (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Polvo infinito, Esencia cósmica y Cristal abisal.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Desencantar equipo de Rasganorte te ahorrará mucho oro en Polvo infinito."
+    },
+    "tips": [
+      "Desencanta todo el equipo verde y azul de misiones y mazmorras de Rasganorte para conseguir Polvo infinito y Esencias cósmicas gratis.",
+      "Los Cristales abisales del tramo final (65–75) salen desencantando piezas épicas de mazmorras heroicas y bandas de nivel 80.",
+      "Encantar sobre Vitelas en subasta te permite recuperar parte del oro invertido en los encantamientos más populares.",
+      "Combina Encantamiento con Sastrería para desencantar tus propias piezas de tejido de Escarcha."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Encantamiento de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué material es la base de Encantamiento en WotLK?",
+        "answer": "Polvo infinito y Esencia cósmica (inferior y superior), además de Cristal abisal en el tramo 65–75."
+      },
+      {
+        "question": "¿Cómo conseguir Cristales abisales baratos en Rasganorte?",
+        "answer": "Desencantando equipo épico de mazmorras heroicas de WotLK o comprando en subasta cuando haya excedente."
+      },
+      {
+        "question": "¿A qué niveles equivale Encantamiento de Rasganorte en 3.3.5?",
+        "answer": "El tramo 1–75 de Retail equivale al rango 350–450 de Gran Maestro Encantador en WotLK Classic y 3.3.5."
+      }
+    ],
     "steps": [
       {
         "min": 1,

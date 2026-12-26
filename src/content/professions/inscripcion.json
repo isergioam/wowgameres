@@ -245,7 +245,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Inscripción",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Inscripción (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Inscripción WotLK Rasganorte (1-75) | Tinta del Mar",
+    "seoDescription": "Sube Inscripción 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Pigmento azur, Tinta del mar, Pergaminos de estadísticas VIII e Investigación de Rasganorte.",
+    "description": "Guía completa de nivelación de Inscripción (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Pigmento azur, Tinta del mar, pergaminos e investigación de glifos.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. La Investigación de inscripción de Rasganorte desbloquea los glifos más buscados."
+    },
+    "tips": [
+      "Muele Trébol de oro, Lirio atigrado y Lengua de víboris según cuál esté más barata en subasta para obtener Pigmento azur.",
+      "Los Pergaminos de estadísticas VIII y los glifos descubiertos en Investigación tienen buena salida en servidores 3.3.5.",
+      "Aprovecha el tiempo de reutilización de Investigación de inscripción de Rasganorte cada día mientras subes.",
+      "Empareja Inscripción con Herboristería para abastecerte de plantas en Tundra Boreal y Cuenca de Sholazar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Inscripción de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿De qué plantas sale el Pigmento azur?",
+        "answer": "Moliendo hierbas de Rasganorte como Trébol de oro, Lirio atigrado, Rosa de Talandra, Lengua de víboris, Flor exánime o Espina de hielo."
+      },
+      {
+        "question": "¿Cómo se sube Inscripción del 55 al 75 en Rasganorte?",
+        "answer": "Utilizando Investigación con Tinta del mar y fabricando glifos de clase de WotLK hasta llegar a 75 (450 en 3.3.5)."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Inscripción en WotLK?",
+        "answer": "Herboristería es ideal para farmear todas las hierbas de Rasganorte sin depender de los precios de subasta."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -253,7 +284,7 @@
         "mats": {
           "Pigmento azur": 190
         },
-        "description": "<strong>Inscripción 1 – 25</strong><br><span class=\"recipe-name\">Tinta del mar &rarr;</span> 190 Pigmento azur."
+        "description": "<strong>Inscripción 1 – 25: Tinta del mar</strong><br><span class=\"recipe-name\">Tinta del mar &rarr;</span> 190 Pigmento azur (obtenido moliendo Trébol de oro, Lirio atigrado o Lengua de víboris)."
       },
       {
         "min": 25,
@@ -261,7 +292,7 @@
         "mats": {
           "Tinta del mar": 25
         },
-        "description": "<strong>Inscripción 25 – 55</strong><br>Pergaminos de estadísticas VIII."
+        "description": "<strong>Inscripción 25 – 55: Pergaminos de estadísticas VIII</strong><br>Convierte tu Tinta del mar en <strong>Pergaminos de estadísticas VIII</strong> y glifos de clase para avanzar gastando muy poco."
       },
       {
         "min": 55,
@@ -269,7 +300,7 @@
         "mats": {
           "Tinta del mar": 60
         },
-        "description": "<strong>Inscripción 55 – 75</strong><br>Investigación: Tinta del mar."
+        "description": "<strong>Inscripción 55 – 75: Investigación con Tinta del mar</strong><br>Completa hasta 75 (450 en 3.3.5) con <strong>Investigación: Tinta del mar</strong> para descubrir nuevos glifos de Rasganorte."
       }
     ]
   },

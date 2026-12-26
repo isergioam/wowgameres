@@ -203,15 +203,60 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Cocina",
     "maxLevel": 75,
-    "description": "Domina la cocina del norte y aprende a usar las Especias del Norte.",
+    "seoTitle": "Guía Cocina WotLK Rasganorte (1-75) | Especias y Dalaran",
+    "seoDescription": "Guía de Cocina 1-75 (350-450 WotLK 3.3.5) en Rasganorte: recetas con Carne de rinoceronte, Especias del Norte, diarias de Dalaran y Festín de pescado.",
+    "description": "Guía completa de Cocina de Rasganorte en Wrath of the Lich King (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5). Recetas con Carne de rinoceronte, Especias del Norte, diarias de Dalaran y Festín de pescado.",
+    "trainer": {
+      "name": "Instructores de Cocina de Dalaran",
+      "location": "Dalaran y bases de Tundra Boreal / Fiordo Aquilonal",
+      "notes": "En Retail va de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Completa las misiones diarias de cocina de Dalaran para conseguir Premios de cocina y Especias del Norte."
+    },
+    "tips": [
+      "Guarda todas las carnes y peces que consigas en Tundra Boreal y Fiordo Aquilonal para cubrir el tramo inicial casi gratis.",
+      "Las misiones diarias de cocina en Dalaran son esenciales en 3.3.5 para desbloquear recetas avanzadas como Festín de pescado y Especias del Norte.",
+      "Cazar rinocerontes en Cuenca de Sholazar es una de las formas más rápidas de farmear carne para los niveles medios y altos.",
+      "Combina Cocina con Pesca para abastecer tu propio Festín de pescado de banda."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se consiguen las Especias del Norte en WotLK?",
+        "answer": "Principalmente completando las misiones diarias de cocina de Dalaran (o comprándolas en la casa de subastas y con Premios de cocina)."
+      },
+      {
+        "question": "¿Dónde se aprende Cocina de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En las posadas de Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué comida de banda destaca en WotLK?",
+        "answer": "El Festín de pescado es el consumible clásico de banda de Wrath of the Lich King, muy valorado por todo el grupo."
+      },
+      {
+        "question": "¿Cuál es la mejor carne para subir Cocina en Rasganorte?",
+        "answer": "La Carne de rinoceronte, muy fácil de farmear en Cuenca de Sholazar y Tundra Boreal."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 75,
+        "max": 25,
         "mats": {
-          "Carne de rinoceronte": 75
+          "Carne de rinoceronte": 25
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 75: Rasganorte</div>Caza rinocerontes en Sholazar. Necesitarás <b>Especias del Norte</b> de los diarios de Dalaran para los tramos finales."
+        "description": "<div class=\"step-title\">Cocina 1 – 25: Fiordo Aquilonal y Tundra Boreal</div>Empieza preparando recetas sencillas del instructor con la carne y pescado obtenidos en las zonas iniciales de Rasganorte."
+      },
+      {
+        "min": 25,
+        "max": 50,
+        "mats": {
+          "Carne de rinoceronte": 50
+        },
+        "description": "<div class=\"step-title\">Cocina 25 – 50: Cuenca de Sholazar (Carne de rinoceronte)</div>Caza rinocerontes en la <strong>Cuenca de Sholazar</strong> y prepara perritos y platos de carne de Rasganorte para subir con rapidez."
+      },
+      {
+        "min": 50,
+        "max": 75,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 50 – 75: Especias del Norte y Festín de pescado</div>Usa las <strong>Especias del Norte</strong> de las misiones diarias de <strong>Dalaran</strong> para cocinar recetas de estadísticas y el clásico <strong>Festín de pescado</strong> hasta 75 (450 en 3.3.5)."
       }
     ]
   },

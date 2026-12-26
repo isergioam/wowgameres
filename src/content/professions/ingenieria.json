@@ -513,7 +513,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Ingeniería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Ingeniería (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Ingeniería WotLK Rasganorte (1-75) | 3.3.5 y Ruta",
+    "seoDescription": "Sube Ingeniería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: tornillos de cobalto, Propulsiones de nitro, saronita, Navaja gnómica y Agujero de gusano.",
+    "description": "Guía completa de nivelación de Ingeniería (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Cobalto, saronita, Propulsiones de nitro, Navaja gnómica y Agujero de gusano.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Ingeniería es la profesión estrella de bandas en WotLK por sus mejoras y utilidades."
+    },
+    "tips": [
+      "Guarda todos los Tornillos, Activadores y Condensadores de cobalto del tramo 1–10: se reutilizan directamente hasta nivel 60.",
+      "Las Propulsiones de nitro en botas y los Guantes aceleradores de hipervelocidad son clásicos imprescindibles en WotLK 3.3.5.",
+      "Con Ingeniería máxima en Rasganorte podrás fabricar utilidades icónicas como Jeeves, Agujero de gusano: Rasganorte y la montura Moto de mekigeniero.",
+      "Empareja Ingeniería con Minería para extraer tu propio Cobalto, Saronita y Titanio en Rasganorte."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Ingeniería de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Por qué es tan popular Ingeniería en WotLK 3.3.5?",
+        "answer": "Por sus mejoras exclusivas de combate (Propulsiones de nitro, Aceleradores de hipervelocidad) y sus utilidades como Jeeves, Navaja gnómica y Agujero de gusano: Rasganorte."
+      },
+      {
+        "question": "¿Qué barras se necesitan para subir Ingeniería en Rasganorte?",
+        "answer": "Principalmente Barra de cobalto (1–30), Barra de saronita (45–75) y unas 8 Barras de titanio para el tramo final."
+      },
+      {
+        "question": "¿Conviene guardar las piezas fabricadas entre nivel 1 y 10?",
+        "answer": "Sí, tanto los tornillos como los activadores y condensadores se reutilizan en las recetas de los tramos 10–60."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -523,7 +554,7 @@
           "Agua cristalizada": 10,
           "Tierra cristalizada": 10
         },
-        "description": "<strong>Ingeniería 1 – 10</strong><br>Fabricación de tornillos, activadores y condensadores de cobalto."
+        "description": "<strong>Ingeniería 1 – 10: Componentes de cobalto</strong><br>Fabrica tornillos, activadores y condensadores de cobalto; ¡guárdalos todos para reutilizarlos en los pasos siguientes!"
       },
       {
         "min": 10,
@@ -532,7 +563,7 @@
           "Tela de tejido de Escarcha": 6,
           "Activador de explosivo volátil": 18
         },
-        "description": "<strong>Ingeniería 10 – 15</strong><br><span class=\"recipe-name\">Señuelo explosivo &rarr;</span> 6 Tela de Escarcha, 18 Activadores."
+        "description": "<strong>Ingeniería 10 – 15: Señuelo explosivo</strong><br><span class=\"recipe-name\">Señuelo explosivo &rarr;</span> 6 Tela de tejido de Escarcha, 18 Activador de explosivo volátil."
       },
       {
         "min": 15,
@@ -542,7 +573,7 @@
           "Agua cristalizada": 15,
           "Puñado de tornillos de cobalto": 10
         },
-        "description": "<strong>Ingeniería 15 – 30</strong><br><span class=\"recipe-name\">Tubo de acero gélido y Mira refractaria &rarr;</span> Uso de barras y tornillos de cobalto."
+        "description": "<strong>Ingeniería 15 – 30: Tubo de acero gélido y Mira refractaria</strong><br><span class=\"recipe-name\">Tubo de acero gélido y Mira refractaria &rarr;</span> Reutiliza tus barras y tornillos de cobalto."
       },
       {
         "min": 30,
@@ -550,7 +581,7 @@
         "mats": {
           "Kit de manitas": 45
         },
-        "description": "<strong>Ingeniería 30 – 45</strong><br><span class=\"recipe-name\">Propulsiones de nitro y Disco de amplificación &rarr;</span> 45 Kit de manitas."
+        "description": "<strong>Ingeniería 30 – 45: Propulsiones de nitro y Disco</strong><br><span class=\"recipe-name\">Propulsiones de nitro y Disco de amplificación &rarr;</span> 45 Kit de manitas (comprables al vendedor de ingeniería)."
       },
       {
         "min": 45,
@@ -560,7 +591,7 @@
           "Cuero boreal": 10,
           "Componentes anteriores": 20
         },
-        "description": "<strong>Ingeniería 45 – 60</strong><br><span class=\"recipe-name\">Juego de inyección, Gafas y Máquina de ruido &rarr;</span> Uso de barras de saronita y piezas de cobalto."
+        "description": "<strong>Ingeniería 45 – 60: Juego de inyección, Gafas y Máquina</strong><br><span class=\"recipe-name\">Juego de inyección, Gafas y Máquina de ruido &rarr;</span> Combina barras de saronita con las piezas de cobalto previas."
       },
       {
         "min": 60,
@@ -570,7 +601,7 @@
           "Herramientas básicas": 90,
           "Barra de titanio": 8
         },
-        "description": "<strong>Ingeniería 60 – 75</strong><br><span class=\"recipe-name\">Navaja gnómica y Agujero de gusano &rarr;</span> 300 Barra de saronita, 8 Barra de titanio."
+        "description": "<strong>Ingeniería 60 – 75: Navaja gnómica y Agujero de gusano</strong><br><span class=\"recipe-name\">Navaja gnómica y Agujero de gusano &rarr;</span> 300 Barra de saronita, 8 Barra de titanio. Completa hasta 75 (450 en 3.3.5)."
       }
     ]
   },

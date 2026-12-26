@@ -580,7 +580,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Peletería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Peletería (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Peletería WotLK Rasganorte (1-75) | Cuero Boreal",
+    "seoDescription": "Sube Peletería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Cuero boreal pesado, Pelaje ártico, Quitina nerubiana, Orbe congelado y Faja de tejido de trol.",
+    "description": "Guía completa de nivelación de Peletería (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Cuero boreal pesado, Pelaje ártico y Orbe congelado.",
+    "trainer": {
+      "name": "Instructores de Peletería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Guarda el Cuero boreal pesado fabricado en 15–30 para todo el tramo restante."
+    },
+    "tips": [
+      "Conserva todo el Cuero boreal pesado del tramo 15–30: lo necesitarás casi íntegro hasta llegar al nivel máximo.",
+      "Guarda los Orbes congelados obtenidos en mazmorras heroicas de Rasganorte para ahorrar en los últimos 15 puntos.",
+      "Las armaduras para pierna de pellejo de escarcha (60–65) suelen tener buena demanda entre jugadores de WotLK 3.3.5.",
+      "Empareja Peletería con Desuello para farmear Cuero boreal y Pelaje ártico en Cuenca de Sholazar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Peletería de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué cuero domina la subida de Peletería en WotLK?",
+        "answer": "El Cuero boreal (y su versión Cuero boreal pesado), acompañado de Quitina nerubiana, Pelaje ártico y Orbe congelado en los niveles finales."
+      },
+      {
+        "question": "¿Cómo conseguir Pelaje ártico y Orbe congelado en 3.3.5?",
+        "answer": "El Pelaje ártico cae de forma rara al desollar bestias en Rasganorte, y el Orbe congelado en jefes finales de mazmorras heroicas."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Peletería en Rasganorte?",
+        "answer": "Desuello es la pareja ideal, especialmente en Tundra Boreal y Cuenca de Sholazar."
+      }
+    ],
     "steps": [
       {
         "min": 1,

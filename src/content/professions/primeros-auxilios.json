@@ -203,23 +203,62 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 75,
-    "description": "Auxilio médico en el gélido Rasganorte.",
+    "seoTitle": "Guía Primeros Auxilios WotLK Rasganorte | Vendas Escarcha",
+    "seoDescription": "Sube Primeros Auxilios en Rasganorte (WotLK 3.3.5 / 350-450): Vendas de tejido de escarcha y dónde conseguir el manual de Vendas de tejido de escarcha gruesas.",
+    "description": "Guía completa de Primeros Auxilios en Rasganorte (WotLK Classic y 3.3.5: 350-450). Vendas de tejido de escarcha y obtención del manual de Vendas de tejido de escarcha gruesas.",
+    "trainer": {
+      "name": "Instructores de Primeros Auxilios de Rasganorte",
+      "location": "Dalaran y bases de Tundra Boreal / Fiordo Aquilonal",
+      "notes": "En WotLK Classic / 3.3.5 abarca de 350 a 450. En Retail moderno la fabricación de vendas se integró dentro de Sastrería."
+    },
+    "tips": [
+      "Guarda todo el Paño de tejido de escarcha que obtengas subiendo nivel por Rasganorte: suele ser suficiente para completar la subida sin gastar oro.",
+      "El manual de Vendas de tejido de escarcha gruesas cae como botín de enemigos humanoides en Rasganorte (y a veces aparece barato en subasta).",
+      "En bandas de nivel 80 de WotLK 3.3.5, las vendas gruesas siguen siendo muy útiles en momentos de poco maná de sanadores.",
+      "Si juegas en Retail moderno, recuerda que estas recetas pasaron a Sastrería."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Primeros Auxilios en Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran o en las bases iniciales de Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Cómo se consigue el manual de Vendas de tejido de escarcha gruesas?",
+        "answer": "Es un botín de enemigos humanoides de nivel alto en Rasganorte; también suele estar disponible en la casa de subastas."
+      },
+      {
+        "question": "¿Cuántos Paños de tejido de escarcha hacen falta?",
+        "answer": "Alrededor de 100 Paños de tejido de escarcha en total entre ambas recetas de vendas."
+      },
+      {
+        "question": "¿Existe Primeros Auxilios por separado en Retail?",
+        "answer": "No; en Retail las vendas se trasladaron a la profesión de Sastrería."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 40,
+        "max": 30,
         "mats": {
           "Paño de tejido de escarcha": 40
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 40</div><br>Usa <span class=\"recipe-name\">Vendas de tejido de escarcha</span> básicas farmradas en el Fiordo o Tundra."
+        "description": "<div class=\"step-title\">Primeros Auxilios 1 – 30: Vendas de tejido de escarcha</div>Fabrica <strong>Vendas de tejido de escarcha</strong> básicas con los paños farmeados en <strong>Fiordo Aquilonal</strong> o <strong>Tundra Boreal</strong>."
       },
       {
-        "min": 40,
+        "min": 30,
+        "max": 60,
+        "mats": {
+          "Paño de tejido de escarcha": 40
+        },
+        "description": "<div class=\"step-title\">Primeros Auxilios 30 – 60: Manual de vendas gruesas</div>Consigue el manual de <strong>Vendas de tejido de escarcha gruesas</strong> (botín de humanoides en Rasganorte o subasta) para continuar subiendo."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {
-          "Paño de tejido de escarcha": 60
+          "Paño de tejido de escarcha": 20
         },
-        "description": "<div class=\"step-title\">Primeros Auxilios 40 – 75</div><br>Consigue el manual para <span class=\"recipe-name\">Vendas de tejido de escarcha pesadas</span>, esencial para las bandas de nivel 80."
+        "description": "<div class=\"step-title\">Primeros Auxilios 60 – 75: Remate hasta 450</div>Sigue fabricando <strong>Vendas de tejido de escarcha gruesas</strong> hasta llegar al máximo (450 en WotLK 3.3.5). <em>Nota: en Retail estas recetas forman parte de Sastrería.</em>"
       }
     ]
   },

@@ -264,7 +264,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Joyería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Joyería (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Joyería WotLK Rasganorte (1-75) | Gemas y Prisma",
+    "seoDescription": "Guía de Joyería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: prospección de Saronita, Sortija guardapiedra, Diamante de asedio de tierra y Prisma helado.",
+    "description": "Guía completa de nivelación de Joyería (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Tallado de gemas, Sortija guardapiedra, diarias de Dalaran y Prisma helado.",
+    "trainer": {
+      "name": "Instructores de Joyería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Completa la misión diaria de Joyería en Dalaran para conseguir diseños de gemas épicas."
+    },
+    "tips": [
+      "Prospectar Mena de saronita suele salir mucho más barato que comprar las gemas una a una en subasta.",
+      "Guarda los Orbes congelados obtenidos en mazmorras heroicas de Rasganorte para fabricar Prisma helado en el tramo final (70–75).",
+      "En WotLK 3.3.5 las misiones diarias de Joyería en Dalaran te permiten comprar recetas de gemas muy rentables.",
+      "Combina Joyería con Minería para abastecerte de Saronita y Titanio sin depender del mercado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Joyería de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué mena conviene prospectar para subir Joyería en WotLK?",
+        "answer": "La Mena de saronita es la más abundante y económica; la Mena de titanio se reserva para gemas épicas y polvo de titanio."
+      },
+      {
+        "question": "¿Cómo se sube Joyería del 70 al 75 en Rasganorte?",
+        "answer": "Fabricando Prisma helado con Orbes congelados y gemas inusuales de Rasganorte (además de recuperar gemas raras al abrirlos)."
+      },
+      {
+        "question": "¿A qué niveles equivale Joyería de Rasganorte en 3.3.5?",
+        "answer": "El tramo 1–75 de Retail equivale exactamente al rango 350–450 de Gran Maestro Joyero en WotLK Classic y 3.3.5."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -272,7 +303,7 @@
         "mats": {
           "Gemas inusuales de Rasganorte": 35
         },
-        "description": "<strong>Joyería 1 – 20</strong><br>Tallar gemas inusuales."
+        "description": "<strong>Joyería 1 – 20: Tallar gemas inusuales</strong><br>Talla gemas inusuales de Rasganorte (obtenidas al prospectar Saronita o Cobalto) para empezar con un coste muy bajo."
       },
       {
         "min": 20,
@@ -281,7 +312,7 @@
           "Gemas inusuales": 5,
           "Tierra cristalizada": 10
         },
-        "description": "<strong>Joyería 20 – 25</strong><br>Sortijas o amuletos de gemas inusuales."
+        "description": "<strong>Joyería 20 – 25: Sortijas y amuletos iniciales</strong><br>Fabrica sortijas o amuletos de gemas inusuales (aprovecha para desencantarlos si tienes Encantamiento)."
       },
       {
         "min": 25,
@@ -289,7 +320,7 @@
         "mats": {
           "Tierra eterna": 46
         },
-        "description": "<strong>Joyería 25 – 45</strong><br>Sortija guardapiedra."
+        "description": "<strong>Joyería 25 – 45: Sortija guardapiedra</strong><br>Elabora <strong>Sortijas guardapiedra</strong> con Tierra eterna hasta alcanzar nivel 45."
       },
       {
         "min": 45,
@@ -297,7 +328,7 @@
         "mats": {
           "Diamante de asedio de tierra": 15
         },
-        "description": "<strong>Joyería 45 – 70</strong><br>Diamante de asedio de tierra potente."
+        "description": "<strong>Joyería 45 – 70: Diamante de asedio de tierra</strong><br>Talla <strong>Diamantes de asedio de tierra potentes</strong> (o el corte que mejor salida tenga en tu servidor)."
       },
       {
         "min": 70,
@@ -306,7 +337,7 @@
           "Orbe congelado": 15,
           "Gemas inusuales": 45
         },
-        "description": "<strong>Joyería 70 – 75</strong><br>Prisma helado."
+        "description": "<strong>Joyería 70 – 75: Prisma helado</strong><br>Remata hasta 75 (450 en 3.3.5) fabricando <strong>Prisma helado</strong> con Orbes congelados y gemas inusuales."
       }
     ]
   },

@@ -132,25 +132,57 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Pesca",
     "maxLevel": 75,
-    "description": "Pesca en las gélidas aguas de Rasganorte y consigue la montura definitiva de nado.",
+    "seoTitle": "Guía Pesca WotLK Rasganorte (1-75) | Tortuga y Kalu'ak",
+    "seoDescription": "Sube Pesca 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Cuenca de Sholazar, diarias de Dalaran, cómo conseguir la Montura Tortuga Marina y la Caña Kalu'ak.",
+    "description": "Guía completa de Pesca de Rasganorte en Wrath of the Lich King (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5). Cuenca de Sholazar, diarias de Marcia Sedal en Dalaran, Montura Tortuga Marina y Caña Kalu'ak.",
+    "trainer": {
+      "name": "Marcia Sedal (Dalaran)",
+      "location": "Dalaran y costas de Tundra Boreal / Fiordo Aquilonal",
+      "notes": "En Retail va de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. Completa cada día la misión de pesca de Marcia Sedal en Dalaran."
+    },
+    "tips": [
+      "Pesca en bancos de peces siempre que puedas: además de subir nivel y sacar ingredientes para Festín de pescado, tienes opción a la Montura Tortuga Marina.",
+      "La Caña de pescar Kalu'ak maestra se compra al alcanzar reputación Exaltado con Los Kalu'ak (no Honorado).",
+      "La Cuenca de Sholazar tiene la mayor concentración de bancos de peces de todo Rasganorte.",
+      "Aprovecha la misión diaria de pesca de Marcia Sedal en Dalaran para sumar puntos y bolsas de recompensa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Pesca de Rasganorte (WotLK)?",
+        "answer": "Con Marcia Sedal en Dalaran o en las bases costeras de Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué reputación hace falta para la Caña Kalu'ak en WotLK?",
+        "answer": "Necesitas alcanzar reputación Exaltado con Los Kalu'ak para comprar la Caña de pescar Kalu'ak maestra."
+      },
+      {
+        "question": "¿Cómo se consigue la montura Tortuga Marina?",
+        "answer": "Puede aparecer con una probabilidad baja en cualquier banco de peces de Rasganorte."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para subir Pesca en Rasganorte?",
+        "answer": "Tundra Boreal y Fiordo Aquilonal para el inicio, y la Cuenca de Sholazar para el tramo final por su gran densidad de bancos."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 35,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 35: Costas del Norte</div>Tundra Boreal y Fiordo Aquilonal son las mejores zonas. Pesca <b>Mejillones de lomo de ballena</b> y <b>Róbalos aletadragón</b>."
+        "description": "<div class=\"step-title\">Pesca 1 – 35: Costas del Norte</div><strong>Tundra Boreal</strong> y <strong>Fiordo Aquilonal</strong> son las mejores zonas iniciales. Pesca en bancos para conseguir <strong>Mejillones de lomo de ballena</strong> y <strong>Róbalos aletadragón</strong>.",
+        "routeImage": "/images/routes/generic_fishing_route.webp"
       },
       {
         "min": 35,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 35 – 75: Cuenca Sholazar</div>La Cuenca de Sholazar tiene la mayor densidad de bancos de peces. También puedes pescar en Bosque de Canto de Cristal."
+        "description": "<div class=\"step-title\">Pesca 35 – 75: Cuenca de Sholazar y Canto de Cristal</div>La <strong>Cuenca de Sholazar</strong> tiene la mayor densidad de bancos de peces de Rasganorte. También puedes pescar en <strong>Bosque de Canto de Cristal</strong> para variar."
       },
       {
         "min": 75,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Recompensas de Rasganorte:</div><ul><li><b>Montura Tortuga Marina:</b> Puede caer en cualquier banco de peces de Rasganorte.</li><li><b>Caña Kalu'ak:</b> Consíguela con reputación Honorado con los Kalu'ak.</li></ul>"
+        "description": "<div class=\"step-title\">Recompensas clave de Rasganorte</div><ul><li><strong>Montura Tortuga Marina:</strong> Puede caer en cualquier banco de peces de Rasganorte.</li><li><strong>Caña Kalu'ak:</strong> Consíguela al alcanzar reputación <strong>Exaltado</strong> con Los Kalu'ak.</li><li><strong>Diarias de Dalaran:</strong> Habla cada día con <strong>Marcia Sedal</strong> junto a la fuente de Dalaran.</li></ul>"
       }
     ]
   },

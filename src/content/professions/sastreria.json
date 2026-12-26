@@ -382,7 +382,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Sastrería",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Sastrería (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Sastrería WotLK Rasganorte (1-75) | Tejido Escarcha",
+    "seoDescription": "Sube Sastrería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Tela de tejido de Escarcha, vendas económicas en Retail y telas especializadas en Dalaran.",
+    "description": "Guía completa de nivelación de Sastrería (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Tela de tejido de Escarcha, vendas económicas y especializaciones de tela en Dalaran.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 (con vendas integradas en Sastrería) y en WotLK Classic / 3.3.5 equivale a 350–450 usando Madejas de tejido de escarcha."
+    },
+    "tips": [
+      "La Tela de tejido de Escarcha cae en abundancia en todas las misiones y mazmorras de Rasganorte: no suele hacer falta comprarla.",
+      "En Retail moderno puedes subir del 1 al 75 casi gratis utilizando las vendas de tejido de Escarcha.",
+      "En WotLK 3.3.5 convierte tu tela en Madejas de tejido de escarcha y aprovecha las especializaciones de Dalaran (Tela de ébano, Tejido lunar y Tejido de hechizo).",
+      "Combina Sastrería con Encantamiento para desencantar piezas creadas y recuperar Polvo infinito."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Sastrería de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Cuánta Tela de tejido de Escarcha hace falta en esta ruta?",
+        "answer": "Con la ruta económica de vendas (Retail) necesitas alrededor de 200 unidades de Tela de tejido de Escarcha."
+      },
+      {
+        "question": "¿Cómo funciona Sastrería al nivel máximo en WotLK 3.3.5?",
+        "answer": "En Dalaran puedes fabricar telas especializadas (Tela de ébano, Tejido lunar y Tejido de hechizo) y bordados de capa exclusivos de sastre."
+      },
+      {
+        "question": "¿Qué profesión complementa mejor a Sastrería en Rasganorte?",
+        "answer": "Encantamiento es la pareja ideal para desencantar piezas de tejido de Escarcha y conseguir Polvo infinito."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -390,15 +421,23 @@
         "mats": {
           "Tela de tejido de Escarcha": 20
         },
-        "description": "<strong>Sastrería 1 – 20</strong><br><span class=\"recipe-name\">Venda de tejido de Escarcha &rarr;</span> 20 Tela de tejido de Escarcha."
+        "description": "<strong>Sastrería 1 – 20: Vendas y madejas iniciales</strong><br><span class=\"recipe-name\">Venda de tejido de Escarcha &rarr;</span> 20 Tela de tejido de Escarcha. En WotLK 3.3.5 transforma tu tela en Madejas de tejido de escarcha."
       },
       {
         "min": 20,
+        "max": 50,
+        "mats": {
+          "Tela de tejido de Escarcha": 90
+        },
+        "description": "<strong>Sastrería 20 – 50: Vendas gruesas y equipo tejoescarcha</strong><br><span class=\"recipe-name\">Venda de tejido de Escarcha gruesa &rarr;</span> 90 Tela de tejido de Escarcha. En 3.3.5 fabrica cinturones y botas de tejido de escarcha para desencantar."
+      },
+      {
+        "min": 50,
         "max": 75,
         "mats": {
-          "Tela de tejido de Escarcha": 180
+          "Tela de tejido de Escarcha": 90
         },
-        "description": "<strong>Sastrería 20 – 75</strong><br><span class=\"recipe-name\">Venda de tejido de Escarcha gruesa &rarr;</span> 180 Tela de tejido de Escarcha."
+        "description": "<strong>Sastrería 50 – 75: Remate y telas de Dalaran</strong><br>Continúa elaborando <strong>Venda de tejido de Escarcha gruesa</strong> (o telas especializadas de Dalaran en WotLK 3.3.5) hasta llegar a 75 (450 en 3.3.5)."
       }
     ]
   },

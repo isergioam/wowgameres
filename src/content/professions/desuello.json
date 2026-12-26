@@ -150,14 +150,64 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Desuello",
     "maxLevel": 75,
-    "description": "Desuello en Rasganorte.",
+    "seoTitle": "Guía Desuello WotLK Rasganorte (1-75) | Sholazar y Cuero",
+    "seoDescription": "Sube Desuello 1-75 (350-450 WotLK 3.3.5) en Rasganorte: mejores zonas de Cuero boreal, Pelaje ártico y Quitina nerubiana en Tundra Boreal y Cuenca de Sholazar.",
+    "description": "Guía completa de Desuello de Rasganorte en Wrath of the Lich King (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5). Dónde farmear Cuero boreal, Quitina nerubiana y Pelaje ártico.",
+    "trainer": {
+      "name": "Instructores de Desuello de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. El Pelaje ártico es un drop raro muy rentable al desollar bestias de Rasganorte."
+    },
+    "tips": [
+      "Los mamuts y rinocerontes de Tundra Boreal son rápidos de reunir y sueltan Cuero boreal desde el primer momento.",
+      "Si buscas Quitina nerubiana, caza en los túneles y zonas nerubianas de Cementerio de Dragones.",
+      "La Cuenca de Sholazar es el mejor mapa de todo WotLK para farmear Cuero boreal y conseguir Pelaje ártico extra.",
+      "Empareja Desuello con Peletería para craftear tus propias armaduras y refuerzos de pierna."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Desuello de Rasganorte (WotLK)?",
+        "answer": "En Dalaran, Tundra Boreal (Fortaleza Denuedo / Bastión Grito de Guerra) y Fiordo Aquilonal (Valgarde / Campo Venganza)."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para subir Desuello en WotLK 3.3.5?",
+        "answer": "La Cuenca de Sholazar destaca por sus grupos de rinocerontes y gorilas, ideal para acumular Cuero boreal y Pelaje ártico."
+      },
+      {
+        "question": "¿Cómo se consigue el Pelaje ártico?",
+        "answer": "Es un botín raro adicional al desollar cualquier bestia de nivel alto en Rasganorte."
+      },
+      {
+        "question": "¿Dónde farmear Quitina nerubiana?",
+        "answer": "Desollando arañas y nerubianos en Cementerio de Dragones y zonas subterráneas de Rasganorte."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 1 – 25: Tundra Boreal y Fiordo Aquilonal</div>Comienza desollando mamuts, rinocerontes y lobos en <strong>Tundra Boreal</strong> o <strong>Fiordo Aquilonal</strong> para obtener <strong>Cuero boreal</strong>.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 25 – 45: Cementerio de Dragones y Colinas Pardas</div>Pasa a <strong>Cementerio de Dragones</strong> y <strong>Colinas Pardas</strong> para sumar cuero y farmear <strong>Quitina nerubiana</strong> en criaturas arácnidas."
+      },
+      {
+        "min": 45,
+        "max": 65,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 45 – 65: Cuenca de Sholazar</div>Caza manadas de rinocerontes y gorilas en la <strong>Cuenca de Sholazar</strong>: es la zona más eficiente de Rasganorte para obtener <strong>Cuero boreal</strong> y <strong>Pelaje ártico</strong>.",
+        "routeImage": "/images/routes/generic_skinning_route.webp"
+      },
+      {
+        "min": 65,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 75: Rasganorte</div>Desuella Rinocerontes y Bestias en la Cuenca de Sholazar.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 65 – 75: Las Cumbres Tormentosas y Corona de Hielo</div>Completa hasta 75 (450 en 3.3.5) desollando bestias de nivel máximo en <strong>Las Cumbres Tormentosas</strong> y <strong>Corona de Hielo</strong>."
       }
     ]
   },

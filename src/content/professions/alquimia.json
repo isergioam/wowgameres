@@ -365,7 +365,38 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Alquimia",
     "maxLevel": 75,
-    "description": "Guía de nivelación de Alquimia (1-75) en Wrath of the Lich King (WotLK) de World of Warcraft.",
+    "seoTitle": "Guía Alquimia WotLK Rasganorte (1-75) | Materiales y Ruta",
+    "seoDescription": "Sube Alquimia 1-75 (350-450 WotLK 3.3.5) en Rasganorte: Trébol de oro, Flor exánime, Loto de escarcha, Transmutación y Frasco de sangrepiedra paso a paso.",
+    "description": "Guía completa de nivelación de Alquimia (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5) en Rasganorte. Pociones, elixires, transmutación y Frasco de sangrepiedra.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Rasganorte",
+      "location": "Dalaran, Tundra Boreal y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale a 350–450. La Investigación de alquimia de Rasganorte desbloquea recetas clave."
+    },
+    "tips": [
+      "Guarda Flor exánime y Trébol de oro: se reutilizan tanto en pociones de maná rúnica como en los frascos del tramo final.",
+      "El Loto de escarcha aparece como drop extra al recolectar otras plantas de Rasganorte y es el componente más caro del tramo 60–75.",
+      "Si tienes Maestría en Pociones, Elixires o Transmutación (de TBC), podrás obtener procs extra también en recetas de WotLK.",
+      "Empareja Alquimia con Herboristería para farmear tus propias hierbas en Tundra Boreal, Cuenca de Sholazar y Corona de Hielo."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Alquimia de Rasganorte (WotLK 3.3.5)?",
+        "answer": "En Dalaran, Tundra Boreal (Fortaleza Denuedo / Bastión Grito de Guerra) y Fiordo Aquilonal."
+      },
+      {
+        "question": "¿Qué hierbas se necesitan para subir Alquimia en WotLK?",
+        "answer": "Principalmente Trébol de oro, Rosa de Talandra, Lirio atigrado, Lengua de víboris, Espina de hielo, Flor exánime y Loto de escarcha."
+      },
+      {
+        "question": "¿A qué niveles equivale Alquimia de Rasganorte en 3.3.5?",
+        "answer": "El tramo 1–75 de Retail equivale exactamente al rango 350–450 de Gran Maestro Alquimista en WotLK Classic y 3.3.5."
+      },
+      {
+        "question": "¿Qué receta se recomienda para rematar del 60 al 75?",
+        "answer": "Frasco de sangrepiedra (o cualquier frasco de banda de Rasganorte cuyos materiales tengas más baratos), aprovechando el Loto de escarcha."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -374,7 +405,7 @@
           "Trébol de oro": 5,
           "Rosa de Talandra": 10
         },
-        "description": "<strong>Alquimia 1 – 5</strong><br><span class=\"recipe-name\">Poción de pesadillas &rarr;</span> 5 Trébol de oro, 10 Rosa de Talandra."
+        "description": "<strong>Alquimia 1 – 5: Poción de pesadillas</strong><br><span class=\"recipe-name\">Poción de pesadillas &rarr;</span> 5 Trébol de oro, 10 Rosa de Talandra."
       },
       {
         "min": 5,
@@ -382,7 +413,7 @@
         "mats": {
           "Lirio atigrado": 20
         },
-        "description": "<strong>Alquimia 5 – 10</strong><br><span class=\"recipe-name\">Elixir de fuerza poderosa &rarr;</span> 20 Lirio atigrado."
+        "description": "<strong>Alquimia 5 – 10: Elixir de fuerza poderosa</strong><br><span class=\"recipe-name\">Elixir de fuerza poderosa &rarr;</span> 20 Lirio atigrado."
       },
       {
         "min": 10,
@@ -391,7 +422,7 @@
           "Trébol de oro": 24,
           "Lengua de víboris": 24
         },
-        "description": "<strong>Alquimia 10 – 20</strong><br><span class=\"recipe-name\">Elixir de agilidad poderosa &rarr;</span> 24 Trébol de oro, 24 Lengua de víboris."
+        "description": "<strong>Alquimia 10 – 20: Elixir de agilidad poderosa</strong><br><span class=\"recipe-name\">Elixir de agilidad poderosa &rarr;</span> 24 Trébol de oro, 24 Lengua de víboris."
       },
       {
         "min": 20,
@@ -400,7 +431,7 @@
           "Hierba cardenal": 30,
           "Brezospina": 30
         },
-        "description": "<strong>Alquimia 20 – 30</strong><br><span class=\"recipe-name\">Poción de sanación &rarr;</span> 30 Hierba cardenal, 30 Brezospina."
+        "description": "<strong>Alquimia 20 – 30: Poción de sanación</strong><br><span class=\"recipe-name\">Poción de sanación &rarr;</span> 30 Hierba cardenal, 30 Brezospina."
       },
       {
         "min": 30,
@@ -408,7 +439,7 @@
         "mats": {
           "Espina de hielo": 20
         },
-        "description": "<strong>Alquimia 30 – 40</strong><br><span class=\"recipe-name\">Poción indestructible &rarr;</span> 20 Espina de hielo."
+        "description": "<strong>Alquimia 30 – 40: Poción indestructible</strong><br><span class=\"recipe-name\">Poción indestructible &rarr;</span> 20 Espina de hielo."
       },
       {
         "min": 40,
@@ -417,7 +448,7 @@
           "Trébol de oro": 30,
           "Flor exánime": 60
         },
-        "description": "<strong>Alquimia 40 – 55</strong><br><span class=\"recipe-name\">Poción de maná rúnica &rarr;</span> 60 Flor exánime, 30 Trébol de oro."
+        "description": "<strong>Alquimia 40 – 55: Poción de maná rúnica</strong><br><span class=\"recipe-name\">Poción de maná rúnica &rarr;</span> 60 Flor exánime, 30 Trébol de oro."
       },
       {
         "min": 55,
@@ -427,7 +458,7 @@
           "Citrino enorme": 5,
           "Fuego eterno": 5
         },
-        "description": "<strong>Alquimia 55 – 60</strong><br><span class=\"recipe-name\">Transmutar: diamante de asedio de tierra &rarr;</span> 5 Jade oscuro, 5 Citrino enorme, 5 Fuego eterno."
+        "description": "<strong>Alquimia 55 – 60: Transmutar diamante de asedio de tierra</strong><br><span class=\"recipe-name\">Transmutar: diamante de asedio de tierra &rarr;</span> 5 Jade oscuro, 5 Citrino enorme, 5 Fuego eterno."
       },
       {
         "min": 60,
@@ -437,7 +468,7 @@
           "Vida cristalizada": 45,
           "Loto de escarcha": 15
         },
-        "description": "<strong>Alquimia 60 – 75</strong><br><span class=\"recipe-name\">Frasco de sangrepiedra &rarr;</span> 105 Flor exánime, 45 Vida cristalizada, 15 Loto de escarcha."
+        "description": "<strong>Alquimia 60 – 75: Frasco de sangrepiedra</strong><br><span class=\"recipe-name\">Frasco de sangrepiedra &rarr;</span> 105 Flor exánime, 45 Vida cristalizada, 15 Loto de escarcha. Completa hasta 75 (450 en 3.3.5)."
       }
     ]
   },

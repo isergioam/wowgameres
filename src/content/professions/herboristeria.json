@@ -175,14 +175,64 @@
     "expansionName": "Wrath of the Lich King (WotLK)",
     "professionName": "Herboristería",
     "maxLevel": 75,
-    "description": "Guía de recolección en el frío norte de Rasganorte (Northrend).",
+    "seoTitle": "Guía Herboristería WotLK Rasganorte (1-75) | Rutas",
+    "seoDescription": "Sube Herboristería 1-75 (350-450 WotLK 3.3.5) en Rasganorte: rutas de Trébol de oro, Lirio atigrado, Lengua de víboris, Flor exánime y Espina de hielo.",
+    "description": "Guía completa de Herboristería de Rasganorte en Wrath of the Lich King (1-75 en Retail / 350-450 en WotLK Classic y 3.3.5). Rutas de Trébol de oro, Lirio atigrado, Lengua de víboris, Flor exánime, Espina de hielo y Loto de escarcha.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Rasganorte",
+      "location": "Dalaran, Tundra Boreal (Fortaleza Denuedo / Bastión Grito de Guerra) y Fiordo Aquilonal",
+      "notes": "En Retail abarca de 1 a 75 y en WotLK Classic / 3.3.5 equivale al tramo 350–450. El Loto de escarcha aparece aleatoriamente junto a otras hierbas de Rasganorte."
+    },
+    "tips": [
+      "Tundra Boreal y Fiordo Aquilonal son perfectas para arrancar recogiendo Trébol de oro y Lirio atigrado cerca de los ríos.",
+      "La Cuenca de Sholazar es la zona más rentable del nivel medio gracias a la densidad de Lengua de víboris.",
+      "En Corona de Hielo y Las Cumbres Tormentosas recolectarás Flor exánime y Espina de hielo, clave para los frascos de banda.",
+      "Empareja Herboristería con Alquimia o Inscripción para ahorrar oro en frascos, pociones y Tinta del mar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se aprende Herboristería de Rasganorte (WotLK)?",
+        "answer": "En Dalaran, Tundra Boreal (Fortaleza Denuedo / Bastión Grito de Guerra) y Fiordo Aquilonal (Valgarde / Campo Venganza)."
+      },
+      {
+        "question": "¿A qué niveles equivale Herboristería de Rasganorte en 3.3.5?",
+        "answer": "El tramo 1–75 de Retail corresponde exactamente al rango 350–450 de Gran Maestro Herborista en WotLK Classic y 3.3.5."
+      },
+      {
+        "question": "¿Dónde se consigue el Loto de escarcha en WotLK?",
+        "answer": "El Loto de escarcha aparece de forma aleatoria como botín adicional al recoger otras plantas de Rasganorte (especialmente Flor exánime y Espina de hielo)."
+      },
+      {
+        "question": "¿Cuál es la mejor zona para farmear Lengua de víboris?",
+        "answer": "La Cuenca de Sholazar concentra la mayor cantidad de nodos de Lengua de víboris de todo Rasganorte."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 25,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 1 – 25: Fiordo Aquilonal y Tundra Boreal</div>Comienza recolectando <strong>Trébol de oro</strong> y <strong>Lirio atigrado</strong> (a lo largo de los ríos y lagos) en <strong>Fiordo Aquilonal</strong> y <strong>Tundra Boreal</strong>.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 25 – 45: Colinas Pardas y Zul'Drak</div>Continúa por <strong>Colinas Pardas</strong> y <strong>Zul'Drak</strong> combinando <strong>Rosa de Talandra</strong> con <strong>Lirio atigrado</strong> para avanzar con rapidez."
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 45 – 60: Cuenca de Sholazar</div>Desplázate a la <strong>Cuenca de Sholazar</strong> para farmear <strong>Lengua de víboris</strong> y <strong>Trébol de oro</strong> en una ruta circular muy cómoda y rentable."
+      },
+      {
+        "min": 60,
         "max": 75,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 75: Rasganorte</div>Recolecta <strong>Trébol de oro</strong> en Tundra Boreal y progresa hacia Cuenca Sholazar.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 60 – 75: Corona de Hielo y Las Cumbres Tormentosas</div>Remata hasta 75 (450 en WotLK 3.3.5) recogiendo <strong>Flor exánime</strong>, <strong>Espina de hielo</strong> y el valioso <strong>Loto de escarcha</strong>.",
+        "routeImage": "/images/routes/generic_herbalism_route.webp"
       }
     ]
   },
