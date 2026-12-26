@@ -564,15 +564,68 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Cocina",
     "maxLevel": 175,
-    "description": "Alimenta al ejército con postres y banquetes de capitán.",
+    "description": "Guía completa para subir Cocina de Kul Tiras / Zandalar del 1 al 175. Sube rápido al principio con Mon’Dazi y platos básicos, aprovecha el Salmón de medianoche en el Festín abundante de capitán y remata los últimos 25 puntos con las recetas de Nazjatar y Mecandria.",
+    "seoTitle": "Guía Cocina Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Cocina de Battle for Azeroth (BfA) del 1 al 175: Mon'Dazi, ingredientes de Kul Tiras y Zandalar, Salmón de medianoche y Festín de capitán.",
+    "trainer": {
+      "name": "Instructores de Cocina de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Compra los ingredientes básicos de vendedor junto al instructor; las recetas de Rango 2 y 3 se compran a los intendentes de facción y en Nazjatar."
+    },
+    "tips": [
+      "Compra ingredientes como Harina de maíz de Kul Tiras o Especias aromáticas directamente al vendedor de suministros de cocina junto al instructor.",
+      "El Salmón de medianoche se pesca en cualquier agua abierta de Kul Tiras o Zandalar y no tiene bancos propios, pero su probabilidad aumenta drásticamente de noche.",
+      "Para completar los últimos 25 puntos (150–175), aprende las recetas de Nazjatar que utilizan Manta raya abisal.",
+      "Combinar Cocina con Pesca BfA te permite subir gastando apenas oro en carne y pescado."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue el Salmón de medianoche?",
+        "answer": "Pescando en cualquier agua abierta de Kul Tiras o Zandalar (sin necesidad de bancos). Aunque cae a cualquier hora, de noche aumenta muchísimo su probabilidad."
+      },
+      {
+        "question": "¿Dónde se aprenden las recetas de 150–175?",
+        "answer": "En los instructores de Cocina de Nazjatar (Mezzamere o Nuevo Hogar) o mediante recetas de Mecandria."
+      },
+      {
+        "question": "¿Cuál es el plato más barato para empezar de 1 a 50?",
+        "answer": "Mon’Dazi y los platos básicos del instructor en Boralus o Dazar’alor, combinando ingredientes de vendedor con pescado común."
+      },
+      {
+        "question": "¿Se puede subir Cocina BfA sin pescar?",
+        "answer": "Sí, comprando el pescado y el Salmón de medianoche en subasta, aunque pescarlo tú mismo ahorra bastante oro."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 175,
+        "max": 50,
         "mats": {
-          "Salmón": 100
+          "Salmón": 30
         },
-        "description": "<div class=\"step-title\">Cocina 1 – 175: BfA</div>Sube con <b>Mon'Dazi</b> y termina con los <b>Festines de Capitán</b> (requieren salmón de medianoche)."
+        "description": "<div class=\"step-title\">Cocina 1 – 50: Recetas iniciales y Mon'Dazi</div>Empieza con las recetas básicas del instructor como <b>Mon'Dazi</b> y platos sencillos de carne o pescado de Kul Tiras y Zandalar."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {
+          "Salmón": 30
+        },
+        "description": "<div class=\"step-title\">Cocina 50 – 100: Comida de estadísticas</div>Combina carne de bestias con pescado local (<b>Pargo de carril</b>, <b>Locha colaroja</b>, <b>Pez gato granmar</b>) y desbloquea recetas de Rango 2."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {
+          "Salmón": 40
+        },
+        "description": "<div class=\"step-title\">Cocina 100 – 150: Salmón de medianoche y Festín de capitán</div>Usa <span class=\"recipe-name\">Salmón de medianoche</span> (se pesca mejor de noche en aguas abiertas de BfA) para preparar <b>Festines abundantes de capitán</b> y platos de Rango 3."
+      },
+      {
+        "min": 150,
+        "max": 175,
+        "mats": {},
+        "description": "<div class=\"step-title\">Cocina 150 – 175: Nazjatar y Mecandria</div>Visita a los instructores de <b>Nazjatar</b> para aprender las recetas finales (con <b>Manta raya abisal</b>) y los platos de <b>Mecandria</b> hasta alcanzar 175."
       }
     ]
   },

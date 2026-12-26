@@ -455,19 +455,62 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Pesca",
     "maxLevel": 175,
-    "description": "Pesca en las turbulentas aguas de Kul Tiras y Zandalar.",
+    "description": "Guía completa para subir Pesca de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Incluye los peces de costa y río, la mecánica real del Salmón de medianoche (aguas abiertas, mayor tasa por la noche), Nazjatar y los peces secretos de Mecandria.",
+    "seoTitle": "Guía Pesca Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Pesca de Battle for Azeroth (BfA) del 1 al 175: mejores peces de Kul Tiras y Zandalar, Salmón de medianoche, Nazjatar y peces de Mecandria.",
+    "trainer": {
+      "name": "Instructores de Pesca de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Aprende Pesca de Kul Tiras o Zandalar en el puerto de tu capital; en Nazjatar puedes seguir subiendo hasta 175 y en Mecandria desbloqueas una diaria de peces secretos."
+    },
+    "tips": [
+      "El Salmón de medianoche no tiene bancos propios: se pesca en cualquier agua abierta de Kul Tiras o Zandalar, con una probabilidad mucho más alta durante la noche.",
+      "Mientras pescas en las costas de Kul Tiras y Zandalar tienes una pequeña probabilidad de conseguir la montura acuática Raya abisal granmar.",
+      "Al llegar a 150 viaja a Nazjatar para pescar Manta raya abisal y llegar a 175.",
+      "En Mecandria puedes desbloquear una misión diaria de peces secretos con recompensas cosméticas y un juguete."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde aparecen los bancos de Salmón de medianoche?",
+        "answer": "En realidad no existen bancos propios de Salmón de medianoche: se pesca al azar en cualquier agua abierta de Kul Tiras o Zandalar, especialmente durante la noche del servidor."
+      },
+      {
+        "question": "¿Cómo se consigue la montura Raya abisal granmar?",
+        "answer": "Tiene una probabilidad baja al pescar en aguas costeras de Kul Tiras o Zandalar; también suele aparecer en la casa de subastas."
+      },
+      {
+        "question": "¿Dónde se pesca Manta raya abisal?",
+        "answer": "En las costas y ríos interiores de Nazjatar (parche 8.2), muy útil tanto para subir de 150 a 175 como para Cocina de Nazjatar."
+      },
+      {
+        "question": "¿Qué tiene de especial la pesca en Mecandria?",
+        "answer": "Además de pescar Pez globo espinoso, cuenta con una colección de peces secretos que otorgan progreso en una misión diaria de la isla."
+      }
+    ],
     "steps": [
       {
         "min": 1,
         "max": 50,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 1 – 50: Costas</div>Pesca <b>Beso de polen</b> y <b>Pescado de arena lazuli</b>."
+        "description": "<div class=\"step-title\">Pesca 1 – 50: Costas de Kul Tiras y Zandalar</div>Pesca <b>Pargo de carril</b>, <b>Pez gato granmar</b> y <b>Perca de arena</b> en las playas y puertos de Boralus, Estrecho de Tiragarde y Zuldazar."
       },
       {
         "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 50 – 100: Ríos y aguas interiores</div>Recorre Drustvar, Valle Canto Tormenta y Nazmir pescando <b>Locha colaroja</b>, <b>Frenesí de aguaviscosa</b> y <b>Pez aguja de Tiragarde</b>."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Pesca 100 – 150: Salmón de medianoche y misiones de mundo</div>Pesca en cualquier agua abierta de Kul Tiras o Zandalar (el <b>Salmón de medianoche</b> no tiene bancos propios, pero aumenta mucho su tasa de noche) y completa misiones de mundo de pesca."
+      },
+      {
+        "min": 150,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Pesca 50 – 175: Salmón de Medianoche</div>Los bancos de salmón solo aparecen de noche."
+        "description": "<div class=\"step-title\">Pesca 150 – 175: Nazjatar y Mecandria</div>Pesca <b>Manta raya abisal</b> en <b>Nazjatar</b> hasta llegar a 175 y visita <b>Mecandria</b> para capturar <b>Pez globo espinoso</b> y peces secretos."
       }
     ]
   },

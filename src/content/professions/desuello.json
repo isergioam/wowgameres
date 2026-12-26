@@ -502,14 +502,63 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Desuello",
     "maxLevel": 175,
-    "description": "Desuello en BfA.",
+    "description": "Rutas completas de Desuello en Battle for Azeroth (1–175) por Kul Tiras, Zandalar y Nazjatar. Aprende dónde farmear Cuero burdo, Escama brillante, Hueso manchado de sangre, Pellejo de tempestad y Cuero pulido hasta alcanzar el nivel máximo.",
+    "seoTitle": "Guía Desuello BfA (1-175): Rutas Kul Tiras | WOWGamerES",
+    "seoDescription": "Rutas de Desuello en BfA (1-175): Cuero burdo, Escama brillante, Pellejo de tempestad y Cuero pulido en Zuldazar, Drustvar, Vol'dun y Nazjatar.",
+    "trainer": {
+      "name": "Instructores de Desuello de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Desbloquea Rangos 2 y 3 con el instructor y en misiones de mundo de Desuello; al llegar a 150 aprende el desuello de Cuero pulido y Escama pulida en Nazjatar."
+    },
+    "tips": [
+      "Aplica el encantamiento de guantes Desuello de Kul Tiras / Zandalar para desollar cadáveres mucho más rápido al farmear en grupo o en solitario.",
+      "El Cuero pulido y la Escama pulida del tramo 150–175 solo se obtienen desollando bestias y criaturas marinas en Nazjatar.",
+      "Conserva todo el Cuero burdo y el Hueso manchado de sangre si piensas subir Peletería BfA (consume más de 2.300 cueros).",
+      "Completa las misiones de mundo de Desuello de BfA cuando aparezcan para desbloquear Rangos 2 y 3 y aumentar las pieles por cadáver."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se consigue Cuero burdo y Hueso manchado de sangre rápido?",
+        "answer": "En los campos de bestias y jabalíes de Drustvar, los dinosaurios de Zuldazar y las manadas del Estrecho de Tiragarde."
+      },
+      {
+        "question": "¿Dónde se farmea Cuero pulido para el tramo 150–175?",
+        "answer": "Exclusivamente en Nazjatar, desollando bestias marinas, rayas y cangrejos tras aprender la técnica en el instructor de la zona."
+      },
+      {
+        "question": "¿Sirve algún encantamiento para acelerar Desuello en BfA?",
+        "answer": "Sí, los encantamientos de guantes Desuello de Kul Tiras y Desuello de Zandalar reducen mucho el tiempo de canalización."
+      },
+      {
+        "question": "¿Qué profesión aprovecha mejor Desuello de BfA?",
+        "answer": "Peletería de Kul Tiras / Zandalar, ya que consume todos los tipos de cuero, hueso y escama de la expansión."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/generic_skinning_route.png",
+        "description": "<div class=\"step-title\">Desuello 1 – 50: Estrecho de Tiragarde y Zuldazar</div>Desuella bestias y dinosaurios iniciales para reunir <b>Cuero burdo</b>, <b>Escama brillante</b> y <b>Hueso manchado de sangre</b>."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 50 – 100: Drustvar y Nazmir</div>Caza jabalíes, lobos y bestias de pantano en estas zonas de altísima densidad para subir rápidamente tus rangos de desuello."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Desuello 100 – 150: Vol'dun y Valle Canto Tormenta</div>Farmea manadas de bestias para conseguir <b>Pellejo de tempestad</b> y <b>Escama brumosa</b> en abundancia."
+      },
+      {
+        "min": 150,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Desuello 1 – 175: BfA</div>Desuella en Zuldazar y Drustvar.",
-        "routeImage": "/images/routes/generic_skinning_route.png"
+        "description": "<div class=\"step-title\">Desuello 150 – 175: Nazjatar</div>Aprende las técnicas de <b>Nazjatar</b> y desuella bestias marinas para obtener <b>Cuero pulido</b> y <b>Escama pulida</b> hasta llegar a 175."
       }
     ]
   },

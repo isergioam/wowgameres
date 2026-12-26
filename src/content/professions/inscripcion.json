@@ -600,7 +600,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Inscripción",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Inscripción (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía de nivelación de Inscripción de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Usa Molido en masa con hierbas baratas de BfA para producir Tinta escarlata y ultramarina, fabrica Contratos de facción y remata hasta 175 con Tinta bermellón de Zin’anthid en Nazjatar.",
+    "seoTitle": "Guía Inscripción BfA (1-175): Contratos | WOWGamerES",
+    "seoDescription": "Sube Inscripción de Battle for Azeroth (BfA) del 1 al 175: molido en masa, Tinta escarlata y ultramarina, Contratos de facción y Tinta bermellón.",
+    "trainer": {
+      "name": "Instructores de Inscripción de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Las recetas de Contratos de facción (Rango 2) se compran a los intendentes de reputación de BfA, y la Tinta bermellón se aprende en Nazjatar."
+    },
+    "tips": [
+      "Usa Molido en masa con la hierba más económica de Kul Tiras o Zandalar (suele ser Brotarrío, Musgo estelar o Tallomar) para ahorrar cientos de clics y oro.",
+      "Compra Papiro ligero y Agua destilada únicamente al vendedor de suministros de inscripción junto al instructor.",
+      "Los Contratos de facción del tramo 85–140 permiten ganar reputación extra al completar misiones de mundo de BfA y siguen vendiéndose bien.",
+      "En Nazjatar, moler Zin’anthid te da Pigmento bermellón para producir Tinta bermellón y cerrar fácilmente de 145 a 175."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué hierba de BfA es mejor para hacer Molido en masa?",
+        "answer": "Cualquiera de las hierbas comunes de Kul Tiras y Zandalar rinde los mismos pigmentos ultramarino, escarlata y verdoso; elige simplemente la más barata en tu reino."
+      },
+      {
+        "question": "¿Dónde se compran los Contratos de facción de Rango 2?",
+        "answer": "En los intendentes de cada facción de Kul Tiras y Zandalar (Almirantazgo de la Casa Valiente, Orden de Ascuas, Imperio Zandalari, etc.)."
+      },
+      {
+        "question": "¿Cómo se obtiene la Tinta bermellón del tramo 145–175?",
+        "answer": "Moliendo Zin’anthid (hierba exclusiva de Nazjatar) y aprendiendo la receta de Tinta bermellón en los instructores de Nazjatar."
+      },
+      {
+        "question": "¿Cómo conseguir los 5 Expulsom para los Naipes de la Luna Negra?",
+        "answer": "Desguazando cualquier objeto de BfA en el Chatarrero de Boralus o Dazar’alor (o usando el paso alternativo de Contratos)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

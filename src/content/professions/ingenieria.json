@@ -904,7 +904,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Ingeniería",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Ingeniería (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía completa para subir Ingeniería de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Desde FRITO y Reorganizador de atuendo hasta el Descombobulador de Nazjatar, destacando el teletransporte de Kul Tiras/Zandalar y la codiciada montura Meca-mogul Mk2.",
+    "seoTitle": "Guía Ingeniería Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Guía de Ingeniería Battle for Azeroth (BfA) 1-175: Monelita, Plata de tormenta, Osmenita, Expulsom, montura Meca-mogul Mk2 y teletransportes.",
+    "trainer": {
+      "name": "Instructores de Ingeniería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Compra Cartuchos explosivos químicos y Cableado aislado siempre al vendedor junto al instructor; las recetas finales de 145–175 se aprenden en Nazjatar."
+    },
+    "tips": [
+      "Compra todo el Cableado aislado y los Cartuchos explosivos químicos directamente al vendedor de suministros de Ingeniería junto al instructor.",
+      "Aprende el esquema del Generador de agujeros de gusano: Kul Tiras y Zandalar para teletransportarte al instante entre los mapas de BfA.",
+      "Una vez subas Ingeniería, puedes farmear el esquema de la montura Meca-mogul Mk2 del jefe final de VETA MADRE (Mítico) junto a sus piezas mecánicas.",
+      "Para conseguir los 55 Expulsom del paso 145–175, desguaza brazales verdes de tela/cuero/monelita en el Chatarrero de tu capital."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se fabrica la montura Meca-mogul Mk2?",
+        "answer": "El esquema cae en el jefe final de VETA MADRE en dificultad Mítica (y los componentes especiales también se obtienen allí y de otros enemigos mecánicos)."
+      },
+      {
+        "question": "¿Dónde compro Cableado aislado y Cartuchos explosivos químicos?",
+        "answer": "En el vendedor de suministros situado justo al lado del instructor de Ingeniería en Boralus o Dazar’alor."
+      },
+      {
+        "question": "¿Cómo consigo Expulsom rápido para el tramo de Nazjatar?",
+        "answer": "Fabricando brazales verdes de Sastrería (Lino espuma de marea) o Peletería (Cuero burdo) y metiéndolos en el Chatarrero."
+      },
+      {
+        "question": "¿Dónde se aprende el Descombobulador de 145–175?",
+        "answer": "En los instructores y vendedores de Ingeniería de Nazjatar (Mezzamere o Nuevo Hogar)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

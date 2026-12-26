@@ -507,14 +507,63 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Minería",
     "maxLevel": 175,
-    "description": "Minería en Kul Tiras y Zandalar.",
+    "description": "Rutas completas de Minería en Battle for Azeroth (1–175) con mapa de recolección. Aprende dónde picar Mena de monelita, Mena de plata de tormenta, Mena de platino y Mena de osmenita en Nazjatar, y desbloquea los Rangos 2 y 3 para maximizar cada filón.",
+    "seoTitle": "Guía Minería BfA (1-175): Rutas y Osmenita | WOWGamerES",
+    "seoDescription": "Rutas de Minería BfA (1-175) con mapa: Mena de monelita, Plata de tormenta, Platino en Kul Tiras y Zandalar, y Mena de osmenita en Nazjatar.",
+    "trainer": {
+      "name": "Instructores de Minería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Los Rangos 2 y 3 de Monelita, Plata de tormenta y Platino se desbloquean con misiones y misiones de mundo; al llegar a 150 aprende Minería de Osmenita en Nazjatar."
+    },
+    "tips": [
+      "Aplica el encantamiento de guantes Minería de Kul Tiras / Zandalar para picar filones mucho más rápido.",
+      "Los Estribos endurecidos con monelita (de Herrería) te permiten recolectar menas sin desmontar en Kul Tiras y Zandalar.",
+      "A nivel 150 viaja a Nazjatar para aprender Minería de Osmenita y alcanzar 175 recorriendo los acantilados marinos.",
+      "Empareja Minería con Herrería, Ingeniería o Joyería (prospectando menas en bruto) para ahorrar oro."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se encuentra la Mena de osmenita?",
+        "answer": "Exclusivamente en Nazjatar (parche 8.2), sobre todo a lo largo de paredes rocosas, cuevas y bordes de coral."
+      },
+      {
+        "question": "¿Cuál es el mineral más raro de Kul Tiras y Zandalar?",
+        "answer": "La Mena de platino, que aparece en menor proporción en las zonas montañosas y acantilados y se busca especialmente para prospección de Ojo de kraken."
+      },
+      {
+        "question": "¿Hace falta fundir las menas en Battle for Azeroth?",
+        "answer": "No. Todas las profesiones de BfA trabajan directamente con Monelita, Plata de tormenta, Platino y Osmenita en bruto."
+      },
+      {
+        "question": "¿Cómo se desbloquean los Rangos 2 y 3 de Minería?",
+        "answer": "A través de misiones en el instructor de Boralus/Dazar’alor y misiones de mundo de Minería en ambos continentes."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/bfa_mining.png",
+        "description": "<div class=\"step-title\">Minería 1 – 50: Estrecho de Tiragarde y Zuldazar</div>Mina <strong>Mena de monelita</strong> en las costas, caminos y colinas de estas zonas iniciales para sumar tus primeros 50 puntos."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 50 – 100: Drustvar, Nazmir y Vol'dun</div>Recorre las zonas rocosas para recolectar <strong>Mena de plata de tormenta</strong> y activar tus misiones de Rango 2 y 3."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Minería 100 – 150: Valle Canto Tormenta y vetas ricas</div>Busca nodos de <strong>Mena de platino</strong> en las cordilleras y acantilados de Kul Tiras y Zandalar."
+      },
+      {
+        "min": 150,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 175: BfA</div>Mina en Zuldazar o Estrecho de Tiragarde.",
-        "routeImage": "/images/routes/bfa_mining.png"
+        "description": "<div class=\"step-title\">Minería 150 – 175: Nazjatar</div>Aprende la técnica de <strong>Mena de osmenita</strong> en <b>Nazjatar</b> y recorre sus paredes marinas hasta llegar a 175."
       }
     ]
   },

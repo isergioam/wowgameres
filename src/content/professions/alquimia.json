@@ -877,7 +877,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Alquimia",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Alquimia (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía completa para subir Alquimia de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Abarca desde pociones costeras y frascos con Alga de ancla hasta las pociones abisales con Zin’anthid en Nazjatar (145–175), además de la herramienta de profesión Esfera de transmutación de Silas.",
+    "seoTitle": "Guía Alquimia Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Alquimia de Battle for Azeroth (BfA) del 1 al 175: Polen de sirena, Brotarrío, Alga de ancla, Zin'anthid en Nazjatar y Esfera de Silas.",
+    "trainer": {
+      "name": "Instructores de Alquimia de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Aprende Alquimia de Kul Tiras en el Mercado de Vientos Alisios (Boralus) o de Zandalar en la Terraza de los Artesanos (Dazar'alor). Al llegar a 145–150, visita a los instructores de Nazjatar."
+    },
+    "tips": [
+      "Desbloquea los Rangos 2 y 3 de las pociones costeras y los frascos con las reputaciones de BfA para gastar muchas menos hierbas.",
+      "Alga de ancla es una hierba rara que comparte punto de aparición con el resto de plantas de Kul Tiras y Zandalar; revisa también «Transmutar: hierbas a anclas».",
+      "Al alcanzar nivel 150 completa la cadena de la herramienta Esfera de transmutación de Silas: te otorga procs extra de pociones y una piedra curativa/transmutación.",
+      "Para el tramo final (145–175), acude a Nazjatar para aprender las recetas abisales con Zin’anthid."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde están los instructores de Alquimia de BfA?",
+        "answer": "La Alianza los encuentra en Boralus (Mercado de Vientos Alisios) y la Horda en Dazar’alor (Terraza de los Artesanos). El tramo final se aprende en Nazjatar (Mezzamere o Nuevo Hogar)."
+      },
+      {
+        "question": "¿Cómo se consigue la Esfera de transmutación de Silas?",
+        "answer": "Al llegar a Alquimia de Kul Tiras/Zandalar 150 se activa una cadena de misiones especial que desbloquea esta herramienta de profesión."
+      },
+      {
+        "question": "¿Dónde se consigue Zin’anthid para el tramo 145–175?",
+        "answer": "Es una hierba exclusiva de Nazjatar que crece por todo el lecho marino, corales y caminos de la zona."
+      },
+      {
+        "question": "¿Por qué es tan importante Alga de ancla en BfA?",
+        "answer": "Se usa en todos los frascos de profundidades infinitas y en el caldero de banda; puedes obtenerla recolectando o mediante la transmutación diaria de Alquimia."
+      }
+    ],
     "steps": [
       {
         "min": 1,

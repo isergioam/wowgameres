@@ -919,7 +919,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Encantamiento",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Encantamiento (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía de nivelación de Encantamiento de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Aprende a combinar Polvo lúgubre, Fragmento umbrío, Cristal velado y Expulsom hasta los cetros de Nazjatar, y aprovecha la herramienta de profesión Vara de encantador de Iwen.",
+    "seoTitle": "Guía Encantamiento BfA (1-175): Expulsom | WOWGamerES",
+    "seoDescription": "Guía de Encantamiento BfA (1-175): Polvo lúgubre, Fragmento umbrío, Cristal velado, Expulsom, Vara de Iwen y cetros de Nazjatar paso a paso.",
+    "trainer": {
+      "name": "Instructores de Encantamiento de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Aprende las recetas base en Boralus o Dazar'alor; los Rangos 2 y 3 de los cetros de Combatiente déspota (145–175) se desbloquean en Nazjatar y con Marcas de Honor."
+    },
+    "tips": [
+      "Para conseguir los 55 Expulsom del tramo 145–175 de la forma más barata, fabrica brazales verdes de Sastrería o Peletería y desguázalos en el Chatarrero de tu capital.",
+      "A nivel 150 desbloqueas la cadena de la herramienta Vara de encantador de Iwen, que aumenta la cantidad de materiales obtenidos al desencantar objetos de BfA.",
+      "Limpiar bandas antiguas de Battle for Azeroth te proporciona gratis decenas de Cristales velados, Fragmentos umbríos y Polvo lúgubre.",
+      "Desbloquea las fórmulas de Rango 2 y 3 en los intendentes de reputación de BfA y con Marcas de Honor antes de fabricar en masa."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo se consigue Expulsom para el tramo 145–175?",
+        "answer": "Desguazando equipo de BfA en el Chatarrero de Boralus o Dazar’alor. El método más barato es crear brazales verdes de Lino espuma de marea (Sastrería) o Cuero burdo (Peletería)."
+      },
+      {
+        "question": "¿Qué ventaja da la Vara de encantador de Iwen?",
+        "answer": "Es la herramienta de profesión de Encantamiento en BfA (nivel 150): aumenta el botín al desencantar objetos de BfA y permite activar gólems encantados."
+      },
+      {
+        "question": "¿Dónde se compran los Rangos 2 y 3 de los cetros de Combatiente déspota?",
+        "answer": "El Rango 1 se aprende en Nazjatar y los Rangos 2 y 3 se compran a los intendentes de JcJ en Boralus/Dazar’alor usando Marcas de Honor."
+      },
+      {
+        "question": "¿Dónde farmear Cristal velado barato?",
+        "answer": "Desencantando el equipo épico que cae al limpiar bandas antiguas de BfA en solitario (Uldir, Batalla de Dazar’alor, Palacio Eterno o Ny’alotha)."
+      }
+    ],
     "steps": [
       {
         "min": 1,

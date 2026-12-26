@@ -1011,7 +1011,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Herrería",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Herrería (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía paso a paso de Herrería de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Reutiliza el Chatarrero para recuperar materiales y sacar Expulsom, avanza con Plata de tormenta y Osmenita en Nazjatar, y desbloquea la herramienta Martillo de forja de Khaz’gorian.",
+    "seoTitle": "Guía Herrería Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Herrería de Battle for Azeroth (BfA) del 1 al 175: Mena de monelita, Plata de tormenta, Osmenita, Expulsom, Chatarrero y Martillo Khaz'gorian.",
+    "trainer": {
+      "name": "Instructores de Herrería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Compra los planos base en Boralus/Dazar'alor; los Rangos 2 y 3 de Combatiente siniestro y déspota se desbloquean con Marcas de Honor y en Nazjatar."
+    },
+    "tips": [
+      "Mete en el Chatarrero de tu capital todas las piezas de monelita que fabriques del 1 al 85: recuperarás parte del mineral y sacarás Expulsom para el tramo 115–175.",
+      "Compra Flujo elemental y Flujo duradero directamente al vendedor junto al instructor (nunca inflados en subasta).",
+      "Al llegar a nivel 150 puedes fabricar el Martillo de forja de Khaz’gorian, que te permite reparar equipo en cualquier lugar y añade probabilidad de Indestructible al forjar.",
+      "Los Estribos endurecidos con monelita son muy útiles si recolectas hierbas o menas en Kul Tiras y Zandalar sin desmontar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo consigo Expulsom para los tramos 115–175?",
+        "answer": "Desguazando el equipo de BfA que fabricas en el Chatarrero de Boralus o Dazar’alor (especialmente brazales baratos de monelita, tela o cuero)."
+      },
+      {
+        "question": "¿Dónde se aprende Guardabrazos de Combatiente déspota?",
+        "answer": "En el instructor de Herrería de Nazjatar (Rango 1) y con Marcas de Honor en el intendente JcJ de tu capital (Rangos 2 y 3)."
+      },
+      {
+        "question": "¿Qué hace la herramienta Martillo de forja de Khaz’gorian?",
+        "answer": "Repara al instante todo tu equipo equipado sin coste de oro y ofrece una probabilidad de añadir el atributo Indestructible a las piezas de placas que forjes."
+      },
+      {
+        "question": "¿Dónde farmear Mena de osmenita?",
+        "answer": "Exclusivamente en Nazjatar (parche 8.2), recorriendo los acantilados y muros marinos."
+      }
+    ],
     "steps": [
       {
         "min": 1,

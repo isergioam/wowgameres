@@ -527,14 +527,63 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Herboristería",
     "maxLevel": 175,
-    "description": "Recolección en Kul Tiras y Zandalar.",
+    "description": "Rutas completas de Herboristería en Battle for Azeroth (1–175) por Kul Tiras, Zandalar y Nazjatar. Descubre dónde crece cada hierba (Brotarrío, Polen de sirena, Musgo estelar, Tallomar, Mordisco de Akunda, Beso gélido, Alga de ancla y Zin’anthid).",
+    "seoTitle": "Guía Herboristería BfA (1-175): Rutas | WOWGamerES",
+    "seoDescription": "Rutas de Herboristería BfA (1-175): Brotarrío, Polen de sirena, Musgo estelar, Tallomar, Beso gélido, Alga de ancla y Zin'anthid en Nazjatar.",
+    "trainer": {
+      "name": "Instructores de Herboristería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Desbloquea Rangos 2 y 3 con el instructor y en misiones de mundo; al llegar a 150 aprende la recolección de Zin'anthid en Nazjatar."
+    },
+    "tips": [
+      "Aplica el encantamiento de guantes Herboristería de Kul Tiras / Zandalar para recoger mucho más rápido, y usa un Gólem aéreo o equipo de montura si quieres recoger sin desmontar.",
+      "El Alga de ancla es una hierba rara que no tiene ruta propia: comparte los puntos de aparición de cualquier hierba común en Kul Tiras y Zandalar.",
+      "A partir de nivel 150 dirígete a Nazjatar para aprender la técnica de Zin’anthid y recorrer los corales hasta 175.",
+      "Combina Herboristería con Alquimia o Inscripción (molido en masa) para aprovechar todas tus plantas sin depender de la casa de subastas."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde crece el Alga de ancla en Battle for Azeroth?",
+        "answer": "Puede aparecer de forma aleatoria sustituyendo cualquier nodo normal de hierba (Brotarrío, Polen de sirena, Tallomar, Beso gélido, etc.) en Kul Tiras y Zandalar."
+      },
+      {
+        "question": "¿Dónde se farmea Zin’anthid?",
+        "answer": "Exclusivamente en Nazjatar (parche 8.2), especialmente en las zonas de coral y alrededor de los caminos del sur y este del mapa."
+      },
+      {
+        "question": "¿Dónde encuentro Mordisco de Akunda y Beso gélido?",
+        "answer": "Mordisco de Akunda crece en las dunas y oasis de Vol’dun; Beso gélido en las montañas y zonas frías de Drustvar."
+      },
+      {
+        "question": "¿Cómo se desbloquean los Rangos 2 y 3 de recolección?",
+        "answer": "Con misiones de recolección en Boralus / Dazar’alor y misiones de mundo de Herboristería repartidas por Kul Tiras y Zandalar."
+      }
+    ],
     "steps": [
       {
         "min": 1,
+        "max": 50,
+        "mats": {},
+        "routeImage": "/images/routes/generic_herbalism_route.png",
+        "description": "<div class=\"step-title\">Herboristería 1 – 50: Estrecho de Tiragarde y Zuldazar</div>Recolecta <strong>Brotarrío</strong> junto a los ríos, <strong>Polen de sirena</strong> cerca de árboles y <strong>Musgo estelar</strong> en ruinas y muros."
+      },
+      {
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 50 – 100: Valle Canto Tormenta, Nazmir y Vol'dun</div>Recoge <strong>Tallomar</strong> en las costas y <strong>Mordisco de Akunda</strong> en las arenas y oasis de <b>Vol'dun</b>."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Herboristería 100 – 150: Drustvar y Alga de ancla</div>Recorre las montañas nevadas de <b>Drustvar</b> para recolectar <strong>Beso gélido</strong> y presta atención a los nodos raros de <strong>Alga de ancla</strong>."
+      },
+      {
+        "min": 150,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Herboristería 1 – 175: BfA</div>Recolecta <strong>Beso de polen y Tallo de río</strong>.",
-        "routeImage": "/images/routes/generic_herbalism_route.png"
+        "description": "<div class=\"step-title\">Herboristería 150 – 175: Nazjatar</div>Aprende la técnica de <strong>Zin'anthid</strong> en <b>Nazjatar</b> y recorre sus corales y caminos hasta alcanzar el nivel 175."
       }
     ]
   },

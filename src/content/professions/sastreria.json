@@ -748,7 +748,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Sastrería",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Sastrería (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía completa para subir Sastrería de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Aprovecha las vendas de lino espuma de marea (1–60), Satén de mar profundo bordado y los brazales de Nazjatar (150–175), además de las Bolsas de mar profundo de 30 y 32 casillas.",
+    "seoTitle": "Guía Sastrería Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Sastrería de Battle for Azeroth (BfA) del 1 al 175: Lino espuma de marea, Satén de mar profundo, Tejido marino dorado en Nazjatar y Expulsom.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Compra Hilo de nailon siempre al vendedor junto al instructor; al llegar a 150 aprende las recetas de Tejido marino dorado en Nazjatar y la herramienta Hilo sincronizado temporal."
+    },
+    "tips": [
+      "Fabrica brazales verdes de Lino espuma de marea y mételos en el Chatarrero de tu capital: es el método más barato de todo BfA para conseguir los 45 Expulsom del tramo final.",
+      "Compra todo el Hilo de nailon directamente al vendedor de suministros de Sastrería junto al instructor.",
+      "Con Sastrería de BfA puedes fabricar Bolsa de mar profundo (30 casillas) y Bolsa de mar profundo bordada (32 casillas), muy útiles para tus personajes secundarios.",
+      "El Tejido marino dorado del tramo 150–175 cae de nagas y enemigos humanoides en Nazjatar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Cómo conseguir los 45 Expulsom para el tramo 150–175?",
+        "answer": "Fabricando brazales verdes de Lino espuma de marea y desguazándolos en el Chatarrero de Boralus o Dazar’alor (cada lote devuelve Expulsom con un coste muy bajo)."
+      },
+      {
+        "question": "¿Dónde se farmea Tejido marino dorado?",
+        "answer": "Exclusivamente en Nazjatar, matando nagas y enemigos humanoides (con la pasiva de tela de Sastrería de BfA obtienes mucha más cantidad)."
+      },
+      {
+        "question": "¿Para qué sirve el Hilo sincronizado temporal?",
+        "answer": "Es la herramienta de profesión de Sastrería en BfA (nivel 150): aumenta el botín de tela en Kul Tiras/Zandalar y permite reparar ropa."
+      },
+      {
+        "question": "¿Qué bolsas se fabrican con Sastrería de BfA?",
+        "answer": "La Bolsa de mar profundo (30 casillas) y la Bolsa de mar profundo bordada (32 casillas), ambas muy prácticas para equipar alters."
+      }
+    ],
     "steps": [
       {
         "min": 1,

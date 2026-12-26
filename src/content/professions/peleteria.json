@@ -1050,7 +1050,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Peletería",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Peletería (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía completa para subir Peletería de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Aprovecha Cuero burdo, Hueso manchado de sangre, Bardas de cuero burdo, Tambores de La Vorágine y cierra hasta 175 con Cuero pulido en Nazjatar.",
+    "seoTitle": "Guía Peletería Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Sube Peletería de Battle for Azeroth (BfA) del 1 al 175: Cuero burdo, Hueso manchado de sangre, Tambores de La Vorágine y Cuero pulido en Nazjatar.",
+    "trainer": {
+      "name": "Instructores de Peletería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Compra Hilo de nailon y Aceite de ámbar para curtir al vendedor junto al instructor; las recetas de Cuero pulido (150–175) se aprenden en Nazjatar."
+    },
+    "tips": [
+      "Las Bardas de cuero burdo (evitan ser aturdido en montura) y los Tambores de La Vorágine (Celeridad de grupo) tienen utilidad práctica y venta en subasta.",
+      "Mete los guardabrazos y espaldares verdes de los primeros tramos en el Chatarrero para recuperar parte de los materiales y conseguir Expulsom.",
+      "Compra Aceite de ámbar para curtir e Hilo de nailon únicamente al vendedor de suministros de peletería.",
+      "Empareja Peletería con Desuello en Drustvar, Zuldazar y Nazjatar para reducir drásticamente el gasto en Cuero burdo y Cuero pulido."
+    ],
+    "faqs": [
+      {
+        "question": "¿Dónde se consigue el Cuero pulido del paso 150–175?",
+        "answer": "Desollando bestias marinas en Nazjatar tras aprender la técnica correspondiente en el instructor de la zona, o en la casa de subastas."
+      },
+      {
+        "question": "¿Para qué sirve la Barda de cuero burdo?",
+        "answer": "Es un consumible de montura de BfA que impide que los enemigos te aturdan y desmonten al cabalgar por el mundo abierto."
+      },
+      {
+        "question": "¿Dónde compro Hilo de nailon y Aceite de ámbar para curtir?",
+        "answer": "Directamente en el vendedor de suministros junto al instructor de Peletería en Boralus o Dazar’alor."
+      },
+      {
+        "question": "¿Qué hago con el equipo verde sobrante de 1–50?",
+        "answer": "Desguázalo en el Chatarrero de tu capital para obtener Expulsom y recuperar materiales, o desencántalo si tienes Encantamiento."
+      }
+    ],
     "steps": [
       {
         "min": 1,

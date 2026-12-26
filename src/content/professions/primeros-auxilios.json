@@ -517,13 +517,44 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Primeros Auxilios",
     "maxLevel": 0,
-    "description": "La profesión fue retirada y sus funciones movidas a Sastrería.",
+    "description": "En Battle for Azeroth (parche 8.0), Blizzard eliminó definitivamente Primeros Auxilios como profesión secundaria independiente y trasladó todas las vendas (como Venda de lino espuma de marea) a Sastrería de Kul Tiras / Zandalar.",
+    "seoTitle": "Primeros Auxilios en BfA: Cambio a Sastrería | WOWGamerES",
+    "seoDescription": "Qué pasó con Primeros Auxilios en Battle for Azeroth (BfA): profesión eliminada y recetas de vendas integradas en Sastrería de Kul Tiras y Zandalar.",
+    "trainer": {
+      "name": "Instructores de Sastrería de Kul Tiras / Zandalar (Sustituto)",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda)",
+      "notes": "Desde Battle for Azeroth ya no existen instructores ni rango de Primeros Auxilios; las vendas se aprenden directamente en el instructor de Sastrería."
+    },
+    "tips": [
+      "Para fabricar vendas de Battle for Azeroth ahora debes aprender Sastrería de Kul Tiras (Boralus) o de Zandalar (Dazar’alor).",
+      "La receta equivalente es Venda de lino espuma de marea, muy barata y excelente para subir Sastrería del 1 al 60.",
+      "Todos los antiguos logros exclusivos de Primeros Auxilios pasaron a la pestaña de Proezas de fuerza / Legado.",
+      "Si buscas curación de combate para cualquier clase sin ser sastre, recurre a las pociones costeras y abisales de Alquimia BfA."
+    ],
+    "faqs": [
+      {
+        "question": "¿Por qué el nivel máximo aparece en 0 en BfA?",
+        "answer": "Porque con el lanzamiento de Battle for Azeroth Blizzard retiró Primeros Auxilios como profesión independiente y ya no existe una barra de habilidad para esta expansión."
+      },
+      {
+        "question": "¿Dónde puedo aprender las vendas de BfA ahora?",
+        "answer": "En los instructores de Sastrería de Boralus (Alianza) y Dazar’alor (Horda), donde aparecen las recetas de Venda de lino espuma de marea."
+      },
+      {
+        "question": "¿Se perdieron mis logros antiguos de Primeros Auxilios?",
+        "answer": "No; los logros que ya tenías se conservaron en tu cuenta dentro de la categoría de Legado / Proezas de fuerza."
+      },
+      {
+        "question": "¿Qué alternativa hay para curarse sin ser Sastre?",
+        "answer": "Las pociones de sanación costera y pociones de sanación abisal fabricadas con Alquimia BfA (o compradas en la casa de subastas)."
+      }
+    ],
     "steps": [
       {
         "min": 0,
         "max": 0,
         "mats": {},
-        "description": "<div class=\"step-title\">Legado:</div><br>A partir de BfA, si quieres fabricar vendas deberás aprender la profesión de <div class=\"step-title\">Sastrería</div>. Esta página queda como registro histórico para los jugadores de Retail."
+        "description": "<div class=\"step-title\">Legado:</div><br>A partir de Battle for Azeroth, si quieres fabricar vendas (como <span class=\"recipe-name\">Venda de lino espuma de marea</span>) deberás aprender la profesión de <strong>Sastrería</strong>. Esta página queda como registro histórico para los jugadores de Retail."
       }
     ]
   }

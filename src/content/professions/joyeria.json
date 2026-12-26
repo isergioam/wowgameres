@@ -650,7 +650,38 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Joyería",
     "maxLevel": 175,
-    "description": "Guía de nivelación de Joyería (1-175) en Battle for Azeroth (BfA) de World of Warcraft.",
+    "description": "Guía completa para subir Joyería de Kul Tiras / Zandalar (Battle for Azeroth) del 1 al 175. Prospecta menas de monelita, plata de tormenta, platino y osmenita para tallar gemas comunes, Amatista marina y Ojo de kraken, y desbloquea la Lente de enfoque de joyero.",
+    "seoTitle": "Guía Joyería Battle for Azeroth BfA (1-175) | WOWGamerES",
+    "seoDescription": "Guía de Joyería Battle for Azeroth (BfA) 1-175: Prospección de Monelita y Osmenita, Amatista marina, Ojo de kraken, Nazjatar y Lente de enfoque.",
+    "trainer": {
+      "name": "Instructores de Joyería de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda) · Nazjatar (150–175)",
+      "notes": "Aprende Joyería en Boralus o Dazar'alor y visita Nazjatar al llegar a 150 para desbloquear la prospección de Osmenita y las gemas de 150–175."
+    },
+    "tips": [
+      "Prospectar Mena de monelita, Plata de tormenta, Platino y Osmenita suele resultar más económico que comprar Amatista marina y otras gemas raras por unidad.",
+      "El Ojo de kraken se obtiene con más probabilidad prospectando Mena de platino (o directamente en la casa de subastas).",
+      "Al llegar a nivel 150 puedes fabricar la Lente de enfoque de joyero, una herramienta muy práctica que permite extraer gemas de ranuras sin destruirlas.",
+      "Para el tramo final (165–175), aprende la Prospección en masa de osmenita directamente en Nazjatar."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué mena conviene prospectar para cada tipo de gema?",
+        "answer": "Monelita y Plata de tormenta para gemas comunes y poco comunes (como Amatista marina); Platino para Ojo de kraken; y Osmenita para gemas de Nazjatar (150–175)."
+      },
+      {
+        "question": "¿Para qué sirve la Lente de enfoque de joyero?",
+        "answer": "Es la herramienta de profesión de Joyería en BfA (150) y te permite retirar gemas engarzadas sin romperlas, además de revelar geodas especiales."
+      },
+      {
+        "question": "¿Dónde se aprende la Prospección en masa de osmenita?",
+        "answer": "En los instructores de Joyería de Nazjatar (Mezzamere o Nuevo Hogar) al alcanzar el nivel 150 de Joyería de Kul Tiras / Zandalar."
+      },
+      {
+        "question": "¿Qué profesión combina mejor con Joyería de BfA?",
+        "answer": "Minería es la compañera ideal porque te abastece de Monelita, Plata de tormenta, Platino y Osmenita sin pagar sobreprecios."
+      }
+    ],
     "steps": [
       {
         "min": 1,
@@ -664,7 +695,7 @@
         "min": 75,
         "max": 140,
         "mats": {
-          "Amtista marina": 100
+          "Amatista marina": 100
         },
         "description": "<strong>Joyería 75 – 140</strong><br>Cortar ~100 gemas raras."
       },

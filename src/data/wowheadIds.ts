@@ -974,6 +974,7 @@ export const WOWHEAD_IDS: Record<string, number> = {
   "Lente sindorei": 238197,
   "Tinta cálida": 222615,
   "Amtista marina": 154122,
+  "Amatista marina": 154122,
   "Barra sindorei": 244635,
   "Bobina de hilo salvaje": 192095,
   "Chuletillas de lobo": 1015,

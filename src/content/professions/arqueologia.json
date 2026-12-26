@@ -255,19 +255,62 @@
     "expansionName": "Battle for Azeroth (BfA)",
     "professionName": "Arqueología",
     "maxLevel": 175,
-    "description": "Investiga los imperios caídos de los Zandalari y los antiguos rituales de los Drust.",
+    "description": "Battle for Azeroth (1–175) fue la última expansión con nuevos yacimientos de Arqueología. Explora las excavaciones de los Trols Zandalari en Zandalar y de los Drust en Kul Tiras para conseguir mascotas, juguetes exclusivos y Cajones de artefactos restaurados.",
+    "seoTitle": "Guía Arqueología BfA (1-175): Kul Tiras y Zandalar | WOWGamerES",
+    "seoDescription": "Guía de Arqueología en Battle for Azeroth (BfA) 1-175: excavaciones Drust en Kul Tiras y Trols Zandalari en Zandalar, juguetes, mascotas y logros.",
+    "trainer": {
+      "name": "Instructores de Arqueología de Kul Tiras / Zandalar",
+      "location": "Boralus (Alianza) · Dazar'alor (Horda)",
+      "notes": "Puedes excavar tanto en Kul Tiras como en Zandalar independientemente de tu facción en cuanto desbloquees el viaje entre continentes."
+    },
+    "tips": [
+      "Battle for Azeroth es la última expansión que añadió excavaciones nuevas de Arqueología, ideales para coleccionar logros y juguetes.",
+      "Desbloquear el vuelo en Kul Tiras y Zandalar ahorra muchísimo tiempo al desplazarte entre yacimientos de Zandalar y Drustvar.",
+      "Convierte tus artefactos completados en Cajones de artefactos restaurados para canjearlos por fragmentos de razas clásicas difíciles como Tol’vir.",
+      "Combina las excavaciones con las misiones de mundo de cada mapa para ir avanzando reputación y logros al mismo tiempo."
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué razas arqueológicas existen en Battle for Azeroth?",
+        "answer": "Dos culturas principales: los Trols Zandalari (excavaciones en Zuldazar, Nazmir y Vol’dun) y los Drust (en Drustvar, Estrecho de Tiragarde y Valle Canto Tormenta)."
+      },
+      {
+        "question": "¿Añadieron Shadowlands, Dragonflight o expansiones posteriores Arqueología nueva?",
+        "answer": "No; Battle for Azeroth es hasta la fecha la última expansión que incorporó nuevas excavaciones y recompensas de Arqueología."
+      },
+      {
+        "question": "¿Dónde se canjean los Cajones de artefactos restaurados?",
+        "answer": "En los vendedores de Arqueología de Ashran, Pandaria (Trono del Saber) o las capitales de BfA para conseguir fragmentos de otras expansiones."
+      },
+      {
+        "question": "¿Qué recompensas destacadas tienen los Drust y Zandalari?",
+        "answer": "Incluyen juguetes temáticos, mascotas coleccionables y logros de exploración de ambos continentes."
+      }
+    ],
     "steps": [
       {
         "min": 1,
-        "max": 80,
+        "max": 50,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 1 – 80: Zandalar</div>Excava fragmentos de <b>Troll Zandalari</b>."
+        "description": "<div class=\"step-title\">Arqueología 1 – 50: Zandalar</div>Excava fragmentos de <b>Trols Zandalari</b> en Zuldazar, Nazmir y Vol'dun para sumar tus primeros 50 puntos."
       },
       {
-        "min": 80,
+        "min": 50,
+        "max": 100,
+        "mats": {},
+        "description": "<div class=\"step-title\">Arqueología 50 – 100: Kul Tiras</div>Investiga las excavaciones de los <b>Drust</b> en Drustvar, Estrecho de Tiragarde y Valle Canto Tormenta."
+      },
+      {
+        "min": 100,
+        "max": 150,
+        "mats": {},
+        "description": "<div class=\"step-title\">Arqueología 100 – 150: Proyectos raros y logros</div>Completa los artefactos comunes y raros de ambas culturas para avanzar en las colecciones de BfA."
+      },
+      {
+        "min": 150,
         "max": 175,
         "mats": {},
-        "description": "<div class=\"step-title\">Arqueología 80 – 175: Kul Tiras</div>Investiga fragmentos de los <b>Drust</b> en Drustvar."
+        "description": "<div class=\"step-title\">Arqueología 150 – 175: Cierre y recompensas</div>Alcanza 175 y canjea tus <b>Cajones de artefactos restaurados</b> por fragmentos de razas antiguas, además de disfrutar de los juguetes y mascotas exclusivas de BfA."
       }
     ]
   }
