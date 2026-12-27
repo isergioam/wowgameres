@@ -245,10 +245,13 @@ const description =
     noResults.style.display = "none";
     dynamicGrid.style.display = "grid";
 
-    const itemsHtml = items
-      .map(
-        (item) => `
-      <a href="/noticias/${item.slug}/" class="news-card-dynamic">
+    dynamicGrid.innerHTML = "";
+    const fragment = document.createDocumentFragment();
+    for (const item of items) {
+      const link = document.createElement("a");
+      link.href = "/noticias/" + item.slug + "/";
+      link.className = "news-card-dynamic";
+      link.innerHTML = `
         <article class="news-card">
           <div class="card-image-wrapper">
             <img src="${item.image}" alt="${item.title}" loading="lazy" class="news-image" />
@@ -262,12 +265,10 @@ const description =
             <p class="news-description">${item.description}</p>
           </div>
         </article>
-      </a>
-    `,
-      )
-      .join("");
-
-    dynamicGrid.innerHTML = itemsHtml;
+      `;
+      fragment.appendChild(link);
+    }
+    dynamicGrid.appendChild(fragment);
   }
 
   function handleFilter() {

@@ -14,6 +14,11 @@ export async function getStaticPaths() {
 
 const { news } = Astro.props;
 const hasSummary = Boolean(news.summary && news.summary.trim().length > 0);
+const sanitizedContent = news.content
+  ? news.content
+      .replace(/href=(["'])\/news\/\d+#([^"']*)\1/gi, 'href=$1#$2$1')
+      .replace(/href=(["'])\/news\/([^"']*)\1/gi, 'href=$1https://worldofwarcraft.blizzard.com/es-es/news/$2$1')
+  : '';
 
 const formattedDate = new Date(news.date).toLocaleDateString('es-ES', {
   year: 'numeric',
@@ -148,7 +153,7 @@ const schemaJSON = {
         </div>
       ) : news.content ? (
         <div class="view-panel">
-          <div class="content-wrapper" set:html={news.content} />
+          <div class="content-wrapper" set:html={sanitizedContent} />
         </div>
       ) : (
         <p class="no-content">{news.description}</p>

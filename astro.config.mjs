@@ -69,6 +69,12 @@ const explicitRedirects = {
   '/aviso-legal.html': '/aviso-legal/',
   '/profesiones.html': '/',
 
+  /* WoW Forever (atajo y profesiones archivadas en lanzamiento) */
+  '/forever/': '/guias/forever/',
+  '/guias/joyeria/forever/': '/guias/forever/',
+  '/guias/inscripcion/forever/': '/guias/forever/',
+  '/guias/arqueologia/forever/': '/guias/forever/',
+
   /* Profesiones hacia la última expansión (Midnight) */
   '/alquimia/': '/guias/alquimia/midnight/',
   '/peleteria/': '/guias/peleteria/midnight/',
