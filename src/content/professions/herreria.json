@@ -1493,82 +1493,21 @@
     "expansionName": "Midnight",
     "professionName": "Herrería",
     "maxLevel": 100,
-    "seoTitle": "Guía Herrería WoW Midnight 1-100 | Materiales y Ruta Barata",
-    "seoDescription": "Sube Herrería 1-100 en WoW Midnight ahorrando oro: instructor Bemarrin en Lunargenta, lista de menas y lingotes, Aleación plateada y equipo de profesión hasta 100.",
-    "description": "Guía de nivelación de Herrería de Midnight (1-100). Aprende la ruta más rápida y barata con la ubicación del instructor Bemarrin, fundiciones iniciales, Aleación plateada y equipamiento de profesión.",
-    "note": "Instructor: Bemarrin en Ciudad de Lunargenta (/way #2393 43.7 51.9). La vendedora de suministros al lado vende Flujo luminiscente y Martillo de herrero.",
-    "trainer": {
-      "name": "Bemarrin",
-      "location": "Ciudad de Lunargenta",
-      "coords": "/way #2393 43.7 51.9",
-      "notes": "La vendedora de suministros al lado vende Flujo luminiscente y Martillo de herrero."
-    },
-    "tips": [
-      "Pon la ventana del instructor al lado de la ventana de profesión con el filtro 'Bonus de primera fabricación' activado para recorrer las 28 recetas sin saltarte ninguna.",
-      "Conserva toda la Aleación plateada fabricada en el tramo 50–70: es reactivo clave para las herramientas y armas del tramo 70–100.",
-      "Equipa cuanto antes la Caja de herramientas de herrero thalassiana y el Martillo de herrero thalassiano que creas durante la subida.",
-      "Si el coste de materiales para herramientas raras (BoE) está alto en subasta, prioriza Pedidos de Fabricación de Patronos (NPCs) y Públicos para rematar del 70 al 100."
-    ],
-    "faqs": [
-      {
-        "question": "¿Dónde está el instructor de Herrería en WoW Midnight?",
-        "answer": "El instructor Bemarrin se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 43.7 51.9, junto a la vendedora de Flujo luminiscente y Martillo de herrero."
-      },
-      {
-        "question": "¿Cuánta Aleación plateada conviene fabricar en Herrería de Midnight?",
-        "answer": "La guía recomienda fabricar 50x Aleación plateada en el tramo 50–70 (y reservarlas, junto con las necesarias hasta completar el tramo 70–100)."
-      },
-      {
-        "question": "¿Cómo se sube Herrería del 70 al 100 en Midnight?",
-        "answer": "Tienes dos opciones principales: fabricar equipo de profesión raro (BoE) desbloqueado en Craftsmithing (1 punto por pieza) o completar Pedidos Públicos y de Patronos de armas/armaduras épicas (3 puntos por objeto hasta 100)."
-      },
-      {
-        "question": "¿Qué profesión complementa mejor a Herrería en Midnight?",
-        "answer": "Minería es la combinación ideal para extraer tu propia Mena de cobre refulgente y Mena de plata brillante y ahorrar cientos de monedas de oro en subasta."
-      }
-    ],
+    "description": "Guía rápida y barata para subir Herrería de Midnight del 1 al 100. Incluye ubicación del instructor, lista de la compra y las mejores recetas para cada nivel.",
     "steps": [
       {
         "min": 1,
-        "max": 15,
-        "mats": {
-          "Mena de cobre refulgente": 125,
-          "Martillo de herrero": 1
-        },
-        "description": "<strong>Herrería 1 – 15: Fundición de lingotes</strong><br><span class=\"recipe-name\">25x Lingote de cobre refulgente &rarr;</span> 125 Mena de cobre refulgente.<br><em>Tip: Si compraste lingotes directamente en la subasta, salta a la fundición restante. Necesitarás tener equipado un Martillo de herrero o herramientas de profesión.</em>"
-      },
-      {
-        "min": 15,
         "max": 50,
         "mats": {
-          "Mena de cobre refulgente": 500,
-          "Lingote de cobre refulgente": 100,
-          "Mena de plata brillante": 6,
-          "Mena de sombratinas": 6,
-          "Piedra envuelta en el ocaso": 1,
-          "Flujo luminiscente": 50
+          "Mineral de cobre refulgente": "125x"
         },
-        "description": "<strong>Herrería 15 – 50: Primeras Fabricaciones (Bonus de Conocimiento)</strong><br>Abre la ventana de profesión, activa el filtro <em>'Bonus de primera fabricación'</em> y pon la ventana del instructor al lado.<br>Fabrica cada una de las 28 recetas del instructor que otorgan el bonus de primera fabricación hasta agotar las recetas disponibles. Al llegar a nivel 25 desbloqueas tu primera Especialización.<br>Equipa las herramientas creadas: <em>Caja de herramientas de herrero thalassiana</em> y <em>Martillo de herrero thalassiano</em>.<br>Terminarás entre nivel 47 y 50."
+        "description": "<div class='step-title'>Herrería 1 - 50: Primeras artesanías</div>Para los primeros 50 puntos, solo necesitas fabricar cada receta una vez para aprovechar la bonificación de primera artesanía.<br>Visita al instructor Bemarrin en Ciudad de Lunargenta para aprender las recetas."
       },
       {
         "min": 50,
-        "max": 70,
-        "mats": {
-          "Mena de plata brillante": 300,
-          "Lingote de cobre refulgente": 150,
-          "Flujo luminiscente": 200
-        },
-        "description": "<strong>Herrería 50 – 70: Aleación plateada (Sterling Alloy)</strong><br>Limpia tus filtros y fabrica:<br><span class=\"recipe-name\">50x Aleación plateada &rarr;</span> 300 Mena de plata brillante, 150 Lingote de cobre refulgente, 200 Flujo luminiscente.<br><em>Nota: La receta se vuelve amarilla en los últimos 10 puntos. Guarda la Aleación plateada ya que es un reactivo clave para el tramo 70-100.</em>"
-      },
-      {
-        "min": 70,
         "max": 100,
-        "mats": {
-          "Aleación plateada": 150,
-          "Garra majestuosa": 30,
-          "Torio deslumbrante": 60
-        },
-        "description": "<strong>Herrería 70 – 100: Equipo de Profesión Raro y Pedidos</strong><br>Las recetas del instructor se vuelven grises alrededor de nivel 70. Para llegar a 100 tienes dos vías:<br>• <strong>Equipo de Profesión Raro (BoE):</strong> Desbloquea recetas en la especialización <em>Craftsmithing</em> (ej. Martillo de herrero bendito por el sol, Cuchillo de peletero bendito por el sol, Pico de minero bendito por el sol). Cada fabricación otorga 1 punto (amarillo a 90, verde a 95).<br>• <strong>Equipo Épico / Pedidos de Fabricación:</strong> Completa Pedidos Públicos o de Patronos (NPCs) para armas/armaduras épicas que otorgan 3 puntos por objeto y permanecen naranjas hasta nivel 100."
+        "mats": {},
+        "description": "<div class='step-title'>Herrería 50 - 100: Especialización y recetas avanzadas</div>Del 50 al 100 los materiales varían según tu especialización, las recetas que hayas desbloqueado y los precios de la Casa de Subastas.<br>Consulta las guías adicionales para elegir qué recetas fabricar en esta última fase."
       }
     ]
   }

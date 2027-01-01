@@ -797,69 +797,7 @@
     "expansionName": "Midnight",
     "professionName": "Minería",
     "maxLevel": 100,
-    "seoTitle": "Guía Minería WoW Midnight 1-100 | Rutas, Menas y Zonas",
-    "seoDescription": "Sube Minería 1-100 en WoW Midnight: instructor Belil en Lunargenta, rutas de cobre refulgente, plata y torio deslumbrante, vetas infundidas y equipo de minero.",
-    "description": "Guía completa de Minería de Midnight (1-100). Instructor Belil en Lunargenta, rutas de picado en Quel'Thalas, vetas infundidas, consumibles y equipamiento de profesión.",
-    "note": "Instructor: Belil en Ciudad de Lunargenta (/way #2393 42.6 52.8). En Midnight solo existen 2 calidades de mena (Plata y Oro).",
-    "trainer": {
-      "name": "Belil",
-      "location": "Ciudad de Lunargenta",
-      "coords": "/way #2393 42.6 52.8",
-      "notes": "En Midnight solo existen 2 calidades de mena: Plata y Oro."
-    },
-    "tips": [
-      "Prioriza Deftness desde el principio para picar más rápido y evitar interrupciones de criaturas cercanas.",
-      "Equipa las 3 piezas de profesión: Casco de minero de los Clamadores del Sol (Ingeniería), Bolsa de rocas de los Clamadores del Sol (Ingeniería) y Pico thalassiano (Herrería).",
-      "No te saltes vetas comunes: cada depósito picado reduce en 30 minutos la reutilización de Sobrecargar depósito infundido (base de 12 h).",
-      "Empareja Minería con Herrería, Joyería o Ingeniería para abastecerte de menas sin pagar sobreprecio en subasta."
-    ],
-    "faqs": [
-      {
-        "question": "¿Dónde está el instructor de Minería en WoW Midnight?",
-        "answer": "El instructor Belil se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 42.6 52.8."
-      },
-      {
-        "question": "¿Cuántas calidades de mena existen en Midnight?",
-        "answer": "En Midnight solo existen 2 calidades de mena: Plata y Oro."
-      },
-      {
-        "question": "¿Cómo funciona Sobrecargar depósito infundido?",
-        "answer": "Se aprende al picar tu primer depósito infundido. Tiene 12 horas de reutilización que se reducen en 30 minutos por cada veta picada, y permite extraer Motas de luz, magia salvaje, energía primigenia o vacío puro según el depósito."
-      },
-      {
-        "question": "¿Qué consumibles ayudan a farmear más mineral en Midnight?",
-        "answer": "Destacan Té de azerraíz (+50 Deftness), Té de hojargenta (+50 Finesse), Phial de percepción Haranir y Piedra de afilar refulgente."
-      }
-    ],
-    "steps": [
-      {
-        "min": 1,
-        "max": 35,
-        "mats": {},
-        "description": "<div class=\"step-title\">Minería 1 – 35: Bosques de Canción Eterna y Lunargenta</div>Empieza picando <strong>Mena de cobre refulgente</strong> y <strong>Mena de estaño umbrío</strong> en los Bosques de Canción Eterna y alrededores de Ciudad de Lunargenta.<br><em>Equipamiento sugerido:</em> <strong>Casco de minero de los Clamadores del Sol</strong> (Ingeniería), <strong>Bolsa de rocas de los Clamadores del Sol</strong> (Ingeniería) y <strong>Pico thalassiano</strong> (Herrería).",
-        "routeImage": "/images/routes/midnight_mining.webp"
-      },
-      {
-        "min": 35,
-        "max": 65,
-        "mats": {},
-        "description": "<div class=\"step-title\">Minería 35 – 65: Zul'Aman y Harandar</div>Avanza hacia <strong>Zul'Aman</strong> y <strong>Harandar</strong> para farmear <strong>Mena de plata brillante</strong> con mayor densidad de nodos.<br><em>Atributo prioritario:</em> Usa <strong>Deftness</strong> para picar más rápido y evitar interrupciones de criaturas mientras limpias la ruta.",
-        "routeImage": "/images/routes/midnight_mining.webp"
-      },
-      {
-        "min": 65,
-        "max": 85,
-        "mats": {},
-        "description": "<div class=\"step-title\">Minería 65 – 85: Sobrecargar Depósitos Infundidos</div>Picando tu primer depósito infundido aprendes <em>Sobrecargar depósito infundido</em> (reutilización <strong>12 h</strong>, reducida <strong>30 min</strong> por cada veta picada):<br>• Depósitos infundidos por la Luz &rarr; <strong>Mota de luz</strong>.<br>• Depósitos infundidos de Magia Salvaje &rarr; <strong>Mota de magia salvaje</strong>.<br>• Depósitos infundidos de Energía Primigenia &rarr; <strong>Mota de energía primigenia</strong>.<br>• Depósitos infundidos del Vacío &rarr; <strong>Mota de vacío puro</strong>.",
-        "routeImage": "/images/routes/midnight_mining_void.png"
-      },
-      {
-        "min": 85,
-        "max": 100,
-        "mats": {},
-        "description": "<div class=\"step-title\">Minería 85 – 100: Zonas del Vacío, Torio deslumbrante y consumibles</div>Completa la subida en zonas del Vacío buscando <strong>Torio deslumbrante</strong> (el mineral raro equivalente al Torio enriquecido).<br><em>Consumibles recomendados para maximizar el picado:</em> <strong>Té de azerraíz</strong> (+50 Deftness), <strong>Té de hojargenta</strong> (+50 Finesse), <strong>Phial de percepción Haranir</strong> y <strong>Piedra de afilar refulgente</strong>.",
-        "routeImage": "/images/routes/midnight_mining_void.png"
-      }
-    ]
+    "description": "Guía de nivelación de Minería de Midnight para subir del 1 al 100, con rutas de farmeo, rangos de habilidad y consejos.",
+    "steps": []
   }
 }

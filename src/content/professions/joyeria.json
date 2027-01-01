@@ -965,85 +965,22 @@
     "expansionName": "Midnight",
     "professionName": "Joyería",
     "maxLevel": 100,
-    "seoTitle": "Guía Joyería WoW Midnight 1-100 | Materiales y Prospección",
-    "seoDescription": "Guía de Joyería 1-100 en WoW Midnight: instructor Amin en Lunargenta, prospección de menas, primeras fabricaciones, Cáliz de monologuista y diamantes a 100.",
-    "description": "Guía completa de nivelación de Joyería de Midnight (1-100). Instructor Amin en Lunargenta, prospección de menas, tallado de gemas, Lente sin'dorei, Cáliz de monologuista y joyería de alta calidad.",
-    "note": "Instructor: Amin en Ciudad de Lunargenta (/way #2393 48.0 54.9). El vendedor de suministros al lado vende el Juego de herramientas de joyero.",
-    "trainer": {
-      "name": "Amin",
-      "location": "Ciudad de Lunargenta",
-      "coords": "/way #2393 48.0 54.9",
-      "notes": "El vendedor de suministros al lado de Amin vende el Juego de herramientas de joyero."
-    },
-    "tips": [
-      "Compra el Juego de herramientas de joyero directamente al vendedor de suministros situado junto a Amin antes de empezar.",
-      "En el tramo 50–65 desactiva el filtro de primera fabricación y aprovecha los 40x Cáliz de monologuista: solo piden Vidrio cristalino y resultan muy baratos.",
-      "Tallar Diamantes de Canción Eterna otorga 2 puntos de profesión por pieza (naranja hasta nivel 80 y amarillo hasta nivel 90).",
-      "Combina Joyería con Minería para prospectar tus propias menas y ahorrar oro en gemas y Polvo de gemas reluciente."
-    ],
-    "faqs": [
-      {
-        "question": "¿Dónde está el instructor de Joyería en WoW Midnight?",
-        "answer": "El instructor Amin se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 48.0 54.9, junto al vendedor de suministros."
-      },
-      {
-        "question": "¿Cuál es la receta más barata para subir Joyería del 50 al 65?",
-        "answer": "Cáliz de monologuista (~40 unidades): solo requiere 80 de Vidrio cristalino en total y sube hasta nivel 65 antes de volverse gris."
-      },
-      {
-        "question": "¿Cómo subir Joyería del 65 al 100 en Midnight?",
-        "answer": "Combinando reactivos opcionales (Iris de enfoque prismático, Canana de gemas estabilizadora), tallado de Diamantes de Canción Eterna (2 puntos cada uno), equipo de profesión raro/épico y Pedidos de anillos o collares épicos."
-      },
-      {
-        "question": "¿Qué profesión complementa mejor a Joyería en Midnight?",
-        "answer": "Minería es la pareja ideal para extraer menas económicas y prospectarlas sin depender de los precios de subasta."
-      }
-    ],
+    "description": "Guía rápida y económica para subir Joyería de Midnight del 1 al 100. Incluye ubicación del instructor, lista de materiales y las mejores recetas.",
     "steps": [
       {
         "min": 1,
-        "max": 14,
-        "mats": {
-          "Mena de cobre refulgente": 60,
-          "Polvo de gemas reluciente": 4,
-          "Vidrio cristalino": 12
-        },
-        "description": "<strong>Joyería 1 – 14: Prospección y Lente sin'dorei</strong><br>• 12x Prospección de Midnight &rarr; Prospecta 60 menas económicas de Midnight.<br>• 4x Lente sin'dorei &rarr; 4 Polvo de gemas reluciente, 12 Vidrio cristalino.<br><em>Tip: Asegúrate de comprar el Juego de herramientas de joyero al vendedor de suministros de joyería al lado del instructor.</em>"
-      },
-      {
-        "min": 14,
-        "max": 50,
-        "mats": {
-          "Vidrio cristalino": 100,
-          "Piedra envuelta en el ocaso": 7,
-          "Granate sanguíneo": 5,
-          "Amatista tenebrosa": 4,
-          "Peridoto de Harandar": 4,
-          "Lapis Amani": 4,
-          "Granate sanguíneo impecable": 1,
-          "Amatista tenebrosa impecable": 1,
-          "Peridoto de Harandar impecable": 1,
-          "Lapis Amani impecable": 1
-        },
-        "description": "<strong>Joyería 14 – 50: Primeras Fabricaciones del Instructor</strong><br>Cada 5 niveles de profesión, el instructor ofrece nuevas recetas de gemas y joyería.<br>Activa el filtro <em>'Bonus de primera fabricación'</em> y elabora 1 unidad de cada gema tallada y accesorio del instructor.<br>Al alcanzar nivel 25 desbloquearás tu primera Especialización."
-      },
-      {
-        "min": 50,
         "max": 65,
         "mats": {
-          "Vidrio cristalino": 80
+          "Refulgent Copper Ore": "60x",
+          "Umbral Tin Ore": "60x"
         },
-        "description": "<strong>Joyería 50 – 65: Cáliz de monologuista</strong><br>Desactiva el filtro de primera fabricación.<br><span class=\"recipe-name\">40x Cáliz de monologuista &rarr;</span> 80 Vidrio cristalino.<br><em>Es una receta extremadamente económica de fabricar que te llevará hasta nivel 65 antes de volverse gris.</em>"
+        "description": "<div class='step-title'>Joyería de Midnight 1 - 65</div>Compra los materiales necesarios y visita al instructor Amin en Lunargenta para aprender las recetas iniciales. Prospecta menas y craftea los objetos enseñados por el instructor hasta alcanzar el nivel 65."
       },
       {
         "min": 65,
         "max": 100,
-        "mats": {
-          "Lente sin'dorei": 80,
-          "Polvo de gemas reluciente": 80,
-          "Diamante de Canción Eterna": 10
-        },
-        "description": "<strong>Joyería 65 – 100: Reactivos opcionales, Diamantes y Pedidos</strong><br>Opciones para completar la nivelación:<br>• <strong>Iris de enfoque prismático / Canana de gemas estabilizadora:</strong> Reactivos opcionales muy cotizados en subasta.<br>• <strong>Tallado de Diamantes de Canción Eterna:</strong> Cada talla otorga 2 puntos de profesión (naranja hasta 80, amarillo hasta 90).<br>• <strong>Equipo de profesión Raro/Épico:</strong> Lupas de joyero sin'dorei, Cristal de encantador sin'dorei.<br>• <strong>Joyería Épica (Anillos y Collares):</strong> Mediante Pedidos Públicos o de Patronos con Chispa de presagios."
+        "mats": {},
+        "description": "<div class='step-title'>Joyería de Midnight 65 - 100</div>Continúa crafteando recetas de nivel superior, collares o anillos avanzados disponibles en el instructor o mediante especializaciones para llegar al nivel máximo de 100."
       }
     ]
   }

@@ -961,112 +961,15 @@
     "expansionName": "Midnight",
     "professionName": "Inscripción",
     "maxLevel": 100,
-    "seoTitle": "Guía Inscripción WoW Midnight 1-100 | Materiales y Tratados",
-    "seoDescription": "Sube Inscripción 1-100 en WoW Midnight: instructora Zantasia en Lunargenta, molienda de plantas, tintas Munsell/Sienna, Manos calmas y Tratados hasta 100.",
-    "description": "Guía completa de nivelación de Inscripción de Midnight (1-100). Ubicación de la instructora Zantasia en Lunargenta, moliendas, elaboración de tintas, recomendación de especialización (Manos calmas) y descubrimiento de Tratados.",
-    "note": "Instructora: Zantasia en Ciudad de Lunargenta. Vendedora de suministros al lado vende Cantagua thalassiana y Vitela de lexicólogo.",
-    "trainer": {
-      "name": "Zantasia",
-      "location": "Ciudad de Lunargenta",
-      "notes": "La vendedora de suministros al lado vende Cantagua thalassiana y Vitela de lexicólogo."
-    },
-    "tips": [
-      "Al llegar a nivel 25 elige la especialización Manos calmas para desbloquear la receta del Tratado thalassiano de inscripción.",
-      "Guarda los Tratados iniciales hasta tener 10 puntos en Manos calmas para obtener el doble de conocimiento.",
-      "Los Tratados son Ligados a la Tropa: puedes guardarlos o enviarlos a tus personajes secundarios para aprovecharlos todos.",
-      "Compra siempre Cantagua thalassiana y Vitela de lexicólogo en la vendedora de suministros junto a Zantasia."
-    ],
-    "faqs": [
-      {
-        "question": "¿Dónde está la instructora de Inscripción en WoW Midnight?",
-        "answer": "La instructora Zantasia se encuentra en Ciudad de Lunargenta, junto a la vendedora de Cantagua thalassiana y Vitela de lexicólogo."
-      },
-      {
-        "question": "¿Qué especialización es mejor para subir Inscripción en Midnight?",
-        "answer": "Manos calmas (a nivel 25) es la opción recomendada porque desbloquea el Tratado thalassiano de inscripción y permite descubrir los Tratados del resto de profesiones."
-      },
-      {
-        "question": "¿Cómo se sube Inscripción del 50 al 100?",
-        "answer": "Fabricando ~70 Tratados thalassianos para descubrir los Tratados de las otras 10 profesiones (cada descubrimiento da bonus de primera fabricación), o rematando del 90 al 100 con Pedidos de bastones y linternas épicas Aln'hara."
-      },
-      {
-        "question": "¿Los Tratados fabricados se pueden pasar a otros personajes?",
-        "answer": "Sí, los Tratados son Ligados a la Tropa, así que puedes enviarlos a tus alters."
-      }
-    ],
+    "description": "Guía rápida y barata para subir Inscripción en Midnight del 1 al 100. Incluye ubicación del instructor, lista de compras y las mejores recetas.",
     "steps": [
       {
         "min": 1,
         "max": 20,
         "mats": {
-          "Flor de tranquilidad": 360,
-          "Hojargenta": 100,
-          "Lirio de maná": 90,
-          "Sanguispino": 90
+          "Hierba de ejemplo": "360 Aprox"
         },
-        "description": "<strong>Inscripción 1 – 20: Molienda de Midnight</strong><br>Usa el hechizo Molienda de Midnight en tu libro de profesiones para moler todas las plantas recién compradas:<br>• 360 Flor de tranquilidad<br>• 100 Hojargenta<br>• 90 Lirio de maná<br>• 90 Sanguispino"
-      },
-      {
-        "min": 20,
-        "max": 30,
-        "mats": {
-          "Cantagua thalassiana": 69,
-          "Pigmento de polvo": 460,
-          "Pigmento de Sanguispino": 110,
-          "Pigmento de Lirio de maná": 115,
-          "Pigmento de Hojargenta": 120
-        },
-        "description": "<strong>Inscripción 20 – 30: Tintas Munsell y Sienna</strong><br>Fabrica las tintas en el orden exacto indicado (guárdalas para los siguientes pasos):<br>• 11x Tinta Munsell (33 Cantagua thalassiana, 220 Pigmento de polvo, 110 Pigmento de Sanguispino, 55 Pigmento de Lirio de maná)<br>• 12x Tinta Sienna (36 Cantagua thalassiana, 240 Pigmento de polvo, 120 Pigmento de Hojargenta, 60 Pigmento de Lirio de maná)<br><em>Nota: Cantagua thalassiana se compra al vendedor de suministros de inscripción. Al llegar a nivel 25, elige la especialización <strong>Manos calmas</strong> para desbloquear la receta del Tratado thalassiano de inscripción.</em>"
-      },
-      {
-        "min": 30,
-        "max": 35,
-        "mats": {
-          "Cantagua thalassiana": 3,
-          "Azerraíz": 24,
-          "Mota de vacío puro": 1,
-          "Mota de luz": 1,
-          "Piedra envuelta en el ocaso": 1,
-          "Tinta Munsell": 1,
-          "Tinta Sienna": 1
-        },
-        "description": "<strong>Inscripción 30 – 35: Primeras Fabricaciones iniciales</strong><br>Fabrica 1 de cada para el bonus de primera fabricación:<br>• 1x Bastón de cuidador de fauna (1 Cantagua thalassiana, 8 Azerraíz)<br>• 1x Muleta de cuidador de flora (1 Cantagua thalassiana, 8 Azerraíz)<br>• 1x Lámpara de guardarraíces (1 Cantagua thalassiana, 8 Azerraíz)<br>• 1x Cifra del alma (1 Mota de vacío puro, 1 Mota de luz, 1 Piedra envuelta en el ocaso, 1 Tinta Munsell, 1 Tinta Sienna)"
-      },
-      {
-        "min": 35,
-        "max": 42,
-        "mats": {
-          "Azerraíz": 41,
-          "Tinta Munsell": 11,
-          "Tinta Sienna": 11,
-          "Mota de energía primigenia": 4,
-          "Mota de magia salvaje": 1,
-          "Mota de vacío puro": 2
-        },
-        "description": "<strong>Inscripción 35 – 42: Equipo de aficionado y Misivas thalassianas</strong><br>Filtra por 'Bonus de primera fabricación' y fabrica 1 unidad de cada una de las siguientes recetas (salta el Tratado thalassiano por ahora):<br>• Codificado de Azerraíz, Confianza de cuidador de fauna, Vara de mezclar de alquimista aficionado, Rodillo de pastelero aficionado, Pluma de escriba aficionado, Misiva thalassiana de la aurora, Misiva thalassiana de la fiebre, Misiva thalassiana de la llamarada y Misiva thalassiana de la armonía.<br>Equipa la <em>Pluma de escriba aficionado</em>."
-      },
-      {
-        "min": 42,
-        "max": 50,
-        "mats": {
-          "Vitela de lexicólogo": 18,
-          "Mota de magia salvaje": 6,
-          "Tinta Munsell": 10,
-          "Tinta Sienna": 10,
-          "Mota de vacío puro": 2
-        },
-        "description": "<strong>Inscripción 42 – 50: Misivas restantes y Tratados iniciales</strong><br>• 1x Misiva thalassiana de la excelencia (2 Tinta Munsell, 2 Tinta Sienna, 1 Mota de vacío puro)<br>• 1x Misiva thalassiana de la hoja veloz (2 Tinta Munsell, 2 Tinta Sienna, 1 Mota de vacío puro)<br>• 6x Tratado thalassiano de inscripción (18 Vitela de lexicólogo, 6 Mota de magia salvaje, 6 Tinta Munsell, 6 Tinta Sienna).<br><em>Consejo: Guarda los tratados para cuando tengas 10 puntos en Manos calmas para recibir el doble de conocimiento.</em>"
-      },
-      {
-        "min": 50,
-        "max": 100,
-        "mats": {
-          "Vitela de lexicólogo": 210,
-          "Tinta Munsell": 70,
-          "Tinta Sienna": 70,
-          "Mota de magia salvaje": 70
-        },
-        "description": "<strong>Inscripción 50 – 100: Descubrimiento de Tratados para otras profesiones</strong><br>A medida que fabricas el <em>Tratado thalassiano de inscripción</em>, descubrirás progresivamente los Tratados de las otras 10 profesiones.<br>Cada nuevo Tratado descubierto te otorgará bonus de primera fabricación. Elabora un total de ~70 Tratados (puedes guardarlos o enviarlos a tus personajes secundarios ya que son Ligados a la Tropa).<br>Ruta alternativa para los últimos puntos (90-100): Completa Pedidos de Fabricación de bastones/linternas épicas (Bordón Aln'hara, Pica Aln'hara, Linterna Aln'hara) que otorgan 3 puntos cada uno."
+        "description": "<div class='step-title'>Inscripción 1 - 20</div><br>Visita a Zantasia en <strong>Ciudad de Lunargenta</strong> para aprender Inscripción.<br>Crea tus primeros objetos y recetas iniciales para subir los primeros niveles."
       }
     ]
   }

@@ -1356,90 +1356,22 @@
     "expansionName": "Midnight",
     "professionName": "Peletería",
     "maxLevel": 100,
-    "seoTitle": "Guía Peletería WoW Midnight 1-100 | Materiales y Ruta 1-100",
-    "seoDescription": "Guía de Peletería 1-100 en WoW Midnight: instructor Talmar en Lunargenta, lista completa de cueros y escamas, primeras fabricaciones al 61 y pedidos hasta 100.",
-    "description": "Guía completa de nivelación de Peletería de Midnight (1-100). Instructor Talmar en Lunargenta, lista de materiales con cueros y partes de bestias, progresión 1-60 y recetas avanzadas 60-100.",
-    "note": "Instructor: Talmar en Ciudad de Lunargenta (/way #2393 43.2 55.9). Hilo de hojaplata se compra al vendedor de suministros de peletería al lado del instructor.",
-    "trainer": {
-      "name": "Talmar",
-      "location": "Ciudad de Lunargenta",
-      "coords": "/way #2393 43.2 55.9",
-      "notes": "Compra Hilo de hojaplata en el vendedor de suministros junto al instructor para no pagar sobreprecio en subasta."
-    },
-    "tips": [
-      "Activa el filtro 'Bonus de primera fabricación' desde nivel 7: agotar las recetas del instructor te deja alrededor de nivel 61 ahorrando mucho material.",
-      "Equipa cuanto antes el Cubreobjeto de curtidor de pieles para mejorar tu eficiencia al fabricar.",
-      "En el tramo 60–91 compara en subasta el coste de Mota de magia salvaje (Talismán de pangolín bendito) frente a Mota de energía primigenia (Atado de esporas primigenias) antes de comprar.",
-      "Empareja Peletería con Desuello para conseguir tu propio Cuero templado en el vacío y Escamas templadas en el vacío."
-    ],
-    "faqs": [
-      {
-        "question": "¿Dónde está el instructor de Peletería en WoW Midnight?",
-        "answer": "El instructor Talmar se encuentra en Ciudad de Lunargenta, en las coordenadas /way #2393 43.2 55.9."
-      },
-      {
-        "question": "¿Cómo se sube Peletería del 60 al 91 en Midnight?",
-        "answer": "Con ~35 unidades de Talismán de pangolín bendito (receta de la misión 'El santuario del loa de la medicina' en Zul'Aman), Atado de esporas primigenias (botín de Ziekket en El Valle Cegador) o los Kits de armadura de Flawless Fortes / Magovu."
-      },
-      {
-        "question": "¿Cuál es la mejor forma de llegar de 91 a 100 en Peletería?",
-        "answer": "Completa 3 piezas de armadura épica de cuero o malla (como Envolturas raigales) mediante Pedidos Públicos o de Patronos: otorgan 3 puntos cada una y permanecen naranjas hasta nivel 100."
-      },
-      {
-        "question": "¿Dónde se compra el Hilo de hojaplata en Midnight?",
-        "answer": "Lo vende el vendedor de suministros de peletería situado justo al lado del instructor Talmar en Ciudad de Lunargenta."
-      }
-    ],
+    "description": "Guía de nivelación de Peletería de Midnight del 1 al 100 de forma rápida y barata. Incluye la ubicación del instructor, la lista de materiales y las mejores recetas.",
     "steps": [
       {
         "min": 1,
-        "max": 7,
-        "mats": {
-          "Cuero templado en el vacío": 10,
-          "Escamas templadas en el vacío": 10,
-          "Hilo de hojaplata": 2
-        },
-        "description": "<strong>Peletería 1 – 7: Muñequeras de contrabandista y explorador</strong><br>• 1x Muñequeras de cuero de contrabandista (10 Cuero templado en el vacío, 1 Hilo de hojaplata)<br>• 1x Brazales escamados de explorador (10 Escamas templadas en el vacío, 1 Hilo de hojaplata)"
-      },
-      {
-        "min": 7,
         "max": 60,
         "mats": {
-          "Cuero templado en el vacío": 680,
-          "Escamas templadas en el vacío": 600,
-          "Pellejo templado en el vacío": 3,
-          "Placa templada en el vacío": 2,
-          "Plumaje inigualable": 4,
-          "Canino tallador": 3,
-          "Pelambre fantástico": 4,
-          "Flor de tranquilidad": 10,
-          "Mota de luz": 4,
-          "Mota de vacío puro": 1,
-          "Hilo de hojaplata": 73
+          "Piel fantástica": "Aprox",
+          "Plumaje inigualable": "Aprox"
         },
-        "description": "<strong>Peletería 7 – 60: Recetas del Instructor y Primeras Fabricaciones</strong><br>Activa el filtro <em>'Bonus de primera fabricación'</em>.<br>Cada 5 a 10 niveles el instructor desbloquea nuevas piezas de cuero y malla. Fabrica 1 unidad de cada una para obtener el bonus de primera fabricación hasta agotar las recetas del instructor.<br>A nivel 25 desbloqueas tu primera Especialización.<br>Al terminar las recetas del instructor (alrededor de nivel 50), quedarás posicionado en nivel <strong>61</strong>.<br>Equipa el <em>Cubreobjeto de curtidor de pieles</em>."
+        "description": "<div class='step-title'>Peletería Midnight 1-60</div><br>Visita a tu instructor Talmar en <strong>Ciudad de Lunargenta</strong> para aprender Peletería de Midnight.<br><br>Crea recetas disponibles en el instructor hasta alcanzar el nivel 60."
       },
       {
         "min": 60,
-        "max": 91,
-        "mats": {
-          "Piedra envuelta en el ocaso": 70,
-          "Pellejo templado en el vacío": 35,
-          "Mota de magia salvaje": 350,
-          "Canino tallador": 35,
-          "Plumaje inigualable": 35
-        },
-        "description": "<strong>Peletería 60 – 91: Talismán de pangolín bendito o Atado de esporas primigenias</strong><br>Las recetas del instructor se vuelven grises a nivel 60. Necesitarás fabricar ~35 unidades de una de estas opciones:<br>• <strong>Talismán de pangolín bendito:</strong> Receta de misión <em>'El santuario del loa de la medicina'</em> en Zul'Aman (70 Piedra envuelta en el ocaso, 35 Pellejo templado, 350 Mota de magia salvaje, 35 Canino tallador, 35 Plumaje inigualable).<br>• <strong>Atado de esporas primigenias:</strong> Botín de Ziekket en El Valle Cegador (35 Pellejo de escamas tejidas, 350 Mota de energía primigenia, 35 Pelambre fantástico).<br>• <strong>Kit de armadura del Caballero de la Sangre / Cazador del bosque:</strong> Otorgados por la especialización <em>Flawless Fortes</em> o vendedor Magovu."
-      },
-      {
-        "min": 91,
         "max": 100,
-        "mats": {
-          "Pellejo de escamas tejidas": 15,
-          "Mota de energía primigenia": 30,
-          "Chispa de presagios": 3
-        },
-        "description": "<strong>Peletería 91 – 100: Piezas de Armadura Épica</strong><br>Las recetas anteriores se mantienen amarillas/verdes hasta 100, pero la tasa de subida disminuye.<br>Para terminar de forma eficiente, fabrica 3 piezas de armadura épica de cuero o malla (ej. Envolturas raigales) mediante Pedidos Públicos o de Patronos (otorgan 3 puntos de profesión cada una y permanecen naranjas hasta 100)."
+        "mats": {},
+        "description": "<div class='step-title'>Peletería Midnight 60-100</div><br>A partir del nivel 60, la nivelación dependerá de tu especialización y de las recetas que hayas desbloqueado. Utiliza recetas de dificultad alta o de especialización para alcanzar el nivel máximo de 100."
       }
     ]
   }
